@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept
+  PUBLIC '-//OASIS//DTD DITA 2.x Concept//EN'
+  'concept.dtd'>
+<concept id="id-overview-10">
+  <title>Overview</title>
+  <shortdesc>The General Settings section enables you to update the agency name and add a logo to the campaign.</shortdesc>
+  <conbody>
+    <p>
+      The 
+      <b>General Settings</b>
+       section enables you to update the agency name and add a logo tothe campaign.
+    </p>
+  </conbody>
+</concept>

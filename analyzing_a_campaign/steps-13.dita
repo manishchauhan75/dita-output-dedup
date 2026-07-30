@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference
+  PUBLIC '-//OASIS//DTD DITA 2.x Reference//EN'
+  'reference.dtd'>
+<reference id="id-steps-13">
+  <title>Steps</title>
+  <shortdesc>negative comments, breakdown of comments by category, and breakdown of comments by rating.</shortdesc>
+  <refbody>
+    <section id="sec_d50e9">
+      <ol>
+        <li>
+          In the 
+          <b>Home</b>
+           page, click 
+          <b>Home</b>
+          , and then click 
+          <b>All Campaigns</b>
+          .The 
+          <b>All Campaigns</b>
+           page is displayed.
+        </li>
+        <li>
+          In the 
+          <b>Your campaigns</b>
+           section, select the appropriate campaign in the 
+          <b>ACCEPTING</b>
+          <b>COMMENTS</b>
+           status.
+        </li>
+        <li>
+          Click 
+          <b>View</b>
+          .The 
+          <b>Campaign Details</b>
+           page is displayed.
+        </li>
+        <li>
+          To analyze all the comments for the campaign from the 
+          <b>COMMENTS</b>
+           tab, performthe following steps:
+        </li>
+        <li>
+          Click the 
+          <b>COMMENTS</b>
+           tab.The 
+          <b>Comments</b>
+           section displays the list of comments given by the generalpublic for an appropriate project.You can filter the comments based on 
+          <b>User</b>
+          , 
+          <b>Project</b>
+          , 
+          <b>Category</b>
+          , 
+          <b>Sentiment</b>
+          , 
+          <b>Date</b>
+          ,and 
+          <b>Responses</b>
+          .
+        </li>
+      </ol>
+    </section>
+    <table id="tbl-031-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <tbody>
+          <row>
+            <entry/>
+            <entry>{{NOTE_CELL:note}}Note: You are notified through the Notifications icon whenever any comment is received.</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <section id="sec_d50e87">
+      <ol>
+        <li>
+          To analyze all the comments for the campaign from the 
+          <b>ANALYTICS</b>
+           tab, perform thefollowing steps:
+        </li>
+        <li>
+          Click the 
+          <b>ANALYTICS</b>
+           tab.The 
+          <b>Campaign Analytics</b>
+           page is displayed.
+        </li>
+        <li>
+          Select 
+          <b>CAMPAIGN BREAKDOWN</b>
+           to view various portlets that provides analysisof the campaign.The user can see portlets such as sentiment breakdown, word clouds,breakdown of public comments over time, participation trend, top positive and
+        </li>
+      </ol>
+    </section>
+    <section id="sec_d50e110">
+      <p>negative comments, breakdown of comments by category, and breakdown of comments by rating.</p>
+    </section>
+    <table id="tbl-032-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <tbody>
+          <row>
+            <entry/>
+            <entry>{{NOTE_CELL:note}}Note: You can select the PROJECT BREAKDOWN tab to view insights of comments for a project.</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <section id="sec_d50e136">
+      <ol>
+        <li>
+          To view further analysis of the comments in the 
+          <b>Comments Overview</b>
+           portlet,perform the following steps:
+        </li>
+        <li>
+          Click the progress bar of 
+          <b>Positive</b>
+          .A detailed insight of all the positive comments is displayed.
+        </li>
+        <li>
+          To view another comment type, click the tabs next to 
+          <b>Comments Overview</b>
+          .
+        </li>
+        <li>
+          To reply, select a comment and click 
+          <b>Reply</b>
+          .
+        </li>
+        <li>
+          To return to the 
+          <b>CAMPAIGN BREAKDOWN</b>
+           page, click 
+          <b>Back</b>
+          .
+        </li>
+      </ol>
+    </section>
+  </refbody>
+</reference>

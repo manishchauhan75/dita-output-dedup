@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task
+  PUBLIC '-//OASIS//DTD DITA 2.x Task//EN'
+  'task.dtd'>
+<task id="id-campaigning_for_projects-1">
+  <title>Campaigning for Projects</title>
+  <shortdesc>Aurigo Engage enables you to;</shortdesc>
+  <taskbody>
+    <context>
+      <p>Aurigo Engage enables you to;</p>
+      <ul>
+        <li>Create campaigns with the appropriate project information</li>
+        <li>Collect and respond to public feedback</li>
+        <li>Draw the valuable insights to keep the general public aware of proposed projects</li>
+        <li>Receive general public's valuable feedback on the projects</li>
+      </ul>
+      <p>Campaigning new projects involves the following stages:</p>
+    </context>
+    <steps>
+      <step>
+        <cmd>
+          <xref href="../creating_a_campaign/creating_a_campaign.dita" scope="local"> Creating a campaign</xref>
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          <xref href="../managing_projects_in_a_campaign/managing_projects_in_a_campaign.dita" scope="local"> Managing projects in a campaign</xref>
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          <xref href="../publishing_a_campaign/publishing_a_campaign.dita" scope="local"> Publishing a campaign</xref>
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          <xref href="../posting_a_campaign_on_social_media/posting_a_campaign_on_social_media.dita" scope="local"> Posting a campaign on social media</xref>
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          <xref href="../withdrawing_a_campaign/withdrawing_a_campaign.dita" scope="local"> Withdrawing a campaign</xref>
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          <xref href="../copying_the_public_portal_url/copying_the_public_portal_url.dita" scope="local"> Copying the public portal URL</xref>
+        </cmd>
+      </step>
+      <step>
+        <cmd>Downloading a QR Code</cmd>
+      </step>
+      <step>
+        <cmd>
+          <xref href="../deleting_a_campaign/deleting_a_campaign.dita" scope="local"> Deleting a campaign</xref>
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          <xref href="../closing_a_campaign/closing_a_campaign.dita" scope="local"> Closing a campaign</xref>
+        </cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

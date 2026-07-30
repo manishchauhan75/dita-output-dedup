@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept
+  PUBLIC '-//OASIS//DTD DITA 2.x Concept//EN'
+  'concept.dtd'>
+<concept id="id-overview-1">
+  <title>Overview</title>
+  <shortdesc>You can change your password as per your requirement from the User Preferences page.</shortdesc>
+  <conbody>
+    <p>
+      You can change your password as per your requirement from the 
+      <b>User Preferences</b>
+       page.
+    </p>
+  </conbody>
+</concept>

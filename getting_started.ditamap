@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map
+  PUBLIC '-//OASIS//DTD DITA 2.x Map//EN'
+  'map.dtd'>
+<map id="getting_started">
+  <title>Getting Started</title>
+  <topicref href="getting_started/getting_started.dita">
+    <topicref href="getting_started/introduction_to_aurigo_engage_user_interface.dita"/>
+    <topicref href="getting_started/engage_home.dita"/>
+    <topicref href="getting_started/modifying_user_preferences.dita">
+      <topicref href="getting_started/overview.dita"/>
+      <topicref href="getting_started/steps.dita"/>
+    </topicref>
+    <topicref href="getting_started/changing_password.dita">
+      <topicref href="getting_started/overview-1.dita"/>
+      <topicref href="getting_started/steps-1.dita"/>
+    </topicref>
+    <topicref href="getting_started/retrieving_password.dita">
+      <topicref href="getting_started/overview-2.dita"/>
+      <topicref href="getting_started/steps-2.dita"/>
+    </topicref>
+    <topicref href="getting_started/logging_out_of_aurigo_engage.dita">
+      <topicref href="getting_started/overview-3.dita"/>
+      <topicref href="getting_started/steps-3.dita"/>
+    </topicref>
+  </topicref>
+</map>

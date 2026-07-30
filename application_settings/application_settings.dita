@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic
+  PUBLIC '-//OASIS//DTD DITA 2.x Topic//EN'
+  'topic.dtd'>
+<topic id="id-application_settings">
+  <title>Application Settings</title>
+  <shortdesc>The Application Settings page enables the Super User to perform the following tasks:</shortdesc>
+  <body>
+    <p>
+      The 
+      <b>Application Settings</b>
+       page enables the Super User to perform the following tasks:
+    </p>
+    <ul>
+      <li>
+        <xref href="general_settings.dita" scope="local">Configure and update organization settings</xref>
+      </li>
+      <li>
+        <xref href="project_fields.dita" scope="local">Define optional project fields</xref>
+      </li>
+      <li>Define categories to segregate user comments</li>
+      <li>
+        <xref href="terms_of_use_settings.dita" scope="local">Define Terms of Use settings</xref>
+      </li>
+    </ul>
+  </body>
+</topic>

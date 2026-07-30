@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept
+  PUBLIC '-//OASIS//DTD DITA 2.x Concept//EN'
+  'concept.dtd'>
+<concept id="id-overview-2">
+  <title>Overview</title>
+  <shortdesc>You can retrieve your password from the login page.</shortdesc>
+  <conbody>
+    <p>You can retrieve your password from the login page.</p>
+  </conbody>
+</concept>

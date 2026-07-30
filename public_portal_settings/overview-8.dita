@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept
+  PUBLIC '-//OASIS//DTD DITA 2.x Concept//EN'
+  'concept.dtd'>
+<concept id="id-overview-8">
+  <title>Overview</title>
+  <shortdesc>You can add additional form fields in the Define Public Portal Form Fields section in addition to the default system fields. The default system fields are as follows:</shortdesc>
+  <conbody>
+    <p>
+      You can add additional form fields in the 
+      <b>Define Public Portal Form Fields</b>
+       section inaddition to the default system fields. The default system fields are as follows:
+    </p>
+  </conbody>
+</concept>

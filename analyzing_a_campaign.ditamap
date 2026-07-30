@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map
+  PUBLIC '-//OASIS//DTD DITA 2.x Map//EN'
+  'map.dtd'>
+<map id="analyzing_a_campaign">
+  <title>Analyzing a Campaign</title>
+  <topicref href="analyzing_a_campaign/analyzing_a_campaign.dita">
+    <topicref href="analyzing_a_campaign/viewing_promotional_details.dita">
+      <topicref href="analyzing_a_campaign/overview-13.dita"/>
+    </topicref>
+    <topicref href="analyzing_a_campaign/analyzing_a_campaign_by_projects.dita">
+      <topicref href="analyzing_a_campaign/overview-14.dita"/>
+      <topicref href="analyzing_a_campaign/steps-12.dita"/>
+    </topicref>
+    <topicref href="analyzing_a_campaign/analyzing_a_campaign_by_comments.dita">
+      <topicref href="analyzing_a_campaign/overview-15.dita"/>
+      <topicref href="analyzing_a_campaign/steps-13.dita"/>
+    </topicref>
+  </topicref>
+</map>

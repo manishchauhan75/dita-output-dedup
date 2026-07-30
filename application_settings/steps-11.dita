@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference
+  PUBLIC '-//OASIS//DTD DITA 2.x Reference//EN'
+  'reference.dtd'>
+<reference id="id-steps-11">
+  <title>Steps</title>
+  <refbody>
+    <section id="sec_d100e7">
+      <ol>
+        <li>
+          In the 
+          <b>Home</b>
+           page, click 
+          <b>Settings</b>
+          , and then select 
+          <b>Application Settings</b>
+          .The 
+          <b>Application Settings</b>
+           page is displayed.
+        </li>
+        <li>
+          In the 
+          <b>Terms of Use Settings</b>
+           section, enter the terms of use that you want to definefor the general public while using public portal.
+        </li>
+      </ol>
+    </section>
+    <table id="tbl-013-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <tbody>
+          <row>
+            <entry/>
+            <entry>{{NOTE_CELL:note}}Note: The Terms of Use defined here is displayed in the public portal. It is mandatory for the general public to read the terms of use before submitting their feedback.</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <section id="sec_d100e49">
+      <ol>
+        <li>
+          Click 
+          <b>Save</b>
+          .
+        </li>
+      </ol>
+    </section>
+  </refbody>
+</reference>

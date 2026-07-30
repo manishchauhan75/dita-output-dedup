@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task
+  PUBLIC '-//OASIS//DTD DITA 2.x Task//EN'
+  'task.dtd'>
+<task id="id-steps-1">
+  <title>Steps</title>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>
+          In the 
+          <b>Home</b>
+           page, click the initials of your username at the top right corner of thepage.
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          From the drop-down list, click 
+          <b>User Preferences</b>
+          .The 
+          <b>User Preferences</b>
+           page is displayed.
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          Click 
+          <b>Change Password</b>
+          .The 
+          <b>Change Password</b>
+           dialog box is displayed.
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          In the 
+          <b>OLD PASSWORD</b>
+           field, enter the current password.
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          In the 
+          <b>NEW PASSWORD</b>
+           field, enter a new password.
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          In the 
+          <b>CONFIRM PASSWORD</b>
+           field, enter the same password you entered in the 
+          <b>NEW</b>
+          <b>PASSWORD</b>
+           field.
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          Click 
+          <b>Save</b>
+          .
+        </cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic
+  PUBLIC '-//OASIS//DTD DITA 2.x Topic//EN'
+  'topic.dtd'>
+<topic id="id-public_portal_settings">
+  <title>Public Portal Settings</title>
+  <shortdesc>The Public Portal Settings page enables you to configure the display settings for the public portal. It enables you to create or update a public portal template by selecting the ap</shortdesc>
+  <body>
+    <p>
+      The 
+      <b>Public Portal Settings</b>
+       page enables you to configure the display settings for thepublic portal. It enables you to create or update a public portal template by selecting theappropriate layout, logo, header, font and layout color, and define public portal form fields.
+    </p>
+  </body>
+</topic>

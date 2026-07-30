@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept
+  PUBLIC '-//OASIS//DTD DITA 2.x Concept//EN'
+  'concept.dtd'>
+<concept id="id-overview-3">
+  <title>Overview</title>
+  <shortdesc>You can log out of Aurigo Engage by using Sign Out option.</shortdesc>
+  <conbody>
+    <p>
+      You can log out of 
+      <b>Aurigo Engage</b>
+       by using 
+      <b>Sign Out</b>
+       option.
+    </p>
+  </conbody>
+</concept>

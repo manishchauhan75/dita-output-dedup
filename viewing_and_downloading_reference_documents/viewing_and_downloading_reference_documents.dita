@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task
+  PUBLIC '-//OASIS//DTD DITA 2.x Task//EN'
+  'task.dtd'>
+<task id="id-viewing_and_downloading_reference_documents">
+  <title>Viewing and Downloading Reference Documents</title>
+  <shortdesc>You can view and download reference documents in the Public Portal.</shortdesc>
+  <taskbody>
+    <context>
+      <p>You can view and download reference documents in the Public Portal.</p>
+    </context>
+    <steps>
+      <step>
+        <cmd>
+          Access the Public Portal.The 
+          <b>Home</b>
+           page is displayed.
+        </cmd>
+        <info>
+          <p>
+            <b>2.</b>
+            Click 
+            <b>Reference Documents</b>
+            .The 
+            <b>Reference Documents</b>
+             dialog box is displayed.
+          </p>
+        </info>
+      </step>
+      <step>
+        <cmd>Select the document that you want to view and download.A copy of the selected document is downloaded to your local drive.</cmd>
+      </step>
+      <step>
+        <cmd>
+          Click 
+          <b>OK</b>
+          .
+        </cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

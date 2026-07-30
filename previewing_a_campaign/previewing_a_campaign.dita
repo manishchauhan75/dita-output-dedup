@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task
+  PUBLIC '-//OASIS//DTD DITA 2.x Task//EN'
+  'task.dtd'>
+<task id="id-previewing_a_campaign">
+  <title>Previewing a Campaign</title>
+  <shortdesc>Previewing a campaign is done using either of the following types:</shortdesc>
+  <taskbody>
+    <context>
+      <p>Previewing a campaign is done using either of the following types:</p>
+      <ul>
+        <li>Based on the data that are entered.</li>
+        <li>Using the Public Portal.</li>
+      </ul>
+      <p>
+        <xref href="../publishing_a_campaign/publishing_a_campaign.dita" scope="local">To preview a campaign based on the data that are entered, refer to Publishing a Campaign</xref>
+        on page 21.
+      </p>
+      <p>Previewing a campaign using the Public Portal enables you to see how it appears to the general public.</p>
+    </context>
+    <steps>
+      <step>
+        <cmd>
+          In the 
+          <b>Home</b>
+           page, click 
+          <b>Home</b>
+          , and then click 
+          <b>All Campaigns</b>
+          .The 
+          <b>All Campaigns</b>
+           page is displayed.
+        </cmd>
+      </step>
+      <step>
+        <cmd>Enter a project name in the search field to look for an appropriate project.</cmd>
+      </step>
+      <step>
+        <cmd>
+          In the 
+          <b>All Projects</b>
+           section, select an appropriate project to view all the detailspertaining to that project.
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          Click 
+          <b>Reference Documents</b>
+           to view reference documents such as project design,project execution plan, and so on.
+        </cmd>
+      </step>
+      <step>
+        <cmd>To verify the project's location in the map, zoom in the map. Select the appropriateproject location in the map to view more details of the project.</cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

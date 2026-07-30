@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept
+  PUBLIC '-//OASIS//DTD DITA 2.x Concept//EN'
+  'concept.dtd'>
+<concept id="id-overview-6">
+  <title>Overview</title>
+  <shortdesc>You can delete a user account to prevent a user from accessing the application. On deleting an account, the user cannot log into the application.</shortdesc>
+  <conbody>
+    <p>You can delete a user account to prevent a user from accessing the application. On deleting an account, the user cannot log into the application.</p>
+  </conbody>
+</concept>

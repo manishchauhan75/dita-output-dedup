@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept
+  PUBLIC '-//OASIS//DTD DITA 2.x Concept//EN'
+  'concept.dtd'>
+<concept id="id-overview-7">
+  <title>Overview</title>
+  <shortdesc>You can manage the public portal template by changing the layout, logo, and header.</shortdesc>
+  <conbody>
+    <p>You can manage the public portal template by changing the layout, logo, and header.</p>
+  </conbody>
+</concept>

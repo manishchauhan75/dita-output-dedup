@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference
+  PUBLIC '-//OASIS//DTD DITA 2.x Reference//EN'
+  'reference.dtd'>
+<reference id="id-responding_to_comments">
+  <title>Responding to Comments</title>
+  <shortdesc>You can respond to a general public comment.</shortdesc>
+  <refbody>
+    <section id="sec_d510e9">
+      <p>You can respond to a general public comment.</p>
+    </section>
+    <section id="sec_d510e14">
+      <ol>
+        <li>
+          In the 
+          <b>Home</b>
+           page, click 
+          <b>Home</b>
+          , and then click 
+          <b>All Campaigns</b>
+          .The 
+          <b>All Campaigns</b>
+           page is displayed.
+        </li>
+        <li>
+          In the 
+          <b>Your Campaigns</b>
+           section, select the appropriate campaign in 
+          <b>ACCEPTING</b>
+          <b>COMMENTS</b>
+           status.
+        </li>
+        <li>
+          Click 
+          <b>View</b>
+          .The 
+          <b>Campaign Details</b>
+           page is displayed.
+        </li>
+        <li>
+          Select the 
+          <b>COMMENTS</b>
+           tab.The 
+          <b>Comments</b>
+           section displays the list of all the comments.
+        </li>
+        <li>To respond to a single comment, perform the following steps:</li>
+        <li>
+          Select the appropriate comment and click 
+          <b>Actions</b>
+          , and then click 
+          <b>Reply</b>
+          .The comment is displayed with option to respond.
+        </li>
+        <li>
+          Click 
+          <b>Reply</b>
+          .The box to enter your response is displayed.
+        </li>
+        <li>
+          Enter your response in the box and click 
+          <b>Send</b>
+          .The response is sent successfully.
+        </li>
+        <li>To respond to multiple comments, perform the following steps:</li>
+        <li>
+          Select all the appropriate comments from the list and click 
+          <b>Actions</b>
+          , and thenclick 
+          <b>Reply</b>
+          .The field to enter response is displayed.
+        </li>
+        <li>
+          Enter your response in the box and click 
+          <b>Send</b>
+          .
+        </li>
+      </ol>
+    </section>
+    <table id="tbl-030-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <tbody>
+          <row>
+            <entry/>
+            <entry>{{NOTE_CELL:note}}Note: You are notified through the Notifications icon whenever any response is received from the general public.</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </refbody>
+</reference>

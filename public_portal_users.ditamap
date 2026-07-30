@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map
+  PUBLIC '-//OASIS//DTD DITA 2.x Map//EN'
+  'map.dtd'>
+<map id="public_portal_users">
+  <title>Public Portal Users</title>
+  <topicref href="public_portal_users/public_portal_users-1.dita"/>
+</map>

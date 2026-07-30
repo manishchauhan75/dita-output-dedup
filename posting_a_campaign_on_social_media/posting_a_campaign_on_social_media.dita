@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference
+  PUBLIC '-//OASIS//DTD DITA 2.x Reference//EN'
+  'reference.dtd'>
+<reference id="id-posting_a_campaign_on_social_media">
+  <title>Posting a Campaign on Social Media</title>
+  <shortdesc>Posting campaigns on social media reduces time and effort to coordinate, collect, analyze, and report the information to the management. It also enables the agency users to reach a</shortdesc>
+  <refbody>
+    <section id="sec_d365e9">
+      <p>Posting campaigns on social media reduces time and effort to coordinate, collect, analyze, and report the information to the management. It also enables the agency users to reach a larger audience efficiently resulting in larger number of feedback and a detailed idea of general public sentiments.</p>
+    </section>
+    <section id="sec_d365e14">
+      <ol>
+        <li>
+          In the 
+          <b>Home</b>
+           page, click 
+          <b>Home</b>
+          , and then click 
+          <b>All Campaigns</b>
+          .The 
+          <b>All Campaigns</b>
+           page is displayed.
+        </li>
+        <li>
+          In the 
+          <b>All Campaigns</b>
+           page, select the appropriate campaign in 
+          <b>PUBLISHED</b>
+           status orin 
+          <b>ACCEPTING COMMENTS</b>
+           status and click .A drop-down list is displayed.
+        </li>
+      </ol>
+    </section>
+    <fig id="fig-016-">
+      <title>placeholder</title>
+      <image href="../assets/img_p0022_016.png" placement="break" width="19" height="19">
+        <alt>placeholder</alt>
+      </image>
+    </fig>
+    <section id="sec_d365e45">
+      <ol>
+        <li>
+          From the drop-down list, select 
+          <b>Post Campaign on Social Media</b>
+          .The 
+          <b>Promote &lt;campaign name&gt;</b>
+           page is displayed.
+        </li>
+      </ol>
+    </section>
+    <table id="tbl-025-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <tbody>
+          <row>
+            <entry/>
+            <entry>
+              <note type="note">In the PUBLIC PORTAL URL field, the URL for the campaign is displayed.</note>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <fig id="fig-017-">
+      <title>placeholder</title>
+      <image href="../assets/img_p0018_015.png" placement="break" width="19" height="18">
+        <alt>placeholder</alt>
+      </image>
+    </fig>
+    <section id="sec_d365e88">
+      <ol>
+        <li>
+          In the 
+          <b>IMAGE</b>
+           section, click the  icon to browse and upload an image for thecampaign promotion.
+        </li>
+        <li>
+          In the 
+          <b>DESCRIPTION</b>
+           section, modify the pre-populated description as required.
+        </li>
+      </ol>
+    </section>
+    <table id="tbl-026-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <tbody>
+          <row>
+            <entry/>
+            <entry>{{NOTE_CELL:note}}Note: The character limit for social media portals is as follows; Twitter – 280, LinkedIn – 3000, and Facebook – 500.</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <section id="sec_d365e124">
+      <ol>
+        <li>
+          To copy the public portal URL, in the 
+          <b>PUBLIC PORTAL URL</b>
+           section, perform thefollowing steps:
+        </li>
+      </ol>
+    </section>
+    <fig id="fig-018-">
+      <title>placeholder</title>
+      <image href="../assets/img_p0022_018.png" placement="break" width="38" height="42">
+        <alt>placeholder</alt>
+      </image>
+    </fig>
+    <section id="sec_d365e140">
+      <ol>
+        <li>Click .The URl is copied.</li>
+        <li>Paste the URL in the web browser to view the public portal.</li>
+        <li>To download the QR code, in the PUBLIC PORTAL URL section, perform the followingsteps:</li>
+      </ol>
+    </section>
+    <fig id="fig-019-">
+      <title>placeholder</title>
+      <image href="../assets/img_p0022_020.png" placement="break" width="38" height="42">
+        <alt>placeholder</alt>
+      </image>
+    </fig>
+    <section id="sec_d365e158">
+      <ol>
+        <li>Click .The QR code is displayed.</li>
+      </ol>
+    </section>
+    <fig id="fig-020-">
+      <title>placeholder</title>
+      <image href="../assets/img_p0022_021.png" placement="break" width="19" height="18">
+        <alt>placeholder</alt>
+      </image>
+    </fig>
+    <section id="sec_d365e171">
+      <ol>
+        <li>To download the QR code as an image, click .The QR code is downloaded as an image.</li>
+      </ol>
+    </section>
+    <fig id="fig-021-">
+      <title>placeholder</title>
+      <image href="../assets/img_p0022_022.png" placement="break" width="22" height="21">
+        <alt>placeholder</alt>
+      </image>
+    </fig>
+    <section id="sec_d365e184">
+      <ol>
+        <li>To download the QR code as a PDF, click .The QR code is downloaded as a PDF.</li>
+        <li>
+          In the 
+          <b>PROMOTE</b>
+           section, click 
+          <b>Post on &lt;social media icon&gt;</b>
+           to preview the post.The 
+          <b>&lt;social media icon&gt;Post Preview</b>
+           dialog box is displayed.
+        </li>
+        <li>
+          Click 
+          <b>Post</b>
+          .
+        </li>
+      </ol>
+    </section>
+  </refbody>
+</reference>

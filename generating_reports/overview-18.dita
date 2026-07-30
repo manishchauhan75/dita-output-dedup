@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept
+  PUBLIC '-//OASIS//DTD DITA 2.x Concept//EN'
+  'concept.dtd'>
+<concept id="id-overview-18">
+  <title>Overview</title>
+  <shortdesc>You can save a copy of the generated campaign and project reports.</shortdesc>
+  <conbody>
+    <p>You can save a copy of the generated campaign and project reports.</p>
+  </conbody>
+</concept>

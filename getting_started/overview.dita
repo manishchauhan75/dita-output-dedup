@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept
+  PUBLIC '-//OASIS//DTD DITA 2.x Concept//EN'
+  'concept.dtd'>
+<concept id="id-overview">
+  <title>Overview</title>
+  <shortdesc>The User Preferences page enables you to update personal information of your account.</shortdesc>
+  <conbody>
+    <p>
+      The 
+      <b>User Preferences</b>
+       page enables you to update personal information of your account.
+    </p>
+  </conbody>
+</concept>

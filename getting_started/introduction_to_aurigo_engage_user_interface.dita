@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference
+  PUBLIC '-//OASIS//DTD DITA 2.x Reference//EN'
+  'reference.dtd'>
+<reference id="id-introduction_to_aurigo_engage_user_interface">
+  <title>Introduction to Aurigo Engage User Interface</title>
+  <shortdesc>Every time you log in, you begin on the Aurigo Engage Home page. The Aurigo Engage application is configured based on the roles assigned to you and the campaigns managed by you.</shortdesc>
+  <refbody>
+    <section id="sec_d275e9">
+      <p>Every time you log in, you begin on the Aurigo Engage Home page. The Aurigo Engage application is configured based on the roles assigned to you and the campaigns managed by you.</p>
+    </section>
+    <section id="sec_d275e14">
+      <p>The Aurigo Engage Home page comprises various menu options as illustrated in the following sample display.</p>
+    </section>
+    <fig id="fig-003-">
+      <title>placeholder</title>
+      <image href="../assets/img_p0004_023.png" placement="break" width="1112" height="497">
+        <alt>placeholder</alt>
+      </image>
+    </fig>
+    <section id="sec_d275e24">
+      <p>The user interface of Aurigo Engage contains various elements that are described as follows:</p>
+    </section>
+    <table id="tbl-001-">
+      <tgroup cols="3">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <colspec colname="c3"/>
+        <thead>
+          <row>
+            <entry>Number</entry>
+            <entry>Item</entry>
+            <entry>Description</entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry>1</entry>
+            <entry>Profile Menu</entry>
+            <entry>You can view your profile and log out.</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <table id="tbl-002-">
+      <tgroup cols="3">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <colspec colname="c3"/>
+        <thead>
+          <row>
+            <entry>Number</entry>
+            <entry>Item</entry>
+            <entry>Description</entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry/>
+            <entry/>
+            <entry>
+              <p>Click your initials to view the options.</p>
+              <fig id="fig-004-">
+                <title>placeholder</title>
+                <image href="../assets/img_p0005_007.png" placement="break" width="181" height="167">
+                  <alt>placeholder</alt>
+                </image>
+              </fig>
+            </entry>
+          </row>
+          <row>
+            <entry>2</entry>
+            <entry>Notifications icon</entry>
+            <entry>You can view all notifications along with date and time. Click the Notifications icon to view all the notifications. Click View all to view all the notifications in the Notifications page.</entry>
+          </row>
+          <row>
+            <entry>3</entry>
+            <entry>Page Name</entry>
+            <entry>You can view the name of the page you are currently in.</entry>
+          </row>
+          <row>
+            <entry>4</entry>
+            <entry>Module Menu</entry>
+            <entry>You can access the various modules by using the module menu options.</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <fig id="fig-005-">
+      <title>placeholder</title>
+      <image href="../assets/img_p0005_008.png" placement="break" width="425" height="276">
+        <alt>placeholder</alt>
+      </image>
+    </fig>
+    <table id="tbl-003-">
+      <tgroup cols="3">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <colspec colname="c3"/>
+        <thead>
+          <row>
+            <entry>Number</entry>
+            <entry>Item</entry>
+            <entry>Description</entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry>5</entry>
+            <entry>Search field</entry>
+            <entry>You can use this field to search for a particular campaign.</entry>
+          </row>
+          <row>
+            <entry>6</entry>
+            <entry>Filter Option</entry>
+            <entry>
+              <p>You can filter the campaigns by using this option. Click Filter to view the filter options.</p>
+              <fig id="fig-006-">
+                <title>placeholder</title>
+                <image href="../assets/img_p0006_010.png" placement="break" width="208" height="273">
+                  <alt>placeholder</alt>
+                </image>
+              </fig>
+            </entry>
+          </row>
+          <row>
+            <entry>7</entry>
+            <entry>Sort by drop-down list</entry>
+            <entry>
+              <p>You can sort the campaigns by using this drop-down list. Click and select the appropriate option from the drop-down list.</p>
+              <fig id="fig-007-">
+                <title>placeholder</title>
+                <image href="../assets/img_p0006_012.png" placement="break" width="171" height="190">
+                  <alt>placeholder</alt>
+                </image>
+              </fig>
+            </entry>
+          </row>
+          <row>
+            <entry>8</entry>
+            <entry>Create New Campaign</entry>
+            <entry>You can create a new campaign by using this option. For information</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <table id="tbl-004-">
+      <tgroup cols="3">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <colspec colname="c3"/>
+        <thead>
+          <row>
+            <entry>Number</entry>
+            <entry>Item</entry>
+            <entry>Description</entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry/>
+            <entry/>
+            <entry>about creating a campaign, refer to Creating a Campaign.</entry>
+          </row>
+          <row>
+            <entry>9</entry>
+            <entry>Campaign Tile</entry>
+            <entry>You can view the campaign name, status of the campaign, number of comments, commenting period, endorsement percentage, and number of projects. Click View to view the campaign.</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </refbody>
+</reference>

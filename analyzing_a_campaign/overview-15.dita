@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept
+  PUBLIC '-//OASIS//DTD DITA 2.x Concept//EN'
+  'concept.dtd'>
+<concept id="id-overview-15">
+  <title>Overview</title>
+  <shortdesc>You can analyze campaigns by comments for the campaigns in the ACCEPTING COMMENTS status.</shortdesc>
+  <conbody>
+    <p>
+      You can analyze campaigns by comments for the campaigns in the 
+      <b>ACCEPTING</b>
+      <b>COMMENTS</b>
+       status.
+    </p>
+  </conbody>
+</concept>

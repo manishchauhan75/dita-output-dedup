@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task
+  PUBLIC '-//OASIS//DTD DITA 2.x Task//EN'
+  'task.dtd'>
+<task id="id-searching_a_project">
+  <title>Searching a Project</title>
+  <shortdesc>You can search for projects in the Public Portal.</shortdesc>
+  <taskbody>
+    <context>
+      <p>You can search for projects in the Public Portal.</p>
+    </context>
+    <steps>
+      <step>
+        <cmd>
+          Access the Public Portal.The 
+          <b>Home</b>
+           page is displayed.
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          In the 
+          <b>Search for projects</b>
+           field, enter the name of the appropriate project.
+        </cmd>
+      </step>
+      <step>
+        <cmd>Select the project.The details of the appropriate project is displayed.</cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

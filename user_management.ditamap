@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map
+  PUBLIC '-//OASIS//DTD DITA 2.x Map//EN'
+  'map.dtd'>
+<map id="user_management">
+  <title>User Management</title>
+  <topicref href="user_management/user_management.dita">
+    <topicref href="user_management/adding_users.dita">
+      <topicref href="user_management/overview-4.dita"/>
+      <topicref href="user_management/steps-4.dita"/>
+    </topicref>
+    <topicref href="user_management/updating_user_details.dita">
+      <topicref href="user_management/overview-5.dita"/>
+      <topicref href="user_management/steps-5.dita"/>
+    </topicref>
+    <topicref href="user_management/deleting_a_user.dita">
+      <topicref href="user_management/overview-6.dita"/>
+      <topicref href="user_management/steps-6.dita"/>
+    </topicref>
+  </topicref>
+</map>

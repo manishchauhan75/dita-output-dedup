@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic
+  PUBLIC '-//OASIS//DTD DITA 2.x Topic//EN'
+  'topic.dtd'>
+<topic id="id-user_management">
+  <title>User Management</title>
+  <shortdesc>The Users page enables you to perform the following tasks:</shortdesc>
+  <body>
+    <p>
+      The 
+      <b>Users</b>
+       page enables you to perform the following tasks:
+    </p>
+    <ul>
+      <li>
+        <xref href="adding_users.dita" scope="local">Add Users</xref>
+      </li>
+      <li>
+        <xref href="updating_user_details.dita" scope="local">Edit Users</xref>
+      </li>
+      <li>
+        <xref href="deleting_a_user.dita" scope="local">Delete Users</xref>
+      </li>
+    </ul>
+  </body>
+</topic>

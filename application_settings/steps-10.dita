@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference
+  PUBLIC '-//OASIS//DTD DITA 2.x Reference//EN'
+  'reference.dtd'>
+<reference id="id-steps-10">
+  <title>Steps</title>
+  <refbody>
+    <section id="sec_d95e7">
+      <ol>
+        <li>
+          In the 
+          <b>Home</b>
+           page, click 
+          <b>Settings</b>
+          , and then select 
+          <b>Application Settings</b>
+          .The 
+          <b>Application Settings</b>
+           page is displayed.
+        </li>
+        <li>
+          In the 
+          <b>Project Fields</b>
+           section, click 
+          <b>Add Field</b>
+          .The 
+          <b>Add Project Field</b>
+           dialog box is displayed.
+        </li>
+        <li>
+          In the 
+          <b>FORM FIELD NAME</b>
+           field, enter the field name.
+        </li>
+        <li>
+          Click 
+          <b>Add</b>
+          .
+        </li>
+      </ol>
+    </section>
+    <table id="tbl-012-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <tbody>
+          <row>
+            <entry/>
+            <entry>
+              <note type="note">The new form field is added to the Project Fields section.</note>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </refbody>
+</reference>

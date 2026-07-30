@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference
+  PUBLIC '-//OASIS//DTD DITA 2.x Reference//EN'
+  'reference.dtd'>
+<reference id="id-steps-5">
+  <title>Steps</title>
+  <refbody>
+    <section id="sec_d570e7">
+      <ol>
+        <li>
+          In the 
+          <b>Home</b>
+           page, click 
+          <b>Settings</b>
+          , and then select 
+          <b>Users</b>
+          .The 
+          <b>Users</b>
+           page is displayed.
+        </li>
+      </ol>
+    </section>
+    <fig id="fig-008-">
+      <title>placeholder</title>
+      <image href="../assets/img_p0012_013.png" placement="break" width="28" height="28">
+        <alt>placeholder</alt>
+      </image>
+    </fig>
+    <section id="sec_d570e29">
+      <ol>
+        <li>
+          In the 
+          <b>Users</b>
+           page, select the appropriate user, and click .The 
+          <b>Edit User Details</b>
+           page is displayed.
+        </li>
+        <li>Select the appropriate fields to edit.</li>
+      </ol>
+    </section>
+    <table id="tbl-009-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <tbody>
+          <row>
+            <entry/>
+            <entry>{{NOTE_CELL:note}}Note: The EMAIL address of the user cannot be updated once the user account is created.</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <section id="sec_d570e64">
+      <ol>
+        <li>
+          Click 
+          <b>Save</b>
+          .
+        </li>
+      </ol>
+    </section>
+    <table id="tbl-010-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <tbody>
+          <row>
+            <entry/>
+            <entry>
+              <note type="note">By default, the user is disabled in the system.</note>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <section id="sec_d570e100">
+      <ol>
+        <li>Click the confirmation link sent to the registered email to confirm the details.</li>
+      </ol>
+    </section>
+    <table id="tbl-011-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <tbody>
+          <row>
+            <entry/>
+            <entry>{{NOTE_CELL:note}}Note: After successful confirmation, the user account is enabled in the application.</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </refbody>
+</reference>

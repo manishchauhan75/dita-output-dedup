@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept
+  PUBLIC '-//OASIS//DTD DITA 2.x Concept//EN'
+  'concept.dtd'>
+<concept id="id-user_roles">
+  <title>User Roles</title>
+  <shortdesc>The application supports the following roles for a user:</shortdesc>
+  <conbody>
+    <p>The application supports the following roles for a user:</p>
+    <ul>
+      <li>
+        <xref href="user_roles.dita" scope="local">Super User</xref>
+      </li>
+      <li>
+        <xref href="../user_management/user_management.dita" scope="local">Campaign Manager</xref>
+      </li>
+      <li>
+        <xref href="../user_management/user_management.dita" scope="local">Reviewer</xref>
+      </li>
+    </ul>
+    <p>The Super User is authorized to access the user administration module in the application. The Super User is responsible for all the user management activities such as user creation, modification, and deletion. A Super User can create another super user in the system by assigning Administrator role to a user.</p>
+    <p>
+      The Campaign Manager is responsible for managing and supervising tasks, features, andother related elements appropriate to a specific campaign. The Campaign Manager isrestricted to use 
+      <b>Application Settings</b>
+      .
+    </p>
+    <p>
+      The Reviewer can review a campaign, review a project in a campaign, generate reports, andsee insights. The Reviewer is restricted to use 
+      <b>Application Settings</b>
+      .
+    </p>
+  </conbody>
+</concept>

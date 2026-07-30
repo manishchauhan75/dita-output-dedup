@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task
+  PUBLIC '-//OASIS//DTD DITA 2.x Task//EN'
+  'task.dtd'>
+<task id="id-steps-15">
+  <title>Steps</title>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>Generate the appropriate report.</cmd>
+        <info>
+          <fig id="fig-024-">
+            <title>placeholder</title>
+            <image href="../assets/img_p0022_022.png" placement="break" width="22" height="21">
+              <alt>placeholder</alt>
+            </image>
+          </fig>
+        </info>
+      </step>
+      <step>
+        <cmd>
+          In the report toolbar, click 
+          <b>Print Report</b>
+          .
+        </cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map
+  PUBLIC '-//OASIS//DTD DITA 2.x Map//EN'
+  'map.dtd'>
+<map id="introduction">
+  <title>Introduction</title>
+  <topicref href="introduction/introduction.dita">
+    <topicref href="introduction/introduction_to_aurigo_engage.dita"/>
+  </topicref>
+</map>

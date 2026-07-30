@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task
+  PUBLIC '-//OASIS//DTD DITA 2.x Task//EN'
+  'task.dtd'>
+<task id="id-adding_users">
+  <title>Adding Users</title>
+  <taskbody>
+    <context>
+      <p/>
+    </context>
+  </taskbody>
+</task>

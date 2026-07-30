@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference
+  PUBLIC '-//OASIS//DTD DITA 2.x Reference//EN'
+  'reference.dtd'>
+<reference id="id-publishing_a_campaign">
+  <title>Publishing a Campaign</title>
+  <shortdesc>You can preview the campaign details in the public portal and publish the campaign. Once published, the campaign will be available for the general public to provide their feedback </shortdesc>
+  <refbody>
+    <section id="sec_d480e9">
+      <p>You can preview the campaign details in the public portal and publish the campaign. Once published, the campaign will be available for the general public to provide their feedback during the commenting period specified for the campaign.</p>
+    </section>
+    <section id="sec_d480e14">
+      <ol>
+        <li>
+          In the 
+          <b>Preview &amp; Publish</b>
+           tab, click 
+          <b>Preview Public Portal</b>
+           to preview the portal.The 
+          <b>Public Portal</b>
+           page opens in a new tab.
+        </li>
+        <li>
+          In the 
+          <b>Public Portal</b>
+           page, verify the following points:
+        </li>
+        <li>
+           Check whether all the campaign details are visible in the public portal as per the
+          <xref href="../public_portal_settings/public_portal_settings.dita" scope="local">public portal template and layout selected in the Public Portal Settings on page</xref>
+          14.
+        </li>
+        <li>Also, check whether you can view the location of the project in the map, andwhen you select the location in the map, the relevant project details are selectedin the project list.</li>
+        <li>
+          In the 
+          <b>Preview &amp; Publish</b>
+           tab, select the check boxes to confirm that all the detailssuch as 
+          <b>Campaign Details</b>
+          , 
+          <b>Project List</b>
+          , and 
+          <b>Public Portal</b>
+           pertaining to the campaignare reviewed.
+        </li>
+        <li>
+           To review the terms of use set for the general public, click 
+          <b>Terms of Use</b>
+           URL. If it isnot defined, then click 
+          <b>Application Settings</b>
+          <xref href="../application_settings/terms_of_use_settings.dita" scope="local"> in the dialog box to navigate to the Terms</xref>
+          <xref href="../application_settings/terms_of_use_settings.dita" scope="local">of Use section.</xref>
+        </li>
+      </ol>
+    </section>
+    <table id="tbl-023-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <tbody>
+          <row>
+            <entry/>
+            <entry>{{NOTE_CELL:note}}Note: The campaign is saved in Draft status when you navigate to update the terms of use.</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <section id="sec_d480e87">
+      <ol>
+        <li>
+          Click 
+          <b>Publish</b>
+          .The confirmation dialog box is displayed.The campaign is saved in 
+          <b>PUBLISHED</b>
+           status.The status of the campaign changes from 
+          <b>PUBLISHED</b>
+           status to 
+          <b>ACCEPTING</b>
+          <b>COMMENTS</b>
+           status during the commenting period selected for the campaign.
+        </li>
+      </ol>
+    </section>
+    <table id="tbl-024-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <tbody>
+          <row>
+            <entry/>
+            <entry>{{NOTE_CELL:note}}Note: You are notified in the Notifications icon: • From the last two days before a campaign goes live • From the last four days before a campaign's commenting period ends</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <section id="sec_d480e127">
+      <p>
+        For more information about promoting a campaign on social media platforms, refer
+        <xref href="../posting_a_campaign_on_social_media/posting_a_campaign_on_social_media.dita" scope="local">to Posting a Campaign on Social Media on page 22.</xref>
+      </p>
+    </section>
+  </refbody>
+</reference>

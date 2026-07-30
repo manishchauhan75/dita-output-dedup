@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task
+  PUBLIC '-//OASIS//DTD DITA 2.x Task//EN'
+  'task.dtd'>
+<task id="id-withdrawing_a_campaign">
+  <title>Withdrawing a Campaign</title>
+  <shortdesc>You can withdraw a published or an ongoing campaign. If a campaign is no longer valid or you wish to update the campaign, then you can withdraw it. After the campaign is withdrawn,</shortdesc>
+  <taskbody>
+    <context>
+      <p>You can withdraw a published or an ongoing campaign. If a campaign is no longer valid or you wish to update the campaign, then you can withdraw it. After the campaign is withdrawn, you can update it accordingly.</p>
+      <p>
+        When a campaign is withdrawn from 
+        <b>PUBLISHED</b>
+         status, the campaign is moved to 
+        <b>DRAFT</b>
+        status.
+      </p>
+      <p>
+        When an ongoing campaign is withdrawn from 
+        <b>ACCEPTING COMMENTS</b>
+         status, thecampaign is moved to 
+        <b>WITHDRAWN</b>
+         status.
+      </p>
+    </context>
+    <steps>
+      <step>
+        <cmd>
+          In the 
+          <b>Home</b>
+           page, click 
+          <b>Home</b>
+          , and then click 
+          <b>All Campaigns.</b>
+          The 
+          <b>All Campaigns</b>
+           page is displayed.
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          In the 
+          <b>Your campaigns</b>
+           section, select the campaign either in 
+          <b>PUBLISHED</b>
+           status or in
+          <b>ACCEPTING COMMENTS</b>
+           status and click .
+        </cmd>
+        <info>
+          <fig id="fig-022-">
+            <title>placeholder</title>
+            <image href="../assets/img_p0022_016.png" placement="break" width="19" height="19">
+              <alt>placeholder</alt>
+            </image>
+          </fig>
+        </info>
+      </step>
+      <step>
+        <cmd>
+          From the drop-down list, select 
+          <b>Withdraw Campaign</b>
+          .A confirmation dialog box is displayed.
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          Click 
+          <b>Yes</b>
+          .The campaign is withdrawn successfully.
+        </cmd>
+        <info>
+          <ul>
+            <li>
+              <xref href="../publishing_a_campaign/publishing_a_campaign.dita" scope="local">For information on publishing a campaign, refer to Publishing a Campaign on</xref>
+            </li>
+          </ul>
+          <p>page 21.</p>
+          <ul>
+            <li>
+              <xref href="../deleting_a_campaign/deleting_a_campaign.dita" scope="local">For information on deleting a campaign, refer to Deleting a Campaign on page</xref>
+            </li>
+          </ul>
+          <p>25.</p>
+        </info>
+      </step>
+    </steps>
+  </taskbody>
+</task>

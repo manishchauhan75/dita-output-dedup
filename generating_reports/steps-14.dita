@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task
+  PUBLIC '-//OASIS//DTD DITA 2.x Task//EN'
+  'task.dtd'>
+<task id="id-steps-14">
+  <title>Steps</title>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>
+          In the 
+          <b>Home</b>
+           page, click 
+          <b>Home</b>
+          , and then click 
+          <b>All Campaigns</b>
+          .The 
+          <b>All Campaigns</b>
+           page is displayed.
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          In 
+          <b>Your campaigns</b>
+           section, select a campaign and click 
+          <b>View</b>
+          .The 
+          <b>Campaign Details</b>
+           page is displayed.
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          Select the 
+          <b>Reports</b>
+           tab.The 
+          <b>Reports</b>
+           section displays list of all the reports.
+        </cmd>
+      </step>
+      <step>
+        <cmd>Select the appropriate report to generate and view the report.</cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept
+  PUBLIC '-//OASIS//DTD DITA 2.x Concept//EN'
+  'concept.dtd'>
+<concept id="id-overview-11">
+  <title>Overview</title>
+  <shortdesc>The Project Fields section is optional. This section enables you to add fields to display additional project details in the public portal.</shortdesc>
+  <conbody>
+    <p>
+      The 
+      <b>Project Fields</b>
+       section is optional. This section enables you to add fields to displayadditional project details in the public portal.
+    </p>
+  </conbody>
+</concept>

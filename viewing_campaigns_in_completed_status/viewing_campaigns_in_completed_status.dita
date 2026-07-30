@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task
+  PUBLIC '-//OASIS//DTD DITA 2.x Task//EN'
+  'task.dtd'>
+<task id="id-viewing_campaigns_in_completed_status">
+  <title>Viewing Campaigns in Completed Status</title>
+  <shortdesc>Viewing campaigns in the COMPLETED status enables you to view the campaign with the same information as the campaigns in the ACCEPTING COMMENTS status. However, the comments from t</shortdesc>
+  <taskbody>
+    <context>
+      <p>
+        Viewing campaigns in the 
+        <b>COMPLETED</b>
+         status enables you to view the campaign with thesame information as the campaigns in the 
+        <b>ACCEPTING COMMENTS</b>
+         status. However, thecomments from the general public are restricted.
+      </p>
+      <p>
+        <xref href="../viewing_campaigns_in_accepting_comments_status/viewing_campaigns_in_accepting_comments_status.dita" scope="local">For more information, refer to Viewing Campaigns in Accepting Comments Status on page</xref>
+        27.
+      </p>
+    </context>
+    <steps-informal>
+      <p>
+        Viewing campaigns in the 
+        <b>COMPLETED</b>
+         status enables you to view the campaign with thesame information as the campaigns in the 
+        <b>ACCEPTING COMMENTS</b>
+         status. However, thecomments from the general public are restricted.
+      </p>
+      <p>
+        <xref href="../viewing_campaigns_in_accepting_comments_status/viewing_campaigns_in_accepting_comments_status.dita" scope="local">For more information, refer to Viewing Campaigns in Accepting Comments Status on page</xref>
+        27.
+      </p>
+    </steps-informal>
+  </taskbody>
+</task>

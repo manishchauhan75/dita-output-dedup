@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept
+  PUBLIC '-//OASIS//DTD DITA 2.x Concept//EN'
+  'concept.dtd'>
+<concept id="id-analyzing_a_campaign">
+  <title>Analyzing a Campaign</title>
+  <shortdesc>Campaign analysis enables the Campaign Manager to analyze ongoing campaigns and withdraw or post an ongoing campaign.</shortdesc>
+  <conbody>
+    <p>Campaign analysis enables the Campaign Manager to analyze ongoing campaigns and withdraw or post an ongoing campaign.</p>
+    <p>Campaign analysis involves the following:</p>
+    <ul>
+      <li>
+        <xref href="viewing_promotional_details.dita" scope="local">Viewing Promotion Details</xref>
+      </li>
+      <li>
+        <xref href="analyzing_a_campaign_by_projects.dita" scope="local">Analyzing a Campaign by Projects</xref>
+      </li>
+      <li>
+        <xref href="analyzing_a_campaign_by_comments.dita" scope="local">Analyzing a Campaign by Comments</xref>
+      </li>
+    </ul>
+  </conbody>
+</concept>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map
+  PUBLIC '-//OASIS//DTD DITA 2.x Map//EN'
+  'map.dtd'>
+<map id="application_settings">
+  <title>Application Settings</title>
+  <topicref href="application_settings/application_settings.dita">
+    <topicref href="application_settings/general_settings.dita">
+      <topicref href="application_settings/overview-10.dita"/>
+      <topicref href="application_settings/steps-9.dita"/>
+    </topicref>
+    <topicref href="application_settings/project_fields.dita">
+      <topicref href="application_settings/overview-11.dita"/>
+      <topicref href="application_settings/steps-10.dita"/>
+    </topicref>
+    <topicref href="application_settings/terms_of_use_settings.dita">
+      <topicref href="application_settings/overview-12.dita"/>
+      <topicref href="application_settings/steps-11.dita"/>
+    </topicref>
+  </topicref>
+</map>

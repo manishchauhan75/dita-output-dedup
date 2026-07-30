@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept
+  PUBLIC '-//OASIS//DTD DITA 2.x Concept//EN'
+  'concept.dtd'>
+<concept id="id-generating_reports">
+  <title>Generating Reports</title>
+  <shortdesc>You can generate reports for different information views for all the campaigns in the application. Aurigo Engage provides report filters to generate reports with specific informati</shortdesc>
+  <conbody>
+    <p>You can generate reports for different information views for all the campaigns in the application. Aurigo Engage provides report filters to generate reports with specific information.</p>
+    <p>The standard report functions include the following:</p>
+    <ul>
+      <li>
+        <xref href="generating_a_report.dita" scope="local">Generate a Report</xref>
+      </li>
+      <li>
+        <xref href="printing_a_report.dita" scope="local">Print a Report</xref>
+      </li>
+      <li>
+        <xref href="saving_a_report.dita" scope="local">Save a report in various formats</xref>
+      </li>
+    </ul>
+  </conbody>
+</concept>

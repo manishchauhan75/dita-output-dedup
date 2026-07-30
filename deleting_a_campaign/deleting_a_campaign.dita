@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task
+  PUBLIC '-//OASIS//DTD DITA 2.x Task//EN'
+  'task.dtd'>
+<task id="id-deleting_a_campaign">
+  <title>Deleting a Campaign</title>
+  <shortdesc>You can delete a campaign in the All Campaigns page.</shortdesc>
+  <taskbody>
+    <context>
+      <p>
+        You can delete a campaign in the 
+        <b>All Campaigns</b>
+         page.
+      </p>
+    </context>
+    <steps>
+      <step>
+        <cmd>
+          In the 
+          <b>Home</b>
+           page, click 
+          <b>Home</b>
+          , and then click 
+          <b>All Campaigns</b>
+          .The 
+          <b>All Campaigns</b>
+           page is displayed.
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          In the 
+          <b>Your campaigns </b>
+           section, select the appropriate campaign in 
+          <b>DRAFT</b>
+           status,and click  .
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          From the drop-down list, select 
+          <b>Delete Campaign</b>
+          .A confirmation dialog box is displayed.
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          Click 
+          <b>Yes</b>
+          .
+        </cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

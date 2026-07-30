@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference
+  PUBLIC '-//OASIS//DTD DITA 2.x Reference//EN'
+  'reference.dtd'>
+<reference id="id-creating_a_campaign">
+  <title>Creating a Campaign</title>
+  <shortdesc>This feature enables you to create a campaign with project related information.</shortdesc>
+  <refbody>
+    <section id="sec_d180e9">
+      <p>This feature enables you to create a campaign with project related information.</p>
+    </section>
+    <table id="tbl-014-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <tbody>
+          <row>
+            <entry/>
+            <entry>
+              <note type="note">Ensure all the project fields are created in the Application Settings.</note>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <section id="sec_d180e38">
+      <ol>
+        <li>
+          In the 
+          <b>Home</b>
+           page, click the 
+          <b>Create New Campaign</b>
+           tab.The 
+          <b>Create a New Campaign</b>
+           page is displayed.
+        </li>
+        <li>Provide the appropriate information in the fields, as described in the following table.</li>
+      </ol>
+    </section>
+    <table id="tbl-015-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <thead>
+          <row>
+            <entry>Field Name</entry>
+            <entry>Description</entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry>CAMPAIGN TITLE</entry>
+            <entry>Enter the name of the campaign.</entry>
+          </row>
+          <row>
+            <entry>START DATE</entry>
+            <entry>Select the start date of the campaign. The campaign starts on this date and</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <table id="tbl-016-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <thead>
+          <row>
+            <entry>Field Name</entry>
+            <entry>Description</entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry/>
+            <entry>is open to the general public to provide feedback.</entry>
+          </row>
+          <row>
+            <entry>END DATE</entry>
+            <entry>Select the end date of the campaign. The campaign ends on this date, and general public cannot provide feedback. Note: Based on the selected START DATE and END DATE, the CAMPAIGN PERIOD(IN DAYS) field displays the number of days calculated based on the calendar dates.</entry>
+          </row>
+          <row>
+            <entry>DESCRIPTION</entry>
+            <entry>Enter a description of the campaign explaining about the proposal and purpose of associated projects along with the supporting documents.</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <table id="tbl-017-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <tbody>
+          <row>
+            <entry/>
+            <entry>{{NOTE_CELL:note}}Note: Based on the selected START DATE and END DATE, the CAMPAIGN PERIOD(IN DAYS) field displays the number of days calculated based on the calendar dates.</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <fig id="fig-012-">
+      <title>placeholder</title>
+      <image href="../assets/img_p0018_015.png" placement="break" width="19" height="18">
+        <alt>placeholder</alt>
+      </image>
+    </fig>
+    <section id="sec_d180e162">
+      <ol>
+        <li>
+          In the 
+          <b>ATTACHMENTS </b>
+          section, drag and drop files or click  to browse and attachfiles.
+        </li>
+      </ol>
+    </section>
+    <table id="tbl-018-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <tbody>
+          <row>
+            <entry/>
+            <entry>{{NOTE_CELL:note}}Note: To provide additional details about the campaign, you can attach all supporting documents to be shared on the public platform.</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <section id="sec_d180e193">
+      <ol>
+        <li>
+           Click 
+          <b>Next</b>
+          .The 
+          <b>Add Projects</b>
+           tab is displayed.You can now add details of proposed projects to the campaign. To add projects to
+          <xref href="../managing_projects_in_a_campaign/managing_projects_in_a_campaign.dita" scope="local">the campaign, refer to Managing Projects for a New Campaign.</xref>
+          The campaign is saved in 
+          <b>DRAFT</b>
+           status.
+        </li>
+      </ol>
+    </section>
+  </refbody>
+</reference>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task
+  PUBLIC '-//OASIS//DTD DITA 2.x Task//EN'
+  'task.dtd'>
+<task id="id-steps-3">
+  <title>Steps</title>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>
+          In the 
+          <b>Home</b>
+           page, click the initials of the username at the top right corner of thepage.
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          Click 
+          <b>Sign Out</b>
+          .This ends the user-session and logs the user out from the application.
+        </cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

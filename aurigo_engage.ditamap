@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map
+  PUBLIC '-//OASIS//DTD DITA 2.x Map//EN'
+  'map.dtd'>
+<map id="aurigo_engage">
+  <title>Aurigo Engage</title>
+  <topicref href="aurigo_engage/aurigo_engage.dita"/>
+</map>

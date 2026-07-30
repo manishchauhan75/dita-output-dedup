@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task
+  PUBLIC '-//OASIS//DTD DITA 2.x Task//EN'
+  'task.dtd'>
+<task id="id-viewing_analytics_for_campaigns_and_projects">
+  <title>Viewing Analytics for Campaigns and Projects</title>
+  <shortdesc>Viewing analytics for a campaign is essentially analyzing the entire campaign. A campaign may consist of a single project or grouped in multiple projects.</shortdesc>
+  <taskbody>
+    <context>
+      <p>Viewing analytics for a campaign is essentially analyzing the entire campaign. A campaign may consist of a single project or grouped in multiple projects.</p>
+      <p>
+        <xref href="../analyzing_a_campaign/analyzing_a_campaign_by_comments.dita" scope="local">To view analytics for a campaign or a project in a campaign, refer to Analyzing a Campaign</xref>
+        <xref href="../analyzing_a_campaign/analyzing_a_campaign_by_comments.dita" scope="local">by Comments.</xref>
+      </p>
+    </context>
+    <steps-informal>
+      <p>Viewing analytics for a campaign is essentially analyzing the entire campaign. A campaign may consist of a single project or grouped in multiple projects.</p>
+      <p>
+        <xref href="../analyzing_a_campaign/analyzing_a_campaign_by_comments.dita" scope="local">To view analytics for a campaign or a project in a campaign, refer to Analyzing a Campaign</xref>
+        <xref href="../analyzing_a_campaign/analyzing_a_campaign_by_comments.dita" scope="local">by Comments.</xref>
+      </p>
+    </steps-informal>
+  </taskbody>
+</task>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept
+  PUBLIC '-//OASIS//DTD DITA 2.x Concept//EN'
+  'concept.dtd'>
+<concept id="id-campaign_reports">
+  <title>Campaign Reports</title>
+  <shortdesc>You can generate various campaign reports that illustrate various information views. These reports enable you to generate and download reports specific to a campaign and projects i</shortdesc>
+  <conbody>
+    <p>You can generate various campaign reports that illustrate various information views. These reports enable you to generate and download reports specific to a campaign and projects in a campaign. You can also download a copy of the report and print a report.</p>
+    <p>
+      <xref href="../generating_reports/generating_reports.dita" scope="local">For information on generating, downloading, and printing a report, refer to Generating</xref>
+      <xref href="../generating_reports/generating_reports.dita" scope="local">Reports.</xref>
+    </p>
+    <p>You can generate the following reports:</p>
+    <ul>
+      <li>Campaign Report</li>
+      <li>Campaign Overview - This report helps the user to fetch campaign level information such as commenting period, number of projects, endorsement percentage, and overall sentiment of the campaign. It lists also all the projects in the campaign, number of received comments, average rating, endorsement percentage, and sentiment of each project.</li>
+      <li>Projects Report</li>
+      <li>Positive Sentiment - This report filters out details such as number of comments, average rating, and endorsement percentage of all the projects in the campaign having overall positive sentiments from the users. The report contains campaign details along with projects list having positive sentiments.</li>
+      <li>Negative Sentiment - This report filters out details such as number of comments, average rating, and endorsement percentage of all the projects in the campaign having overall negative sentiments from the users. The report contains campaign details along with projects list having negative sentiments.</li>
+      <li>Neutral Sentiment - This report filters out details such as number of comments, average rating, and endorsement percentage of all the projects in the campaign</li>
+    </ul>
+    <p>having neutral sentiments from the users. The report contains campaign details along with projects list having neutral sentiments.</p>
+    <ul>
+      <li>High Rated (&gt;3.5) - This report filters out details such as number of comments, average rating, and endorsement percentage of all the projects in the campaign having average rating more than 3.5 from the users. The report contains campaign details along with the list of filtered projects.</li>
+      <li>Low Rated (&lt;3.5) - This report filters out details such as number of comments, average rating, and endorsement percentage of all the projects in the campaign having average rating less than 3.5 from the users. The report contains campaign details along with the list of filtered projects.</li>
+      <li>Comments Report</li>
+      <li>Project Comments - This report lists all the comments received from the general public user for each project. All the comments are reported under the project along with user information, comments sentiment, and rating.</li>
+      <li>Category wise comments - This report lists all the comments by category received from the general public user for each project. All the comments are segregated as per the categories defined along with user information, comments sentiment, and rating.</li>
+      <li>Custom Report</li>
+      <li>Project Comments (You can select a specific project to view the comments.)</li>
+      <li>This report enables the user to select a particular project and fetch all user comments received for that project. All the comments are reported under the project along with user information, comments sentiment, and rating.</li>
+    </ul>
+  </conbody>
+</concept>

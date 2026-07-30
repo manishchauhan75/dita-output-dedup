@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept
+  PUBLIC '-//OASIS//DTD DITA 2.x Concept//EN'
+  'concept.dtd'>
+<concept id="id-overview-4">
+  <title>Overview</title>
+  <shortdesc>You can create an account for a user to log into and use the Aurigo Engage application.</shortdesc>
+  <conbody>
+    <p>You can create an account for a user to log into and use the Aurigo Engage application.</p>
+  </conbody>
+</concept>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task
+  PUBLIC '-//OASIS//DTD DITA 2.x Task//EN'
+  'task.dtd'>
+<task id="id-viewing_campaigns_in_accepting_comments_status">
+  <title>Viewing Campaigns in Accepting Comments Status</title>
+  <shortdesc>Viewing Campaigns in the ACCEPTING COMMENTS status enables you to view the comments and ratings provided by general public for a project in the campaign.</shortdesc>
+  <taskbody>
+    <context>
+      <p>
+        Viewing Campaigns in the 
+        <b>ACCEPTING COMMENTS</b>
+         status enables you to view thecomments and ratings provided by general public for a project in the campaign.
+      </p>
+    </context>
+    <steps>
+      <step>
+        <cmd>
+          In the 
+          <b>Home</b>
+           page, click 
+          <b>Home</b>
+          , and then click 
+          <b>All Campaigns</b>
+          .The 
+          <b>All Campaigns</b>
+           page is displayed.
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          In the 
+          <b>Your campaigns</b>
+           section, select the appropriate campaign in 
+          <b>ACCEPTING</b>
+          <b>COMMENTS</b>
+           status, and click 
+          <b>View</b>
+          .The 
+          <b>Campaign Details</b>
+           page is displayed.The following information is available:
+        </cmd>
+        <info>
+          <table id="tbl-028-">
+            <tgroup cols="2">
+              <colspec colname="c1"/>
+              <colspec colname="c2"/>
+              <thead>
+                <row>
+                  <entry>Tabs</entry>
+                  <entry>Description</entry>
+                </row>
+              </thead>
+              <tbody>
+                <row>
+                  <entry>CAMPAIGN DETAILS</entry>
+                  <entry>Displays the campaign details.</entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </table>
+          <table id="tbl-029-">
+            <tgroup cols="2">
+              <colspec colname="c1"/>
+              <colspec colname="c2"/>
+              <thead>
+                <row>
+                  <entry>Tabs</entry>
+                  <entry>Description</entry>
+                </row>
+              </thead>
+              <tbody>
+                <row>
+                  <entry>PROJECT LIST</entry>
+                  <entry>Displays the list of available projects.</entry>
+                </row>
+                <row>
+                  <entry>COMMENTS</entry>
+                  <entry>Displays the list of comments for the campaign.</entry>
+                </row>
+                <row>
+                  <entry>ANALYTICS</entry>
+                  <entry>Displays analytical information based on the sentiments from the comments.</entry>
+                </row>
+                <row>
+                  <entry>REPORTS</entry>
+                  <entry>Displays reports for the campaign.</entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </table>
+        </info>
+      </step>
+    </steps>
+  </taskbody>
+</task>

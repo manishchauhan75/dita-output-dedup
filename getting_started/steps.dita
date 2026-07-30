@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference
+  PUBLIC '-//OASIS//DTD DITA 2.x Reference//EN'
+  'reference.dtd'>
+<reference id="id-steps">
+  <title>Steps</title>
+  <refbody>
+    <section id="sec_d330e7">
+      <ol>
+        <li>
+          In the 
+          <b>Home</b>
+           page, click the initials of your username at the top right corner of thepage.
+        </li>
+        <li>
+          From the drop-down list, click 
+          <b>User Preferences</b>
+          .The 
+          <b>User Preferences</b>
+           page is displayed.
+        </li>
+        <li>
+          Update the 
+          <b>FIRST NAME, LAST NAME, DEPARTMENT</b>
+           and 
+          <b>DESIGNATION</b>
+           fields asper your requirement.
+        </li>
+      </ol>
+    </section>
+    <table id="tbl-007-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <tbody>
+          <row>
+            <entry/>
+            <entry>
+              <note type="note">You cannot update or change the email address in the EMAIL field.</note>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <section id="sec_d330e56">
+      <ol>
+        <li>
+          Click 
+          <b>Modify</b>
+          .The confirmation dialog box is displayed.
+        </li>
+        <li>
+          Click 
+          <b>OK</b>
+          .
+        </li>
+      </ol>
+    </section>
+  </refbody>
+</reference>

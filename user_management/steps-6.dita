@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task
+  PUBLIC '-//OASIS//DTD DITA 2.x Task//EN'
+  'task.dtd'>
+<task id="id-steps-6">
+  <title>Steps</title>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>
+          In the 
+          <b>Home</b>
+           page, click 
+          <b>Settings</b>
+          , and then select 
+          <b>Users</b>
+          .The 
+          <b>Users</b>
+           page is displayed.
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          In the 
+          <b>Users</b>
+           page, select the appropriate user, and click  .A confirmation message is displayed.
+        </cmd>
+        <info>
+          <fig id="fig-009-">
+            <title>placeholder</title>
+            <image href="../assets/img_p0013_014.png" placement="break" width="27" height="25">
+              <alt>placeholder</alt>
+            </image>
+          </fig>
+        </info>
+      </step>
+      <step>
+        <cmd>
+          Click 
+          <b>Yes</b>
+          .The user is successfully deleted from the system.
+        </cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

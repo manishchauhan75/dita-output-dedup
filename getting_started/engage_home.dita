@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference
+  PUBLIC '-//OASIS//DTD DITA 2.x Reference//EN'
+  'reference.dtd'>
+<reference id="id-engage_home">
+  <title>Engage Home</title>
+  <shortdesc>The Home page displays the list of all available campaigns with their statuses and enables the agency users to view a summary of the campaign details. The project campaigns have th</shortdesc>
+  <refbody>
+    <section id="sec_d265e9">
+      <p>
+        The 
+        <b>Home</b>
+         page displays the list of all available campaigns with their statuses and enablesthe agency users to view a summary of the campaign details. The project campaigns havethe following statuses:
+      </p>
+    </section>
+    <section id="sec_d265e17">
+      <ul>
+        <li>Draft</li>
+        <li>Published</li>
+        <li>Accepting comments</li>
+        <li>Withdrawn</li>
+        <li>Completed</li>
+        <li>Closed</li>
+      </ul>
+    </section>
+    <table id="tbl-005-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <thead>
+          <row>
+            <entry>Status</entry>
+            <entry>Description</entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry>DRAFT</entry>
+            <entry>• During campaign creation, the status of the campaign is in the DRAFT status. • When a campaign in PUBLISHED status is withdrawn, the status of the campaign is changed to the DRAFT status.</entry>
+          </row>
+          <row>
+            <entry>PUBLISHED</entry>
+            <entry>After the user creates and publishes the campaign for general public participation, the campaign is changed to PUBLISHED status.</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <table id="tbl-006-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <thead>
+          <row>
+            <entry>Status</entry>
+            <entry>Description</entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry>ACCEPTING COMMENTS</entry>
+            <entry>A campaign will start receiving comments from the general public during a specified commenting period. The published campaigns during this commenting period will have the ACCEPTING COMMENTS status. Once the commenting period ends, the status of the campaign changes to COMPLETED status.</entry>
+          </row>
+          <row>
+            <entry>WITHDRAWN</entry>
+            <entry>When you withdraw an ongoing campaign that is in ACCEPTING COMMENTS status, then the status of the campaign is changed to the WITHDRAWN status.</entry>
+          </row>
+          <row>
+            <entry>COMPLETED</entry>
+            <entry>After the commenting period is complete, the campaign is changed to COMPLETED status.</entry>
+          </row>
+          <row>
+            <entry>CLOSED</entry>
+            <entry>After all the analysis for the completed campaign is done, the status of the campaign can be changed to CLOSED status.</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <section id="sec_d265e124">
+      <p>
+        The 
+        <b>Search campaigns</b>
+         field enables you to search for appropriate campaigns and view thedetails of projects associated with them.
+      </p>
+    </section>
+    <section id="sec_d265e133">
+      <p>
+        The 
+        <b>Sort by</b>
+         drop-down list enables you to sort the list of campaigns displayed. Theoptions to sort are as follows:
+      </p>
+    </section>
+    <section id="sec_d265e141">
+      <ul>
+        <li>Recently Added – The campaigns are sorted based on the date of creation.</li>
+        <li>Rating: High to Low – The campaigns are sorted from high to low based on the rating.</li>
+        <li>Rating: Low to High – The campaigns are sorted from low to high based on the rating.</li>
+        <li>Most Comments – The campaigns are sorted based on the number of comments.</li>
+      </ul>
+    </section>
+    <section id="sec_d265e155">
+      <p>
+        The 
+        <b>Filter</b>
+         option enables you to filter the campaigns based on the following:
+      </p>
+    </section>
+    <section id="sec_d265e163">
+      <ul>
+        <li>Campaign Status – You can filter based on the current status of the campaign.</li>
+        <li>Rating – You can filter based on the campaign rating. The ratings are given by the</li>
+      </ul>
+    </section>
+    <section id="sec_d265e173">
+      <p>general public as feedback.</p>
+    </section>
+    <section id="sec_d265e178">
+      <ul>
+        <li>Endorsement % - You can filter based on the endorsement percentage of the</li>
+      </ul>
+    </section>
+    <section id="sec_d265e187">
+      <p>campaign.</p>
+    </section>
+    <section id="sec_d265e192">
+      <ul>
+        <li>Comment Period – You can filter based on the commenting period by choosing the</li>
+      </ul>
+    </section>
+    <section id="sec_d265e200">
+      <p>start and end date of the commenting period.</p>
+    </section>
+  </refbody>
+</reference>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept
+  PUBLIC '-//OASIS//DTD DITA 2.x Concept//EN'
+  'concept.dtd'>
+<concept id="id-overview-13">
+  <title>Overview</title>
+  <shortdesc>Promotional details comprises details such as when and in which social platforms the campaign was promoted on social media.</shortdesc>
+  <conbody>
+    <p>Promotional details comprises details such as when and in which social platforms the campaign was promoted on social media.</p>
+    <p>Promotional details are applicable for:</p>
+    <ul>
+      <li>
+        Campaigns that are in the 
+        <b>PUBLISHED</b>
+         status and in the 
+        <b>ACCEPTING COMMENTS</b>
+      </li>
+    </ul>
+    <p>status.</p>
+    <ul>
+      <li>
+        Campaigns that are withdrawn after being published and are in the 
+        <b>DRAFT</b>
+         status.
+      </li>
+      <li>
+        Ongoing campaigns that are withdrawn and are in the 
+        <b>WITHDRAWN</b>
+         status.
+        <b>Steps</b>
+      </li>
+      <li>
+        In the 
+        <b>Home</b>
+         page, click 
+        <b>Home</b>
+        , and then click 
+        <b>All Campaigns</b>
+        .The 
+        <b>All Campaigns</b>
+         page is displayed.
+      </li>
+      <li>
+        In the 
+        <b>Your campaigns</b>
+         section, select the appropriate campaign in 
+        <b>PUBLISHED</b>
+         or
+        <b>ACCEPTING COMMENTS</b>
+         status.
+      </li>
+      <li>
+        Click 
+        <b>View</b>
+        .The 
+        <b>SHARED ON</b>
+         section displays on which social platforms the campaignpromotion is shared along with the last promotion date.
+      </li>
+    </ul>
+  </conbody>
+</concept>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept
+  PUBLIC '-//OASIS//DTD DITA 2.x Concept//EN'
+  'concept.dtd'>
+<concept id="id-overview-9">
+  <title>Overview</title>
+  <shortdesc>You can add or change the color of the public portal layout and font.</shortdesc>
+  <conbody>
+    <p>You can add or change the color of the public portal layout and font.</p>
+  </conbody>
+</concept>

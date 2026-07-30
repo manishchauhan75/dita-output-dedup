@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept
+  PUBLIC '-//OASIS//DTD DITA 2.x Concept//EN'
+  'concept.dtd'>
+<concept id="id-overview-12">
+  <title>Overview</title>
+  <shortdesc>The Terms of Use Settings section enables you to set the terms of use for the general public while using the Public Portal. This Terms of Use is displayed in the Public Portal for </shortdesc>
+  <conbody>
+    <p>
+      The 
+      <b>Terms of Use Settings</b>
+       section enables you to set the terms of use for the generalpublic while using the Public Portal. This Terms of Use is displayed in the Public Portal forthe general public's awareness.
+    </p>
+  </conbody>
+</concept>

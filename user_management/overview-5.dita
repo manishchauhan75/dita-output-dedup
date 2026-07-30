@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept
+  PUBLIC '-//OASIS//DTD DITA 2.x Concept//EN'
+  'concept.dtd'>
+<concept id="id-overview-5">
+  <title>Overview</title>
+  <shortdesc>You can modify user account details such as first name, last name, privilege, department, or designation of a user account.</shortdesc>
+  <conbody>
+    <p>You can modify user account details such as first name, last name, privilege, department, or designation of a user account.</p>
+  </conbody>
+</concept>

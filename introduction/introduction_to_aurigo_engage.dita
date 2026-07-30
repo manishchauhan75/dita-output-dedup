@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept
+  PUBLIC '-//OASIS//DTD DITA 2.x Concept//EN'
+  'concept.dtd'>
+<concept id="id-introduction_to_aurigo_engage">
+  <title>Introduction to Aurigo Engage</title>
+  <shortdesc>Aurigo Engage is a software as a service (SaaS) based product that enables infrastructure and construction agencies to efficiently collaborate with general public potentially using</shortdesc>
+  <conbody>
+    <p>Aurigo Engage is a software as a service (SaaS) based product that enables infrastructure and construction agencies to efficiently collaborate with general public potentially using a proposed infrastructure. Aurigo Engage is a reliable full-featured web-based solution to determine general public sentiments on proposed projects. It is designed to collate and analyze general public feedback on potential projects early in the capital planning process. Aurigo Engage uses robust artificial intelligence (AI) tools to perform powerful analysis on the collated feedback and provides critical insights into user sentiment so agencies can decide on the best approach to the proposed project.</p>
+    <p>Aurigo Engage enables agencies to easily create and effectively promote campaigns for proposed capital projects, solicit feedback from potential users of the infrastructure, analyze feedback, acknowledge, and respond to feedback. Aurigo Engage enables general public to view details of proposed projects in campaigns and voice their opinions on the projects.</p>
+    <p>Once a campaign with information on the proposed project is created, infrastructure and construction agencies can broadcast and promote these campaigns using social media such as Facebook, Twitter, LinkedIn, and other media to solicit feedback. Aurigo Engage then performs powerful sentimental analysis on the feedback received and presents analyzed information efficiently. Based on these effective illustrations of general public sentiment that Aurigo Engage provides, agencies can now make informed decisions on proposed projects.</p>
+    <p>Aurigo Engage involves the following phases:</p>
+    <ol>
+      <li>
+        <xref href="../application_settings/application_settings.dita" scope="local">Configure application settings to customize the application.</xref>
+      </li>
+      <li>
+        <xref href="../user_management/user_management.dita" scope="local"> Manage application users.</xref>
+      </li>
+      <li>
+        <xref href="../public_portal_settings/public_portal_settings.dita" scope="local"> Personalize the public portal template and theme.</xref>
+      </li>
+      <li>
+        <xref href="../creating_a_campaign/creating_a_campaign.dita" scope="local"> Create a campaign with information on the proposed project.</xref>
+      </li>
+      <li>
+        <xref href="../publishing_a_campaign/publishing_a_campaign.dita" scope="local"> Create a public portal for the general public to participate in a campaign and share</xref>
+        their feedback.
+      </li>
+      <li>
+        <xref href="../posting_a_campaign_on_social_media/posting_a_campaign_on_social_media.dita" scope="local"> Promote campaigns using social platforms to increase the demographics and user</xref>
+        base for augmented user involvement.
+      </li>
+      <li>
+        <xref href="../viewing_campaigns/viewing_campaigns-1.dita" scope="local"> Accept, analyze, and respond to the comments from general public for a campaign.</xref>
+      </li>
+      <li>
+        <xref href="../generating_reports/generating_reports.dita" scope="local"> Generate reports based on the sentiments of the comments received from the</xref>
+        general public.
+      </li>
+    </ol>
+  </conbody>
+</concept>

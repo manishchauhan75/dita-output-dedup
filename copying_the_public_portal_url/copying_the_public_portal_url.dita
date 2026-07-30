@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task
+  PUBLIC '-//OASIS//DTD DITA 2.x Task//EN'
+  'task.dtd'>
+<task id="id-copying_the_public_portal_url">
+  <title>Copying the Public Portal URL</title>
+  <shortdesc>You can copy the public portal URL in the All Campaigns page.</shortdesc>
+  <taskbody>
+    <context>
+      <p>
+        You can copy the public portal URL in the 
+        <b>All Campaigns</b>
+         page.
+      </p>
+    </context>
+    <steps>
+      <step>
+        <cmd>
+          In the 
+          <b>Home</b>
+           page, click 
+          <b>Home</b>
+          , and then click 
+          <b>All Campaigns</b>
+          .The 
+          <b>All Campaigns</b>
+           page is displayed.
+        </cmd>
+        <info>
+          <fig id="fig-023-">
+            <title>placeholder</title>
+            <image href="../assets/img_p0022_016.png" placement="break" width="19" height="19">
+              <alt>placeholder</alt>
+            </image>
+          </fig>
+        </info>
+      </step>
+      <step>
+        <cmd>
+          In the 
+          <b>Your campaigns </b>
+           section, select the appropriate campaign, and click .
+        </cmd>
+        <info>
+          <table id="tbl-027-">
+            <tgroup cols="2">
+              <colspec colname="c1"/>
+              <colspec colname="c2"/>
+              <tbody>
+                <row>
+                  <entry/>
+                  <entry>{{NOTE_CELL:note}}Note: The Public Portal URL is not available for the campaigns in DRAFT status.</entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </table>
+        </info>
+      </step>
+      <step>
+        <cmd>
+          From the drop-down list, select 
+          <b>Copy Public Portal URL</b>
+          .
+        </cmd>
+      </step>
+      <step>
+        <cmd>Paste the URL in the web browser to view the public portal.</cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

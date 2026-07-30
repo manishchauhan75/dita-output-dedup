@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map
+  PUBLIC '-//OASIS//DTD DITA 2.x Map//EN'
+  'map.dtd'>
+<map id="public_portal_settings">
+  <title>Public Portal Settings</title>
+  <topicref href="public_portal_settings/public_portal_settings.dita">
+    <topicref href="public_portal_settings/managing_a_template.dita">
+      <topicref href="public_portal_settings/overview-7.dita"/>
+      <topicref href="public_portal_settings/steps-7.dita"/>
+    </topicref>
+    <topicref href="public_portal_settings/adding_form_fields.dita">
+      <topicref href="public_portal_settings/overview-8.dita"/>
+      <topicref href="public_portal_settings/rate_this_project.dita"/>
+      <topicref href="public_portal_settings/name.dita"/>
+      <topicref href="public_portal_settings/email.dita"/>
+      <topicref href="public_portal_settings/comment.dita"/>
+      <topicref href="public_portal_settings/zip_code_steps.dita"/>
+    </topicref>
+    <topicref href="public_portal_settings/adding_layouts_and_fonts.dita">
+      <topicref href="public_portal_settings/overview-9.dita"/>
+      <topicref href="public_portal_settings/steps-8.dita"/>
+      <topicref href="public_portal_settings/click_save_template.dita"/>
+    </topicref>
+  </topicref>
+</map>

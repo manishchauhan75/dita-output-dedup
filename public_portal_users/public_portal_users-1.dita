@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept
+  PUBLIC '-//OASIS//DTD DITA 2.x Concept//EN'
+  'concept.dtd'>
+<concept id="id-public_portal_users-1">
+  <title>Public Portal Users</title>
+  <shortdesc>The general public can view the campaign by visiting the Public Portal. The general public can provide their feedback for the project campaigns.</shortdesc>
+  <conbody>
+    <p>The general public can view the campaign by visiting the Public Portal. The general public can provide their feedback for the project campaigns.</p>
+    <p>The Public Portal provides the following features:</p>
+    <ul>
+      <li>
+        <xref href="../viewing_a_project/viewing_a_project.dita" scope="local">View a project</xref>
+      </li>
+      <li>
+        <xref href="../searching_a_project/searching_a_project.dita" scope="local">Search a project</xref>
+      </li>
+      <li>
+        <xref href="../rating_and_sharing_comments_for_a_project/rating_and_sharing_comments_for_a_project.dita" scope="local">Rate and share comments for a project</xref>
+      </li>
+      <li>
+        <xref href="../viewing_and_downloading_reference_documents/viewing_and_downloading_reference_documents.dita" scope="local">View and download reference documents</xref>
+      </li>
+    </ul>
+  </conbody>
+</concept>

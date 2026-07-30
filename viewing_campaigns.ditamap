@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map
+  PUBLIC '-//OASIS//DTD DITA 2.x Map//EN'
+  'map.dtd'>
+<map id="viewing_campaigns">
+  <title>Viewing Campaigns</title>
+  <topicref href="viewing_campaigns/viewing_campaigns-1.dita"/>
+</map>

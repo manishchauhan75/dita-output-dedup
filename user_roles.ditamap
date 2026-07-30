@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map
+  PUBLIC '-//OASIS//DTD DITA 2.x Map//EN'
+  'map.dtd'>
+<map id="user_roles">
+  <title>User Roles</title>
+  <topicref href="user_roles/user_roles.dita"/>
+</map>

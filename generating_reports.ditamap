@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map
+  PUBLIC '-//OASIS//DTD DITA 2.x Map//EN'
+  'map.dtd'>
+<map id="generating_reports">
+  <title>Generating Reports</title>
+  <topicref href="generating_reports/generating_reports.dita">
+    <topicref href="generating_reports/generating_a_report.dita">
+      <topicref href="generating_reports/overview-16.dita"/>
+      <topicref href="generating_reports/steps-14.dita"/>
+    </topicref>
+    <topicref href="generating_reports/printing_a_report.dita">
+      <topicref href="generating_reports/overview-17.dita"/>
+      <topicref href="generating_reports/steps-15.dita"/>
+    </topicref>
+    <topicref href="generating_reports/saving_a_report.dita">
+      <topicref href="generating_reports/overview-18.dita"/>
+      <topicref href="generating_reports/steps-16.dita"/>
+      <topicref href="generating_reports/click_download.dita"/>
+    </topicref>
+  </topicref>
+</map>

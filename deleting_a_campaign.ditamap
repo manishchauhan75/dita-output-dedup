@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map
+  PUBLIC '-//OASIS//DTD DITA 2.x Map//EN'
+  'map.dtd'>
+<map id="deleting_a_campaign">
+  <title>Deleting a Campaign</title>
+  <topicref href="deleting_a_campaign/deleting_a_campaign.dita"/>
+</map>

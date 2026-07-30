@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task
+  PUBLIC '-//OASIS//DTD DITA 2.x Task//EN'
+  'task.dtd'>
+<task id="id-viewing_campaigns-1">
+  <title>Viewing Campaigns</title>
+  <shortdesc>Campaigns can be viewed irrespective of their status. However, based on the status of the campaign, the information you view and the editing criteria differ.</shortdesc>
+  <taskbody>
+    <context>
+      <p>Campaigns can be viewed irrespective of their status. However, based on the status of the campaign, the information you view and the editing criteria differ.</p>
+    </context>
+    <steps-informal>
+      <p>Campaigns can be viewed irrespective of their status. However, based on the status of the campaign, the information you view and the editing criteria differ.</p>
+    </steps-informal>
+  </taskbody>
+</task>

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference
+  PUBLIC '-//OASIS//DTD DITA 2.x Reference//EN'
+  'reference.dtd'>
+<reference id="id-rating_and_sharing_comments_for_a_project">
+  <title>Rating and Sharing Comments for a Project</title>
+  <shortdesc>You can rate and share comments for a project in the Public Portal.</shortdesc>
+  <refbody>
+    <section id="sec_d490e9">
+      <p>You can rate and share comments for a project in the Public Portal.</p>
+    </section>
+    <section id="sec_d490e14">
+      <ol>
+        <li>
+          Access the Public Portal.The 
+          <b>Home</b>
+           page is displayed.
+        </li>
+        <li>
+          In the 
+          <b>All Projects</b>
+           section, select the appropriate project.The details of the appropriate project is displayed.
+        </li>
+        <li>In the map, zoom in to view the project location and the project details.</li>
+        <li>
+          In the 
+          <b>RATE THIS PROJECT</b>
+           section, select the rating based on your sentiment.
+        </li>
+        <li>Enter the following information:</li>
+      </ol>
+    </section>
+    <table id="tbl-034-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <thead>
+          <row>
+            <entry>Field Name</entry>
+            <entry>Description</entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry>NAME</entry>
+            <entry>Enter your name.</entry>
+          </row>
+          <row>
+            <entry>EMAIL</entry>
+            <entry>Enter your email address.</entry>
+          </row>
+          <row>
+            <entry>COMMENT</entry>
+            <entry>Enter your comments.</entry>
+          </row>
+          <row>
+            <entry>ZIP CODE</entry>
+            <entry>Enter the zip code of your location.</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <section id="sec_d490e90">
+      <ol>
+        <li>
+          Click 
+          <b>Terms of Use</b>
+          .The 
+          <b>Terms of Use</b>
+           dialog box is displayed.
+        </li>
+        <li>
+          Read the terms of use and select the 
+          <b>I accept the Terms of Use</b>
+           check box.
+        </li>
+      </ol>
+    </section>
+    <table id="tbl-035-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <tbody>
+          <row>
+            <entry/>
+            <entry>{{NOTE_CELL:note}}Note: You cannot submit the feedback without selecting the I accept the Terms of Use check box.</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <section id="sec_d490e129">
+      <ol>
+        <li>To share the QR code of the campaign using a mobile device, perform the followingsteps:</li>
+      </ol>
+    </section>
+    <fig id="fig-026-">
+      <title>placeholder</title>
+      <image href="../assets/img_p0038_025.png" placement="break" width="32" height="32">
+        <alt>placeholder</alt>
+      </image>
+    </fig>
+    <section id="sec_d490e142">
+      <ol>
+        <li>Click .The QR code for the campaign is displayed.</li>
+      </ol>
+    </section>
+    <fig id="fig-027-">
+      <title>placeholder</title>
+      <image href="../assets/img_p0022_021.png" placement="break" width="19" height="18">
+        <alt>placeholder</alt>
+      </image>
+    </fig>
+    <section id="sec_d490e155">
+      <ol>
+        <li>To download the QR code, click .The QR code is downloaded and you can share with others.</li>
+      </ol>
+    </section>
+  </refbody>
+</reference>

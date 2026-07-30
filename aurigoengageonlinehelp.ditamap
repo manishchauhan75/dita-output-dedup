@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map
+  PUBLIC '-//OASIS//DTD DITA 2.x Map//EN'
+  'map.dtd'>
+<map id="aurigo_engage_online_help">
+  <title>Aurigo Engage Online Help</title>
+  <topicref href="aurigo_engage.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Aurigo Engage</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="introduction.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Introduction</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="getting_started.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Getting Started</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="settings.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Settings</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="user_roles.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>User Roles</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="user_management.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>User Management</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="public_portal_settings.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Public Portal Settings</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="application_settings.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Application Settings</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="campaigning_for_projects.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Campaigning for Projects</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="campaigning_for_projects.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Campaigning for Projects</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="creating_a_campaign.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Creating a Campaign</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="managing_projects_in_a_campaign.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Managing Projects in a Campaign</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="publishing_a_campaign.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Publishing a Campaign</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="posting_a_campaign_on_social_media.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Posting a Campaign on Social Media</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="withdrawing_a_campaign.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Withdrawing a Campaign</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="copying_the_public_portal_url.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Copying the Public Portal URL</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="deleting_a_campaign.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Deleting a Campaign</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="closing_a_campaign.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Closing a Campaign</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="viewing_campaigns.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Viewing Campaigns</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="viewing_campaigns.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Viewing Campaigns</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="viewing_campaigns_in_draft_status.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Viewing Campaigns in Draft Status</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="viewing_campaigns_in_accepting_comments_status.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Viewing Campaigns in Accepting Comments Status</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="viewing_campaigns_in_completed_status.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Viewing Campaigns in Completed Status</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="responding_to_comments.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Responding to Comments</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="viewing_analytics_for_campaigns_and_projects.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Viewing Analytics for Campaigns and Projects</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="previewing_a_campaign.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Previewing a Campaign</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="reports_and_dashboards.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Reports and Dashboards</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="analyzing_a_campaign.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Analyzing a Campaign</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="campaign_reports.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Campaign Reports</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="generating_reports.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Generating Reports</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="public_portal_users.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Public Portal Users</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="public_portal_users.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Public Portal Users</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="viewing_a_project.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Viewing a Project</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="searching_a_project.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Searching a Project</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="rating_and_sharing_comments_for_a_project.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Rating and Sharing Comments for a Project</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="viewing_and_downloading_reference_documents.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Viewing and Downloading Reference Documents</navtitle>
+    </topicmeta>
+  </topicref>
+</map>

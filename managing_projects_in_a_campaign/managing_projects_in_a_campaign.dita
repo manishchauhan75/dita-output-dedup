@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference
+  PUBLIC '-//OASIS//DTD DITA 2.x Reference//EN'
+  'reference.dtd'>
+<reference id="id-managing_projects_in_a_campaign">
+  <title>Managing Projects in a Campaign</title>
+  <shortdesc>Campaign management enables you to organize projects in a seamless and systematic manner under an appropriate campaign.</shortdesc>
+  <refbody>
+    <section id="sec_d355e9">
+      <ul>
+        <li>
+          The campaign is in 
+          <b>DRAFT</b>
+           status.
+        </li>
+        <li>Ensure the project details are available in .csv, .xls, .xlsx, or .xlsm formats.</li>
+      </ul>
+    </section>
+    <table id="tbl-019-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <tbody>
+          <row>
+            <entry/>
+            <entry>{{NOTE_CELL:note}}Note: The project details file contains project information such as project name, location, description, and so on.</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <section id="sec_d355e42">
+      <p>Campaign management enables you to organize projects in a seamless and systematic manner under an appropriate campaign.</p>
+    </section>
+    <section id="sec_d355e47">
+      <p>You can perform the following tasks:</p>
+    </section>
+    <section id="sec_d355e52">
+      <ul>
+        <li>
+          <xref href="managing_projects_in_a_campaign.dita" scope="local">Add projects to a campaign.</xref>
+        </li>
+        <li>
+          <xref href="../publishing_a_campaign/publishing_a_campaign.dita" scope="local">Add additional projects to a campaign.</xref>
+        </li>
+        <li>
+          <xref href="managing_projects_in_a_campaign.dita" scope="local">Map project fields to be displayed on the public portal based on the requirement.</xref>
+          <b>Steps</b>
+        </li>
+      </ul>
+    </section>
+    <fig id="fig-013-">
+      <title>placeholder</title>
+      <image href="../assets/img_p0018_015.png" placement="break" width="19" height="18">
+        <alt>placeholder</alt>
+      </image>
+    </fig>
+    <section id="sec_d355e84">
+      <ol>
+        <li>
+          In the 
+          <b>Add Projects</b>
+           tab, click  to import the project details.
+        </li>
+        <li>
+          Click 
+          <b>Save</b>
+          .The 
+          <b>File saved successfully</b>
+           message is displayed.
+        </li>
+        <li>
+          Click 
+          <b>Next</b>
+          .The 
+          <b>Map Fields</b>
+           page is displayed.
+        </li>
+      </ol>
+    </section>
+    <table id="tbl-020-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <tbody>
+          <row>
+            <entry/>
+            <entry>{{NOTE_CELL:note}}Note: You can enter the location information of projects in the Location field so that it is visible to the general public in the Public Portal map. This enables the general public user to geo locate the projects on the map.</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <section id="sec_d355e129">
+      <ol>
+        <li>
+          To make sure the correct fields are visible in the public portal with correctinformation, map the 
+          <b>Source Field</b>
+           from the imported project to the 
+          <b>Destination Field</b>
+          .
+        </li>
+      </ol>
+    </section>
+    <table id="tbl-021-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <tbody>
+          <row>
+            <entry/>
+            <entry>{{NOTE_CELL:note}}Note: Destination Fields are the fields that are visible to the general public in the Public Portal.</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <section id="sec_d355e162">
+      <p>
+        <xref href="../public_portal_settings/adding_form_fields.dita" scope="local">For information on adding additional form fields, refer to Adding Form Fields on page</xref>
+        15.
+      </p>
+    </section>
+    <section id="sec_d355e172">
+      <ol>
+        <li>
+          To display the fields in the public portal, select the 
+          <b>Show on Public Portal</b>
+           check boxcorresponding to the project field.
+        </li>
+        <li>
+          Click 
+          <b>Next</b>
+          .The 
+          <b>Project List</b>
+           page is displayed.
+        </li>
+        <li>
+          In the 
+          <b>Project List</b>
+           page, perform the following steps as applicable:
+        </li>
+        <li>
+          To add additional projects to the 
+          <b>Project List</b>
+          , perform the following steps:
+        </li>
+        <li>
+          In the 
+          <b>Project List</b>
+           page, click 
+          <b>Add New Project</b>
+          .The 
+          <b>Add New Project</b>
+           dialog box is displayed.
+        </li>
+        <li>
+          In the 
+          <b>Add New Project</b>
+           dialog box, enter the required project details.
+        </li>
+      </ol>
+    </section>
+    <table id="tbl-022-">
+      <tgroup cols="2">
+        <colspec colname="c1"/>
+        <colspec colname="c2"/>
+        <tbody>
+          <row>
+            <entry/>
+            <entry>
+              <note type="note">Only Project field is mandatory.</note>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <section id="sec_d355e239">
+      <ul>
+        <li>To update a project, perform the following steps:</li>
+      </ul>
+    </section>
+    <fig id="fig-014-">
+      <title>placeholder</title>
+      <image href="../assets/img_p0012_013.png" placement="break" width="28" height="28">
+        <alt>placeholder</alt>
+      </image>
+    </fig>
+    <section id="sec_d355e252">
+      <ol>
+        <li>
+          In the 
+          <b>Project List</b>
+           page, click .The 
+          <b>Edit ProjectDetails</b>
+           dialog box is displayed.
+        </li>
+        <li>Edit the fields as per the requirement.</li>
+        <li>
+          Click 
+          <b>Save</b>
+          .
+        </li>
+        <li>To delete a project, perform the following steps:</li>
+        <li>
+          In the 
+          <b>Project List</b>
+           page, click .The confirmation dialog box is displayed.
+        </li>
+      </ol>
+    </section>
+    <fig id="fig-015-">
+      <title>placeholder</title>
+      <image href="../assets/img_p0013_014.png" placement="break" width="27" height="25">
+        <alt>placeholder</alt>
+      </image>
+    </fig>
+    <section id="sec_d355e285">
+      <ol>
+        <li>
+          Click 
+          <b>Yes</b>
+          .
+        </li>
+        <li>
+           Click 
+          <b>Next</b>
+          .The 
+          <b>PREVIEW &amp; PUBLISH</b>
+           tab is displayed.The campaign is saved in 
+          <b>DRAFT</b>
+           status.
+          <xref href="../publishing_a_campaign/publishing_a_campaign.dita" scope="local">To preview and publish the campaign, refer to Publishing a New Campaign.</xref>
+        </li>
+      </ol>
+    </section>
+  </refbody>
+</reference>

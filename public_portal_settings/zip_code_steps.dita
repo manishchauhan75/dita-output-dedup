@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task
+  PUBLIC '-//OASIS//DTD DITA 2.x Task//EN'
+  'task.dtd'>
+<task id="id-zip_code_steps">
+  <title>• Zip Code Steps</title>
+  <shortdesc>2. In the DEFINE PUBLIC PORTAL FORM FIELDS section, click Add Field . The Add Custom Field dialog box is displayed.</shortdesc>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>
+          In the 
+          <b>Home</b>
+           page, click 
+          <b>Settings</b>
+          , and then select 
+          <b>Public Portal Template</b>
+          .The 
+          <b>Public Portal Settings</b>
+           page is displayed.
+        </cmd>
+        <info>
+          <p>
+            <b>2.</b>
+            In the 
+            <b>DEFINE PUBLIC PORTAL FORM FIELDS</b>
+             section, click 
+            <b>Add Field</b>
+            .The 
+            <b>Add Custom Field</b>
+             dialog box is displayed.
+          </p>
+        </info>
+      </step>
+      <step>
+        <cmd>
+          In the 
+          <b>FORM FIELD NAME</b>
+           field, enter the name of the field.
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          In the 
+          <b>INPUT CONTROL TYPE</b>
+           drop-down field, select the appropriate input type fromthe drop-down list.
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          Click 
+          <b>Add</b>
+          .The field is added to the form fields list.
+        </cmd>
+      </step>
+      <step>
+        <cmd>To update or delete a custom field, perform the following:</cmd>
+        <info>
+          <ul>
+            <li>Click  to edit or update information of a custom field.</li>
+          </ul>
+          <fig id="fig-010-">
+            <title>placeholder</title>
+            <image href="../assets/img_p0012_013.png" placement="break" width="28" height="28">
+              <alt>placeholder</alt>
+            </image>
+          </fig>
+          <ul>
+            <li>Click  to delete a custom field.</li>
+          </ul>
+          <fig id="fig-011-">
+            <title>placeholder</title>
+            <image href="../assets/img_p0013_014.png" placement="break" width="27" height="25">
+              <alt>placeholder</alt>
+            </image>
+          </fig>
+        </info>
+      </step>
+      <step>
+        <cmd>
+          To display the custom field in the public portal, in the 
+          <b>Show on Public Portal</b>
+           column,select 
+          <b>Yes</b>
+           against the appropriate field.
+        </cmd>
+      </step>
+      <step>
+        <cmd>
+          To make the custom field as mandatory field in the public portal, in the 
+          <b>Is a Required</b>
+          <b>Field</b>
+           column, select 
+          <b>Yes</b>
+           against the appropriate field.
+        </cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>
