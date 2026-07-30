@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-view_a_report" xml:lang="en-us">
+   <title>View a report</title>
+   <shortdesc>After a report is created, an email is sent to the user on the day</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>report</keyword>
+        <keyword>motor</keyword>
+        <keyword>status</keyword>
+        <keyword>placeholder</keyword>
+        <keyword>generated</keyword>
+        <keyword>Reports</keyword>
+        <indexterm>report</indexterm>
+        <indexterm>motor</indexterm>
+        <indexterm>status</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>After a report is created, an email is sent to the user on the day that the report was requested. For example, if you opted to receive reports every Monday, you will receive an email on Monday 8:00 GMT with a <b>View report</b> link. </p>
+         <p>You can also view a generated report directly on the web application.</p>
+         <p>On the SMS web application To view a report:</p>
+    <ol>
+    <li>Log in to the SMS web application.</li>
+    <li><p>On the top navigation menu, click <b>Reports</b>.</p>
+      <p>The <b>Reports</b> page is displayed with a list of previously generated reports. </p></li>
+    <li><p>Find the report from the list and click <b>View</b>.</p>
+      <fig id="img-bec3cd08-076">
+                  <title>Img P0056 000</title>
+                  <image href="../assets/img_p0056_000.png" placement="break" width="1376" height="278">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <image href="../assets/img_p0018_002.png" placement="inline" width="22" height="18">
+                     <alt>placeholder</alt>
+                  </image>
+               
+               <note type="note">If the list of reports is long, you can click the icon next to the Location, Plant, and</note>
+               <image href="../assets/img_p0056_002.png" placement="inline" width="20" height="33">
+                     <alt>placeholder</alt>
+                  </image>
+               
+               <p>Process column to narrow down the list of reports. You can also click the icon next to the Reports column to sort the reports list in alphabetical order.</p>
+               <p>A new window with the latest report of the selected motor(s) is displayed.</p>
+               <fig id="img-35c2d3d1-079">
+                  <title>Img P0056 003</title>
+                  <image href="../assets/img_p0056_003.png" placement="break" width="1377" height="345">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <p>The following details are displayed in the report:</p>
+               <table id="tbl-bae6db02-014">
+                  <tgroup cols="2">
+                     <colspec colname="c1"/>
+                     <colspec colname="c2"/>
+                     <tbody>
+                        <row>
+                           <entry>Report column</entry>
+                           <entry>Description</entry>
+                        </row>
+                        <row>
+                           <entry>Motor name</entry>
+                           <entry>The name of the motor</entry>
+                        </row>
+                        <row>
+                           <entry>Motor details</entry>
+                           <entry>The name of the manufacturer and other motor specifications</entry>
+                        </row>
+                        <row>
+                           <entry>Status</entry>
+                           <entry>The current health status of the motor</entry>
+                        </row>
+                        <row>
+                           <entry>Description</entry>
+                           <entry>The description of a fault, if motor’s health status is Alarm</entry>
+                        </row>
+                     </tbody>
+                  </tgroup>
+               </table>
+               <table id="tbl-6718f0be-015">
+                  <title>Table 9 Motor details displayed in a report on the SMS web application</title>
+                  <tgroup cols="2">
+                     <colspec colname="c1"/>
+                     <colspec colname="c2"/>
+                     <tbody>
+                        <row>
+                           <entry>Action</entry>
+                           <entry>The action required, if motor’s health status is Alarm</entry>
+                        </row>
+                        <row>
+                           <entry>Battery</entry>
+                           <entry>The battery level of the SMS device attached to the motor</entry>
+                        </row>
+                        <row>
+                           <entry>Connection status</entry>
+                           <entry>The status of SMS device’s connectivity to the ADI OtoSense™ Server</entry>
+                        </row>
+                        <row>
+                           <entry>Operation hours</entry>
+                           <entry>The number of hours the motor is in operation since the report was first generated</entry>
+                        </row>
+                        <row>
+                           <entry>Starts</entry>
+                           <entry>The number of times the motor has started since the report was first generated</entry>
+                        </row>
+                     </tbody>
+                  </tgroup>
+               </table></li>
+    <li><p>Click <b>View all reports</b> on the top left of the page to go back to the Reports page.</p>
+      <p>On the SMS mobile app</p></li>
+    <li>Log in to the SMS mobile application.</li>
+    <li><p>Tap <b>Reports</b> on the bottom menu.</p>
+      <p>The <b>Reports</b> page with a list of previously generated reports is displayed. </p>
+               <fig id="img-54ef3e94-080">
+                  <title>Img P0057 000</title>
+                  <image href="../assets/img_p0057_000.png" placement="break" width="437" height="858">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig></li>
+    <li><p>Tap the report that you want to view.</p>
+      <p>A new page with the latest report of the selected motor(s) is displayed.</p></li>
+    <li><p>Tap the motor name whose report you want to view.</p>
+      <fig id="img-d1f5d82e-081">
+                  <title>Img P0058 000</title>
+                  <image href="../assets/img_p0058_000.png" placement="break" width="453" height="877">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <p>The following details are displayed in the report along with the motor name and its health status:</p>
+               <fig id="img-773d29a8-082">
+                  <title>Img P0059 000</title>
+                  <image href="../assets/img_p0059_000.png" placement="break" width="448" height="881">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <table id="tbl-4223295a-016">
+                  <title>Table 10 Motor details displayed in a report on the SMS mobile app</title>
+                  <tgroup cols="2">
+                     <colspec colname="c1"/>
+                     <colspec colname="c2"/>
+                     <thead>
+                        <row>
+                           <entry>Report Information</entry>
+                           <entry>Description</entry>
+                        </row>
+                     </thead>
+                     <tbody>
+                        <row>
+                           <entry>Status</entry>
+                           <entry>The description of any action required, if motor’s health status is Alarm</entry>
+                        </row>
+                        <row>
+                           <entry>Description</entry>
+                           <entry>The description of a fault, if motor’s health status is Alarm</entry>
+                        </row>
+                        <row>
+                           <entry>Manufacturer</entry>
+                           <entry>The name of the motor’s manufacturer.</entry>
+                        </row>
+                        <row>
+                           <entry>Model</entry>
+                           <entry>The model number of the motor.</entry>
+                        </row>
+                        <row>
+                           <entry>Power / Speed</entry>
+                           <entry>The rated power and rated speed of the motor.</entry>
+                        </row>
+                        <row>
+                           <entry>Operation hours</entry>
+                           <entry>The number of hours the motor is in operation since the report was first generated</entry>
+                        </row>
+                        <row>
+                           <entry>Starts</entry>
+                           <entry>The number of times the motor has started since the report was first generated</entry>
+                        </row>
+                        <row>
+                           <entry>Battery</entry>
+                           <entry>The battery level of the SMS device attached to the motor</entry>
+                        </row>
+                        <row>
+                           <entry>Connection status</entry>
+                           <entry>The status of SMS device’s connectivity to the ADI OtoSense™ Server</entry>
+                        </row>
+                     </tbody>
+                  </tgroup>
+               </table></li>
+    </ol></conbody>
+</concept>

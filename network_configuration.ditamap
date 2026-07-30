@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="network_configuration">
+  <title>Network Configuration</title>
+  <topicref href="network_configuration/network_configuration.dita">
+    <topicref href="network_configuration/validate_network.dita"/>
+    <topicref href="network_configuration/manage_network_profiles.dita">
+      <topicref href="network_configuration/tap_network_profiles.dita"/>
+    </topicref>
+  </topicref>
+</map>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-reset_sensor" xml:lang="en-us">
+   <title>Reset sensor</title>
+   <shortdesc>If you want to change the Wi-Fi network details in your account, you can use</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>sensor</keyword>
+        <keyword>Reset</keyword>
+        <keyword>Sensor</keyword>
+        <keyword>change</keyword>
+        <keyword>network</keyword>
+        <keyword>details</keyword>
+        <indexterm>sensor</indexterm>
+        <indexterm>Reset</indexterm>
+        <indexterm>Sensor</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>If you want to change the Wi-Fi network details in your account, you can use the Reset Sensor option.</p>
+         <p>After you reset a sensor, it needs to be re-commissioned. To recommission a sensor, you need to:</p>
+         <ul>
+            <li>Decommission it on the ADI OtoSense™ Server by raising a support ticket</li>
+            <li>Recommission the sensor by following the process outlined in section <b>4.1 </b>
+               <b>Commission SMS using the SMS mobile app</b> of the ADI OtoSense™ Smart Motor Sensor Installation Guide. </li>
+         </ul>
+         <p>To reset a sensor (or to change Wi-Fi network details):</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Remove one battery from the sensor, wait for 60 seconds and then reinsert it.</cmd>
+         </step>
+         <step>
+            <cmd>Log in to the SMS mobile application.</cmd>
+         </step>
+         <step>
+            <cmd>Tap <b>Settings</b> on the bottom menu. </cmd>
+         </step>
+         <step>
+            <cmd>Scroll down and tap <b>Reset Sensor</b>. </cmd>
+            <info>
+               <fig id="img-5c33aecc-144">
+                  <title>Img P0096 000</title>
+                  <image href="../assets/img_p0096_000.png" placement="break" width="458" height="903">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

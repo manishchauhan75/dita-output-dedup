@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-colorcoded_status_indicators" xml:lang="en-us">
+   <title>Color-coded status indicators</title>
+   <shortdesc>This table describes the meaning of each status indicator.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>placeholder</keyword>
+        <keyword>motor</keyword>
+        <keyword>device</keyword>
+        <keyword>process</keyword>
+        <keyword>learning</keyword>
+        <keyword>mobile</keyword>
+        <indexterm>placeholder</indexterm>
+        <indexterm>motor</indexterm>
+        <indexterm>device</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>This table describes the meaning of each status indicator.</p>
+         <table id="tbl-d673771f-008">
+            <tgroup cols="2">
+               <colspec colname="c1"/>
+               <colspec colname="c2"/>
+               <thead>
+                  <row>
+                     <entry>Status Indicator</entry>
+                     <entry>Description</entry>
+                  </row>
+               </thead>
+               <tbody>
+                  <row>
+                     <entry>
+                        <image href="../assets/img_p0015_001.png" placement="inline" width="23" height="27">
+                              <alt>placeholder</alt>
+                           </image>
+                        
+                        <p>Alarm</p>
+                     </entry>
+                     <entry>The SMS device has detected a fault and the motor needs maintenance, repair, or replacement.</entry>
+                  </row>
+                  <row>
+                     <entry>
+                        <image href="../assets/img_p0015_002.png" placement="inline" width="22" height="22">
+                              <alt>placeholder</alt>
+                           </image>
+                        
+                        <p>Warning</p>
+                     </entry>
+                     <entry>The SMS device predicts that a fault might occur soon.</entry>
+                  </row>
+                  <row>
+                     <entry>
+                        <image href="../assets/img_p0015_003.png" placement="inline" width="19" height="20">
+                              <alt>placeholder</alt>
+                           </image>
+                        
+                        <p>Learning</p>
+                     </entry>
+                     <entry>The SMS device is undergoing a learning process to learn about the operation of the motor. During this process, the SMS device creates a motor model with which it will be able to predict motor component faults. For more information on each stage of the learning process, see Learning Process.</entry>
+                  </row>
+               </tbody>
+            </tgroup>
+         </table>
+         <table id="tbl-f4df75b4-009">
+            <title>Table 5 Status indicators used in SMS applications</title>
+            <tgroup cols="2">
+               <colspec colname="c1"/>
+               <colspec colname="c2"/>
+               <tbody>
+                  <row>
+                     <entry>
+                        <image href="../assets/img_p0016_000.png" placement="inline" width="22" height="20">
+                              <alt>placeholder</alt>
+                           </image>
+                        
+                        <p>Disconnected</p>
+                     </entry>
+                     <entry>The SMS device installed on the motor is unable to transfer real-time data to the ADI OtoSense™ Server through the Wi-Fi network.</entry>
+                  </row>
+                  <row>
+                     <entry>
+                        <image href="../assets/img_p0016_001.png" placement="inline" width="18" height="20">
+                              <alt>placeholder</alt>
+                           </image>
+                        
+                        <p>Good</p>
+                     </entry>
+                     <entry>The motor is running in good condition and requires no immediate action.</entry>
+                  </row>
+                  <row>
+                     <entry>
+                        <image href="../assets/img_p0016_002.png" placement="inline" width="17" height="18">
+                              <alt>placeholder</alt>
+                           </image>
+                        
+                        <p>Relearning</p>
+                     </entry>
+                     <entry>The SMS device is undergoing a re-learning process to understand the operation of the motor and create a motor model. Re-learning occurs after a motor or motor component is repaired or replaced or if the re-learning process is initiated manually in the SMS mobile app.</entry>
+                  </row>
+                  <row>
+                     <entry>
+                        <image href="../assets/img_p0016_003.png" placement="inline" width="21" height="22">
+                              <alt>placeholder</alt>
+                           </image>
+                        
+                        <p>Repairing</p>
+                     </entry>
+                     <entry>The SMS device has identified a motor or motor component that needs to be repaired or replaced. Once the repair process is initiated, the status needs to be manually updated on the mobile app. No data is sent to the ADI OtoSense™ Server while the motor is being repaired.</entry>
+                  </row>
+               </tbody>
+            </tgroup>
+         </table>
+         <p>On the SMS web application To access the graph view:</p>
+    <ol>
+    <li><p>Log in to the SMS web application.</p>
+      <p>The Dashboard page with the <b>Graph</b> view is displayed by default. </p>
+               <note type="note">The chart changes based on the selection on the left navigation pane. If a particular location or plant is selected, the chart displays the health condition of motors of only that location or plant.</note>
+               <p>On the SMS mobile app To access the graph view:</p></li>
+    <li><p>Log in to the SMS mobile application.</p>
+      <p>The Dashboard page with the <b>Graph</b> view is displayed by default. </p>
+               <fig id="img-3fdb6115-017">
+                  <title>Img P0017 000</title>
+                  <image href="../assets/img_p0017_000.png" placement="break" width="398" height="790">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig></li>
+    </ol></conbody>
+</concept>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA 2.x Topic//EN" "topic.dtd">
+<topic id="id-documents" xml:lang="en-us">
+   <title>Documents</title>
+   <shortdesc>To access the ADI OtoSense™ SMS Installation and Web User Guides, see Guides.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Documents</keyword>
+        <keyword>Guides</keyword>
+        <keyword>access</keyword>
+        <keyword>OtoSense</keyword>
+        <keyword>Installation</keyword>
+        <keyword>User</keyword>
+        <indexterm>Documents</indexterm>
+        <indexterm>Guides</indexterm>
+        <indexterm>access</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <body>
+      <p>To access the ADI OtoSense™ <xref href="https://docs.otosensesms.com/1.0/en/topic/otosense-sms-installation-guide" scope="external" format="html">SMS Installation and Web User Guides, see Guides. </xref>
+      </p>
+   </body>
+</topic>

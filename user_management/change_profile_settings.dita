@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-change_profile_settings" xml:lang="en-us">
+   <title>Change profile settings</title>
+   <shortdesc>You can update your first and last name, change your password, and set your preferred</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>change</keyword>
+        <keyword>profile</keyword>
+        <keyword>password</keyword>
+        <keyword>application</keyword>
+        <keyword>settings</keyword>
+        <keyword>preferred</keyword>
+        <indexterm>change</indexterm>
+        <indexterm>profile</indexterm>
+        <indexterm>password</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>You can update your first and last name, change your password, and set your preferred unit of measurement, either metric or imperial, at any time.</p>
+         <note type="note">You can change your name and password only on the SMS web application.</note>
+         <p>On the SMS web application To change user settings:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Log in to the SMS web application.</cmd>
+            <info>
+               <image href="../assets/img_p0018_002.png" placement="inline" width="22" height="18">
+                     <alt>placeholder</alt>
+                  </image>
+               
+            </info>
+         </step>
+         <step>
+            <cmd>On the top right of the user interface, click the  arrow next to your name and click <b>My </b>
+               <b>profile</b>. </cmd>
+            <info>
+               <fig id="img-4be1aae1-125">
+                  <title>Img P0081 000</title>
+                  <image href="../assets/img_p0081_000.png" placement="break" width="875" height="272">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <p>The <b>My profile</b> page is displayed. </p>
+            </info>
+         </step>
+         <step>
+            <cmd>To update your first name or last name, type your name in the First name or Last name field and click <b>UPDATE DETAILS</b>. </cmd>
+            <info>
+               <fig id="img-8f7483ca-126">
+                  <title>Img P0081 001</title>
+                  <image href="../assets/img_p0081_001.png" placement="break" width="1176" height="812">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>To change your password, type the current password and a new password in their respective fields. Click <b>UPDATE PASSWORD</b>. </cmd>
+         </step>
+         <step>
+            <cmd>To change the preferred unit of measurement, click the <b>Select unit</b> drop-down list and select the preferred unit of measurement. Click <b>UPDATE PREFERENCE</b>. </cmd>
+            <info>
+               <p>On the SMS mobile app</p>
+               <note type="note">
+                  <xref href="change_profile_settings.dita" scope="local">Your name and password can only be changed on the SMS web application. For instructions, see To change user settings. </xref>
+               </note>
+               <p>To change the preferred unit of measurement:</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Log in to the SMS mobile application.</cmd>
+         </step>
+         <step>
+            <cmd>Tap <b>Settings</b> on the bottom menu. </cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

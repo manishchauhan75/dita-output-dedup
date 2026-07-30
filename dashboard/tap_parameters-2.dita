@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-tap_parameters-2" xml:lang="en-us">
+   <title>Tap Parameters .</title>
+   <shortdesc>An alert message is displayed.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Parameters</keyword>
+        <keyword>Scroll</keyword>
+        <keyword>REPAIRING</keyword>
+        <keyword>alert</keyword>
+        <keyword>message</keyword>
+        <keyword>displayed</keyword>
+        <indexterm>Parameters</indexterm>
+        <indexterm>Scroll</indexterm>
+        <indexterm>REPAIRING</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>Scroll up and tap <b>SET TO REPAIRING</b>. </cmd>
+            <info>
+               <p>An alert message is displayed.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Tap <b>CONTINUE</b>. </cmd>
+            <info>
+               <p>The motor’s status is set to repairing.</p>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

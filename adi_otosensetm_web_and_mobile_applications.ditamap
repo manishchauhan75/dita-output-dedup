@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="adi_otosense_web_and_mobile_applications">
+  <title>ADI OtoSense™ web and mobile applications</title>
+  <topicref href="adi_otosensetm_web_and_mobile_applications/adi_otosensetm_web_and_mobile_applications.dita">
+    <topicref href="adi_otosensetm_web_and_mobile_applications/rolebased_access.dita"/>
+    <topicref href="adi_otosensetm_web_and_mobile_applications/access_sms_web_application.dita"/>
+    <topicref href="adi_otosensetm_web_and_mobile_applications/access_sms_mobile_application.dita"/>
+    <topicref href="adi_otosensetm_web_and_mobile_applications/understanding_user_interface_sms_web_application.dita"/>
+    <topicref href="adi_otosensetm_web_and_mobile_applications/understanding_user_interface_mobile_application.dita"/>
+  </topicref>
+</map>

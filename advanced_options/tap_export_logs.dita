@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-tap_export_logs" xml:lang="en-us">
+   <title>Tap Export Logs .</title>
+   <shortdesc>A zip file with the logs is downloaded to your device.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Export</keyword>
+        <keyword>Logs</keyword>
+        <keyword>Figure</keyword>
+        <keyword>Settings</keyword>
+        <keyword>option</keyword>
+        <keyword>placeholder</keyword>
+        <indexterm>Export</indexterm>
+        <indexterm>Logs</indexterm>
+        <indexterm>Figure</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <fig id="img-9e7908d0-143">
+            <title>Img P0094 000</title>
+            <image href="../assets/img_p0094_000.png" placement="break" width="437" height="853">
+               <alt>placeholder</alt>
+            </image>
+         </fig><p>A zip file with the logs is downloaded to your device.</p>
+  </context></taskbody>
+</task>

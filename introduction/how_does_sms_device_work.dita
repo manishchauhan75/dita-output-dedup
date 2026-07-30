@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA 2.x Reference//EN" "reference.dtd">
+<reference id="id-how_does_sms_device_work" xml:lang="en-us">
+   <title>How does SMS device work?</title>
+   <shortdesc>This section describes the functionality of an SMS device.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>device</keyword>
+        <keyword>motor</keyword>
+        <keyword>software</keyword>
+        <keyword>following</keyword>
+        <keyword>OtoSense</keyword>
+        <keyword>Server</keyword>
+        <indexterm>device</indexterm>
+        <indexterm>motor</indexterm>
+        <indexterm>software</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <refbody>    <section>
+      <p>This section describes the functionality of an SMS device.</p>
+      <p>The hardware and software solution consists of the following components:</p>
+      <ul>
+         <li>The SMS device</li>
+         <li>Expert health monitoring software hosted on the ADI OtoSense™ Server</li>
+         <li>Mobile and web applications that allow customers to monitor the status of motors fitted with an SMS device</li>
+      </ul>
+      <p>After an SMS device is configured and installed on a motor, it begins sending data to the ADI OtoSense™ Server . It begins a learning process during which the SMS device creates a unique, customized model of each motor. It measures the multi-axis vibration, magnetic field, and temperature conditions of the motor. With the help of this data, it detects critical motor anomalies and defects.</p>
+      <p>The SMS device can identify degradation that could lead to the following motor faults: power system, stator winding, rotor, motor shaft/balance, eccentricity, bearing, alignment, cooling system, loose foot, and overall motor performance.</p>
+    </section></refbody>
+</reference>

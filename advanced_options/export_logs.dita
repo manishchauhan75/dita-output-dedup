@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-export_logs" xml:lang="en-us">
+   <title>Export logs</title>
+   <shortdesc>The SMS mobile app stores important information about different operations of the app. If you</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Export</keyword>
+        <keyword>mobile</keyword>
+        <keyword>stores</keyword>
+        <keyword>important</keyword>
+        <keyword>information</keyword>
+        <keyword>about</keyword>
+        <indexterm>Export</indexterm>
+        <indexterm>mobile</indexterm>
+        <indexterm>stores</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>The SMS mobile app stores important information about different operations of the app. If you run into an issue, you can download these logs and share them with your IT team for investigation. The logs are downloaded as a zip file and contain a maximum of 20MB of data.</p>
+         <p>To export logs:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Log in to the SMS mobile application.</cmd>
+         </step>
+         <step>
+            <cmd>Tap <b>Settings</b> on the bottom menu. </cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

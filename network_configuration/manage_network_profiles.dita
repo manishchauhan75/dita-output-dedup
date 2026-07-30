@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-manage_network_profiles" xml:lang="en-us">
+   <title>Manage network profiles</title>
+   <shortdesc>During the process of commissioning an SMS device, the SMS mobile app provides an option</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>network</keyword>
+        <keyword>profiles</keyword>
+        <keyword>Manage</keyword>
+        <keyword>mobile</keyword>
+        <keyword>information</keyword>
+        <keyword>profile</keyword>
+        <indexterm>network</indexterm>
+        <indexterm>profiles</indexterm>
+        <indexterm>Manage</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>During the process of commissioning an SMS device, the SMS mobile app provides an option to save the network information. The network details are saved on the Network profiles page.</p>
+         <p>You can update or delete your network profile information at any time.</p>
+         <p>To manage a network profile:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>On the SMS mobile app, tap <b>Settings</b> on the bottom menu. </cmd>
+            <info>
+               <p>The <b>Settings</b> page is displayed. </p>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

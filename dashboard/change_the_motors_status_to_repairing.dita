@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-change_the_motors_status_to_repairing" xml:lang="en-us">
+   <title>Change the motor’s status to ‘Repairing’</title>
+   <shortdesc>If a motor or motor component is being repaired or replaced, you must update the</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>motor</keyword>
+        <keyword>status</keyword>
+        <keyword>Repairing</keyword>
+        <keyword>repaired</keyword>
+        <keyword>mobile</keyword>
+        <keyword>Change</keyword>
+        <indexterm>motor</indexterm>
+        <indexterm>status</indexterm>
+        <indexterm>Repairing</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>If a motor or motor component is being repaired or replaced, you must update the motor’s status manually on the SMS mobile app. No data is sent to the ADI OtoSense™ Server while the motor is being repaired.</p>
+         <p>After a repair is performed:</p>
+         <p>•Update the details of the new part or new motor in the SMS mobile app. See Section 6.1 <b>Repairing or replacing a motor</b> of the Installation Guide. </p>
+         <p>• <xref href="../alerts/resolve_alerts.dita" scope="local">Mark the motor as ‘repaired’ on the SMS web application. </xref>
+         </p>
+         <p>A new learning process will begin after a motor has been repaired.</p>
+         <p>To set a motor’s status to ‘Repairing’:</p>
+    <ol>
+    <li>Log in to the SMS mobile application.</li>
+    <li><p>Tap <b>Motors </b>on the bottom menu.</p>
+      <p>The Locations list is displayed.</p></li>
+    <li>Select the corresponding location associated with the motor.</li>
+    <li><p>From the subsequent screens, select the corresponding plant, process, and motor name.</p>
+      <p>The motor’s information page is displayed.</p></li>
+    </ol></conbody>
+</concept>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="otosense_web_and_mobile_application_users_guide">
+  <title>OtoSense Web and Mobile Application Users Guide</title>
+  <topicref href="intended_audience.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Intended audience</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="introduction.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Introduction</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="adi_otosensetm_web_and_mobile_applications.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>ADI OtoSense™ web and mobile applications</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="dashboard.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Dashboard</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="maps.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Maps</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="reports.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Reports</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="alerts.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Alerts</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="user_management.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>User Management</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="network_configuration.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Network Configuration</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="advanced_options.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Advanced Options</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="appendix.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Appendix</navtitle>
+    </topicmeta>
+  </topicref>
+</map>

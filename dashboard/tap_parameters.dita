@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-tap_parameters" xml:lang="en-us">
+   <title>Tap Parameters .</title>
+   <shortdesc>A calendar is displayed.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>placeholder</keyword>
+        <keyword>Select</keyword>
+        <keyword>Parameters</keyword>
+        <keyword>range</keyword>
+        <keyword>displayed</keyword>
+        <keyword>Edit</keyword>
+        <indexterm>placeholder</indexterm>
+        <indexterm>Select</indexterm>
+        <indexterm>Parameters</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <image href="../assets/img_p0030_001.png" placement="inline" width="25" height="28">
+               <alt>placeholder</alt>
+            </image>
+         
+      </context>
+      <steps>
+         <step>
+            <cmd>Click the Edit icon next to OP. HOURS to choose the time range.</cmd>
+            <info>
+               <fig id="img-f5690618-044">
+                  <title>Img P0031 000</title>
+                  <image href="../assets/img_p0031_000.png" placement="break" width="426" height="843">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <p>A calendar is displayed.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Select a start date and tap <b>NEXT</b>. </cmd>
+         </step>
+         <step>
+            <cmd>Select an end date and tap <b>APPLY</b>. </cmd>
+            <info>
+               <image href="../assets/img_p0030_001.png" placement="inline" width="25" height="28">
+                     <alt>placeholder</alt>
+                  </image>
+               
+            </info>
+         </step>
+         <step>
+            <cmd>Similarly, click the Edit icon next to Number of Starts to choose the time range.</cmd>
+            <info>
+               <p>A calendar is displayed.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Select a start date and tap <b>NEXT</b>. </cmd>
+         </step>
+         <step>
+            <cmd>Select an end date and tap <b>APPLY</b>. </cmd>
+            <info>
+               <fig id="img-5d16fe96-046">
+                  <title>Img P0032 000</title>
+                  <image href="../assets/img_p0032_000.png" placement="break" width="926" height="886">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <p>The number of times the motor has started in the specified time range is displayed.</p>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-motor_status_tab" xml:lang="en-us">
+   <title>Motor status tab</title>
+   <shortdesc>The Motor Status tab displays the health of nine motor components/faults and their overall performance.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>status</keyword>
+        <keyword>Motor</keyword>
+        <keyword>motor</keyword>
+        <keyword>health</keyword>
+        <keyword>index</keyword>
+        <keyword>component</keyword>
+        <indexterm>status</indexterm>
+        <indexterm>Motor</indexterm>
+        <indexterm>motor</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>The Motor Status tab displays the health of nine motor components/faults and their overall performance. A status indicator to the left of each item and a health index indicates whether a fault exists.</p>
+         <p>The health index represents an evaluation of the state of a component. It ranges from 0 to 10. If the index is closer to 0, it implies that the condition of the component is bad. If it is closer to 10, the condition of the component is good.</p>
+         <ul>
+            <li>Red – Index between 0-4 – Alarm</li>
+            <li>Yellow – Index between 5-6 – Warning</li>
+            <li>Green – Index between 7-10 – Good condition</li>
+         </ul>
+         <note type="note">Depending on the severity of the fault (health index), the timeline of the correction action will change. In case of high severity fault, the action will be required “as soon as possible”.</note>
+         <note type="note">A component that needs maintenance is displayed with a yellow status indicator and a failed component is displayed with a red status indicator. In both situations, the application suggests the precise course of action to be taken.</note>
+         <fig id="img-0ed8111b-031">
+            <title>Img P0025 000</title>
+            <image href="../assets/img_p0025_000.png" placement="break" width="602" height="105">
+               <alt>placeholder</alt>
+            </image>
+         </fig>
+         <fig id="img-df3602a9-032">
+            <title>Img P0025 001</title>
+            <image href="../assets/img_p0025_001.png" placement="break" width="602" height="73">
+               <alt>placeholder</alt>
+            </image>
+         </fig>
+         <note type="note">
+            <xref href="../appendix/motor_component_fault_modes.dita" scope="local">To view all the possible faults that the SMS device can detect, see Motor Component Fault </xref>
+            <xref href="../appendix/motor_component_fault_modes.dita" scope="local">Modes. </xref>
+         </note>
+         <fig id="img-208ab5dc-033">
+            <title>Img P0025 002</title>
+            <image href="../assets/img_p0025_002.png" placement="break" width="797" height="818">
+               <alt>placeholder</alt>
+            </image>
+         </fig>
+         <p>On the SMS web application To view status of motor components / faults:</p>
+    <ol>
+    <li>Log in to the SMS web application.</li>
+    <li><p><xref href="search_for_a_motor.dita" scope="local">Select a motor on the left navigation pane or on the </xref>
+               <xref href="monitor_motor_condition_list_view.dita" scope="local">List view to display the motor’s </xref>information page.</p>
+      <note type="note">The <b>Motor status</b> tab is displayed by default. </note>
+               <fig id="img-a33fab1c-034">
+                  <title>Img P0026 000</title>
+                  <image href="../assets/img_p0026_000.png" placement="break" width="1048" height="893">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig></li>
+    <li><p>Scroll down to view all the items and monitor their status.</p>
+      <p>On the SMS mobile app To view status of motor components:</p></li>
+    <li>Log in to the SMS mobile application.</li>
+    <li><p>Tap <b>Motors </b>on the bottom menu.</p>
+      <p>The <b>Locations</b> list is displayed. </p></li>
+    <li>Select the corresponding location associated with the motor.</li>
+    <li><p>From the subsequent screens, select the corresponding plant, process, and motor name.</p>
+      <p>The motor’s information page is displayed. The <b>Motor Status</b> tab is displayed by default. </p>
+               <fig id="img-69a6718b-035">
+                  <title>Img P0027 000</title>
+                  <image href="../assets/img_p0027_000.png" placement="break" width="432" height="857">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig></li>
+    <li>Scroll up to view all the components and monitor their status.</li>
+    </ol></conbody>
+</concept>

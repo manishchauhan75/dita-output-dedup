@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-create_a_report" xml:lang="en-us">
+   <title>Create a report</title>
+   <shortdesc>You can create a report for a specific motor, or multiple motors associated with a</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>report</keyword>
+        <keyword>Create</keyword>
+        <keyword>motor</keyword>
+        <keyword>motors</keyword>
+        <keyword>process</keyword>
+        <keyword>Reports</keyword>
+        <indexterm>report</indexterm>
+        <indexterm>Create</indexterm>
+        <indexterm>motor</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>You can create a report for a specific motor, or multiple motors associated with a process. You can also choose the day / days of the week that you want to receive a report.</p>
+         <fig id="img-fba87758-072">
+            <title>Img P0052 000</title>
+            <image href="../assets/img_p0052_000.png" placement="break" width="1455" height="302">
+               <alt>placeholder</alt>
+            </image>
+         </fig>
+         <p>On the SMS web application To create a report:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Log in to the SMS web application.</cmd>
+         </step>
+         <step>
+            <cmd>On the top navigation menu, click <b>Reports</b>. </cmd>
+            <info>
+               <p>The <b>Reports</b> page is displayed with a list of previously generated reports. </p>
+            </info>
+         </step>
+         <step>
+            <cmd>Click <b>CREATE REPORT</b> on the top right of the page. </cmd>
+            <info>
+               <p>The <b>Create report</b> window is displayed. </p>
+            </info>
+         </step>
+         <step>
+            <cmd>Enter a name for the report.</cmd>
+            <info>
+               <fig id="img-1dbbf80a-073">
+                  <title>Img P0053 000</title>
+                  <image href="../assets/img_p0053_000.png" placement="break" width="642" height="647">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Choose the day when you want to receive the report from the <b>Schedule</b> drop-down list. </cmd>
+            <info>
+               <note type="note">You can select one or more days from the list. The report will be sent at 8 AM GMT on the selected day every week.</note>
+            </info>
+         </step>
+         <step>
+            <cmd>Select the motor’s location, plant, and process from the respective fields.</cmd>
+         </step>
+         <step>
+            <cmd>Select a specific motor or select <b>All motors</b> from the <b>Motor</b> drop-down list if you want to generate a report about all motors belonging to a process. </cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

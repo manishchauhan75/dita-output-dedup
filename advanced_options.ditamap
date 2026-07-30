@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="advanced_options">
+  <title>Advanced Options</title>
+  <topicref href="advanced_options/advanced_options.dita">
+    <topicref href="advanced_options/export_logs.dita">
+      <topicref href="advanced_options/tap_export_logs.dita"/>
+    </topicref>
+    <topicref href="advanced_options/reset_sensor.dita">
+      <topicref href="advanced_options/tap_i_have_reinserted_the_battery.dita"/>
+    </topicref>
+    <topicref href="advanced_options/reset_app.dita">
+      <topicref href="advanced_options/tap_reset_app.dita"/>
+    </topicref>
+  </topicref>
+</map>

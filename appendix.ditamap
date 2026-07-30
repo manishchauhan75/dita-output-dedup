@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="appendix">
+  <title>Appendix</title>
+  <topicref href="appendix/appendix.dita">
+    <topicref href="appendix/motor_component_fault_modes.dita"/>
+    <topicref href="appendix/learning_process.dita">
+      <topicref href="appendix/quick_learning.dita"/>
+      <topicref href="appendix/predictive_learning.dita"/>
+      <topicref href="appendix/fully_predictive.dita"/>
+    </topicref>
+    <topicref href="appendix/faqs.dita"/>
+    <topicref href="appendix/documents.dita"/>
+  </topicref>
+</map>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-rolebased_access" xml:lang="en-us">
+   <title>Role-based access</title>
+   <shortdesc>In the ADI OtoSense™ SMS application, users can have the following roles:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Admin</keyword>
+        <keyword>manage</keyword>
+        <keyword>Access</keyword>
+        <keyword>Role</keyword>
+        <keyword>based</keyword>
+        <keyword>access</keyword>
+        <indexterm>Admin</indexterm>
+        <indexterm>manage</indexterm>
+        <indexterm>Access</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>In the ADI OtoSense™ SMS application, users can have the following roles:</p><ul>
+            <li>
+               <b>Standard</b> - User </li>
+            <li>
+               <b>Admin</b> - Administrator </li>
+         </ul><p>A user can view and manage motor health data. They can also visualize raw data, generate reports, and set the kind of notifications they want to receive.</p><p>An administrator can add and manage users. They can also create and manage API keys and IoT endpoints.</p><table id="tbl-47505496-001">
+         <tgroup cols="3">
+            <colspec colname="c1"/>
+            <colspec colname="c2"/>
+            <colspec colname="c3"/>
+            <thead>
+               <row>
+                  <entry>Modules/Operations</entry>
+                  <entry>Admin Access</entry>
+                  <entry>User Access</entry>
+               </row>
+            </thead>
+            <tbody>
+               <row>
+                  <entry>Dashboard</entry>
+                  <entry>✓</entry>
+                  <entry>✓</entry>
+               </row>
+               <row>
+                  <entry>Map</entry>
+                  <entry>✓</entry>
+                  <entry>✓</entry>
+               </row>
+               <row>
+                  <entry>Reports</entry>
+                  <entry>✓</entry>
+                  <entry>✓</entry>
+               </row>
+               <row>
+                  <entry>Alerts</entry>
+                  <entry>✓</entry>
+                  <entry>✓</entry>
+               </row>
+               <row>
+                  <entry>Language Selector</entry>
+                  <entry>✓</entry>
+                  <entry>✓</entry>
+               </row>
+               <row>
+                  <entry>My profile</entry>
+                  <entry>✓</entry>
+                  <entry>✓</entry>
+               </row>
+               <row>
+                  <entry>Admin</entry>
+                  <entry>✓</entry>
+                  <entry/>
+               </row>
+               <row>
+                  <entry>API</entry>
+                  <entry>✓</entry>
+                  <entry/>
+               </row>
+            </tbody>
+         </tgroup>
+      </table><table id="tbl-84e54468-002">
+         <title>Table 1 Access information for different modules in SMS web application</title>
+         <tgroup cols="3">
+            <colspec colname="c1"/>
+            <colspec colname="c2"/>
+            <colspec colname="c3"/>
+            <tbody>
+               <row>
+                  <entry>Notifications</entry>
+                  <entry>✓</entry>
+                  <entry>✓</entry>
+               </row>
+            </tbody>
+         </tgroup>
+      </table>
+  </context></taskbody>
+</task>

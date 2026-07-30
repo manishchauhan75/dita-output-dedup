@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-access_sms_mobile_application" xml:lang="en-us">
+   <title>Access SMS mobile application</title>
+   <shortdesc>To access the SMS mobile application, you can use a smartphone or a tablet with</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>mobile</keyword>
+        <keyword>application</keyword>
+        <keyword>placeholder</keyword>
+        <keyword>Access</keyword>
+        <keyword>Android</keyword>
+        <keyword>Figure</keyword>
+        <indexterm>mobile</indexterm>
+        <indexterm>application</indexterm>
+        <indexterm>placeholder</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>To access the SMS mobile application, you can use a smartphone or a tablet with an Android or iOS operating system.</p>
+         <note type="note">You cannot use a Windows tablet. </note>
+         <p>The following OS versions are compatible with the SMS mobile app:</p>
+         <ul>
+            <li>Android: OS6.0 or later</li>
+            <li>iOS13 or later</li>
+         </ul>
+         <p>To download the SMS mobile app:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Scan the respective QR code from your mobile phone’s camera.</cmd>
+            <info>
+               <image href="../assets/img_p0008_001.png" placement="break" width="100" height="97">
+                     <alt>placeholder</alt>
+                  </image>
+               
+               <image href="../assets/img_p0008_002.png" placement="break" width="100" height="98">
+                     <alt>placeholder</alt>
+                  </image>
+               
+            </info>
+         </step>
+         <step>
+            <cmd>Install the ADI OtoSense™ SMS app from the App Store or from Google Play.</cmd>
+         </step>
+         <step>
+            <cmd>Follow the on-screen instructions to complete the installation and open the app.</cmd>
+            <info>
+               <note type="note">If you have previously signed up on the web application, you can use the same login credentials to sign in to the mobile app.</note>
+               <p>
+                  <xref href="access_sms_web_application.dita" scope="local">If this is your first time signing up, follow the instructions in Access to SMS Web Application to </xref>sign up on the mobile app. </p>
+               <fig id="img-5983877b-005">
+                  <title>Img P0009 000</title>
+                  <image href="../assets/img_p0009_000.png" placement="break" width="1380" height="700">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

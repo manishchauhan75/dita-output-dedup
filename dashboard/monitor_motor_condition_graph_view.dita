@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-monitor_motor_condition_graph_view" xml:lang="en-us">
+   <title>Monitor motor condition – Graph view</title>
+   <shortdesc>The graph view (doughnut pie chart) on the Dashboard page summarizes the current motor condition</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>motor</keyword>
+        <keyword>condition</keyword>
+        <keyword>Graph</keyword>
+        <keyword>Monitor</keyword>
+        <keyword>Dashboard</keyword>
+        <keyword>graph</keyword>
+        <indexterm>motor</indexterm>
+        <indexterm>condition</indexterm>
+        <indexterm>Graph</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>The graph view (doughnut pie chart) on the Dashboard page summarizes the current motor condition for the selected navigational level through color-coded status indicators. It also illustrates the number of motors installed at various locations and plants that are being monitored.</p>
+<fig id="img-5495b2f4-009">
+            <title>Img P0015 000</title>
+            <image href="../assets/img_p0015_000.png" placement="break" width="992" height="461">
+               <alt>placeholder</alt>
+            </image>
+         </fig></conbody>
+</concept>

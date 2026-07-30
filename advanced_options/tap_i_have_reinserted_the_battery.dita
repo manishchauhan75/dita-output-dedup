@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA 2.x Topic//EN" "topic.dtd">
+<topic id="id-tap_i_have_reinserted_the_battery" xml:lang="en-us">
+   <title>Tap I HAVE REINSERTED THE BATTERY .</title>
+   <shortdesc>You will have 3 minutes to reset the sensor after reinserting the battery.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>REINSERTED</keyword>
+        <keyword>BATTERY</keyword>
+        <keyword>minutes</keyword>
+        <keyword>reset</keyword>
+        <keyword>sensor</keyword>
+        <keyword>after</keyword>
+        <indexterm>REINSERTED</indexterm>
+        <indexterm>BATTERY</indexterm>
+        <indexterm>minutes</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <body><note type="note">You will have 3 minutes to reset the sensor after reinserting the battery.</note>
+<fig id="img-a2ccfb46-145">
+            <title>Img P0097 000</title>
+            <image href="../assets/img_p0097_000.png" placement="break" width="463" height="911">
+               <alt>placeholder</alt>
+            </image>
+         </fig></body>
+</topic>

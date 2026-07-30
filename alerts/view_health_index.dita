@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-view_health_index" xml:lang="en-us">
+   <title>View health index</title>
+   <shortdesc>The Alerts page also lets you view historical data of a motor's health index through</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>index</keyword>
+        <keyword>health</keyword>
+        <keyword>component</keyword>
+        <keyword>fault</keyword>
+        <keyword>Alerts</keyword>
+        <keyword>motor</keyword>
+        <indexterm>index</indexterm>
+        <indexterm>health</indexterm>
+        <indexterm>component</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>The Alerts page also lets you view historical data of a motor's health index through a scatter plot to determine the reason for the alarm.</p>
+         <p>The health index represents an evaluation of the state of a component. It ranges from 0 to 10. If the index is closer to 0, it implies that the condition of the component is bad. If it is closer to 10, the condition of the component is good.</p>
+         <ul>
+            <li>Red – Index between 0-4 – Alarm</li>
+            <li>Yellow – Index between 5-6 – Warning</li>
+            <li>Green – Index between 7-10 – Good condition</li>
+         </ul>
+         <note type="note">Depending on the severity of the fault (health index), the timeline of the correction action will change. In case of high severity fault, the action will be required “as soon as possible”.</note>
+         <p>On the SMS web application To view the health plot:</p>
+    <ol>
+    <li>Log in to the SMS web application.</li>
+    <li>On the top navigation menu, click <b>Alerts</b>.</li>
+    <li><p>Click the alert whose health plot you want to view.</p>
+      <p>A new window with the health plot is displayed. The blue dots represent the fault index for a given sample on a given component.</p>
+               <fig id="img-27f5cf03-101">
+                  <title>Img P0069 000</title>
+                  <image href="../assets/img_p0069_000.png" placement="break" width="1191" height="677">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig></li>
+    <li>Zoom in by selecting the dots you want to look at more closely. Click and drag your mouse over the required dots to zoom in. To zoom out, click <b>Reset zoom</b> on the bottom right of the page.</li>
+    <li><p>Click <b>VIEW MOTOR DETAILS</b> on the top right to view detailed information about the motor.</p>
+      <p>
+                  <xref href="../dashboard/view_motor_details.dita" scope="local">The motor’s information page is displayed. </xref>
+               </p>
+               <p>On the SMS mobile app</p></li>
+    <li>Log in to the SMS mobile application.</li>
+    <li><p>Tap <b>Alerts</b> on the bottom menu.</p>
+      <p>The alerts list is displayed. Each alert lists the motor name / component name and the status of the component. This is followed by the plant / process name, any fault detected, and action required.</p>
+               <fig id="img-4091faec-102">
+                  <title>Img P0070 000</title>
+                  <image href="../assets/img_p0070_000.png" placement="break" width="403" height="801">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig></li>
+    <li><p>Tap the alert whose health plot you want to view.</p>
+      <p>The corresponding health plot of the component is displayed. The blue dots represent the fault index for a given sample on a given component.</p>
+               <fig id="img-a6991839-103">
+                  <title>Img P0071 000</title>
+                  <image href="../assets/img_p0071_000.png" placement="break" width="413" height="815">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig></li>
+    <li>Stretch an area of the plot (using two fingers) to zoom in on a specific date or time period. To zoom out, tap <b>Reset zoom</b>.</li>
+    <li><p>Tap a blue dot to view the exact health index and the date and time that the data was acquired.</p>
+      <fig id="img-c6eb248c-104">
+                  <title>Img P0072 000</title>
+                  <image href="../assets/img_p0072_000.png" placement="break" width="408" height="812">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig></li>
+    </ol></conbody>
+</concept>

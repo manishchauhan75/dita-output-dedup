@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-tap_select_unit" xml:lang="en-us">
+   <title>Tap Select unit .</title>
+   <shortdesc>A pop-up window is displayed.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Select</keyword>
+        <keyword>window</keyword>
+        <keyword>displayed</keyword>
+        <keyword>Figure</keyword>
+        <keyword>option</keyword>
+        <keyword>placeholder</keyword>
+        <indexterm>Select</indexterm>
+        <indexterm>window</indexterm>
+        <indexterm>displayed</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>A pop-up window is displayed.</p>
+         <fig id="img-8812c866-128">
+            <title>Img P0083 000</title>
+            <image href="../assets/img_p0083_000.png" placement="break" width="451" height="887">
+               <alt>placeholder</alt>
+            </image>
+         </fig>
+      </context>
+      <steps>
+         <step>
+            <cmd>Select the required unit and tap <b>UPDATE PREFERENCE</b>. </cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

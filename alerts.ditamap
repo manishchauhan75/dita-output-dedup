@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="alerts">
+  <title>Alerts</title>
+  <topicref href="alerts/alerts.dita">
+    <topicref href="alerts/search_or_filter_the_alerts_list.dita"/>
+    <topicref href="alerts/view_health_index.dita"/>
+    <topicref href="alerts/resolve_alerts.dita"/>
+  </topicref>
+</map>

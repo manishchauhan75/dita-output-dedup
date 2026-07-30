@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-change_interface_language" xml:lang="en-us">
+   <title>Change interface language</title>
+   <shortdesc>You can change the interface language of the SMS web application to any of the</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>language</keyword>
+        <keyword>interface</keyword>
+        <keyword>change</keyword>
+        <keyword>placeholder</keyword>
+        <keyword>application</keyword>
+        <keyword>mobile</keyword>
+        <indexterm>language</indexterm>
+        <indexterm>interface</indexterm>
+        <indexterm>change</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>You can change the interface language of the SMS web application to any of the following:</p>
+         <ul>
+            <li>English (EN)</li>
+            <li>Spanish (ES)</li>
+            <li>German (DE)</li>
+            <li>French (FR)</li>
+            <li>Japanese (JA)</li>
+         </ul>
+         <p>The SMS mobile app supports all the above languages except German.</p>
+         <p>On the SMS web application To change the interface language:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Log in to the SMS web application.</cmd>
+            <info>
+               <image href="../assets/img_p0018_002.png" placement="inline" width="22" height="18">
+                     <alt>placeholder</alt>
+                  </image>
+               
+            </info>
+         </step>
+         <step>
+            <cmd>On the top right of the user interface, click the  arrow next to the option <b>EN</b>. </cmd>
+            <info>
+               <fig id="img-434bb1b0-137">
+                  <title>Img P0087 001</title>
+                  <image href="../assets/img_p0087_001.png" placement="break" width="1407" height="390">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Select the required option to change the language.</cmd>
+            <info>
+               <p>On the SMS mobile app To change the interface language:</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Log in to the SMS mobile application.</cmd>
+         </step>
+         <step>
+            <cmd>Tap <b>Settings</b> on the bottom menu. </cmd>
+         </step>
+         <step>
+            <cmd>Scroll down and tap <b>Language</b>. </cmd>
+            <info>
+               <p>The <b>Settings</b> page is displayed. </p>
+               <fig id="img-0a171b19-138">
+                  <title>Img P0088 000</title>
+                  <image href="../assets/img_p0088_000.png" placement="break" width="437" height="853">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Tap <b>Language </b>again. </cmd>
+         </step>
+         <step>
+            <cmd>Tap the required language from the list to change the mobile interface language.</cmd>
+            <info>
+               <fig id="img-76d707d3-139">
+                  <title>Img P0089 000</title>
+                  <image href="../assets/img_p0089_000.png" placement="break" width="418" height="817">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

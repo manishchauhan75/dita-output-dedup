@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-click_save_changes" xml:lang="en-us">
+   <title>Click SAVE CHANGES .</title>
+   <shortdesc>On the SMS mobile app</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Settings</keyword>
+        <keyword>Click</keyword>
+        <keyword>SAVE</keyword>
+        <keyword>CHANGES</keyword>
+        <keyword>mobile</keyword>
+        <keyword>application</keyword>
+        <indexterm>Settings</indexterm>
+        <indexterm>Click</indexterm>
+        <indexterm>SAVE</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>On the SMS mobile app</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Log in to the SMS mobile application.</cmd>
+         </step>
+         <step>
+            <cmd>Tap <b>Settings</b> on the bottom menu. </cmd>
+            <info>
+               <p>The <b>Settings</b> page is displayed. </p>
+               <fig id="img-c0981307-133">
+                  <title>Img P0085 000</title>
+                  <image href="../assets/img_p0085_000.png" placement="break" width="438" height="855">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

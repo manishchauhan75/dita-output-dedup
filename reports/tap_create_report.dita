@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-tap_create_report" xml:lang="en-us">
+   <title>Tap CREATE REPORT .</title>
+   <shortdesc>The new report will be added to the list on the Reports page with a</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>report</keyword>
+        <keyword>CREATE</keyword>
+        <keyword>REPORT</keyword>
+        <keyword>added</keyword>
+        <keyword>Reports</keyword>
+        <keyword>Pending</keyword>
+        <indexterm>report</indexterm>
+        <indexterm>CREATE</indexterm>
+        <indexterm>REPORT</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>The new report will be added to the list on the Reports page with a ‘Pending’ status.</p><note type="note">You will not be able to view the report until the scheduled day of the report.</note>
+  </context></taskbody>
+</task>

@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-edit_delete_a_report" xml:lang="en-us">
+   <title>Edit / delete a report</title>
+   <shortdesc>After a report is created, the SMS application send regular reports on the scheduled day</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>report</keyword>
+        <keyword>Reports</keyword>
+        <keyword>Edit</keyword>
+        <keyword>placeholder</keyword>
+        <keyword>reports</keyword>
+        <keyword>displayed</keyword>
+        <indexterm>report</indexterm>
+        <indexterm>Reports</indexterm>
+        <indexterm>Edit</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>After a report is created, the SMS application send regular reports on the scheduled day every week. If you want to receive a report on a different day or about a different motor, you can edit the report to modify these details.</p>
+         <p>To remove a report from the Reports page, you can delete it.</p>
+         <p>On the SMS web application To edit a report:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Log in to the SMS web application.</cmd>
+         </step>
+         <step>
+            <cmd>On the top navigation menu, click <b>Reports</b>. </cmd>
+            <info>
+               <p>The <b>Reports</b> page is displayed with a list of previously generated reports. </p>
+            </info>
+         </step>
+         <step>
+            <cmd>Find the report from the list and click <b>Edit</b>. </cmd>
+            <info>
+               <fig id="img-7fd2c5df-083">
+                  <title>Img P0060 000</title>
+                  <image href="../assets/img_p0060_000.png" placement="break" width="1381" height="262">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <image href="../assets/img_p0018_002.png" placement="inline" width="22" height="18">
+                     <alt>placeholder</alt>
+                  </image>
+               
+               <note type="note">If the list of reports is long, you can click the icon next to the Location, Plant, and</note>
+               <image href="../assets/img_p0056_002.png" placement="inline" width="20" height="33">
+                     <alt>placeholder</alt>
+                  </image>
+               
+               <p>Process column to narrow down the list of reports. You can also click the icon next to the Reports column to sort the reports list in alphabetical order.</p>
+               <p>The <b>Edit report settings</b> window is displayed. </p>
+               <fig id="img-ab6a99b0-086">
+                  <title>Img P0060 003</title>
+                  <image href="../assets/img_p0060_003.png" placement="break" width="600" height="606">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Change the following details, as required:</cmd>
+            <info>
+               <ul>
+                  <li>Report name</li>
+                  <li>Schedule</li>
+                  <li>Location</li>
+                  <li>Plant</li>
+                  <li>Process</li>
+                  <li>Motor</li>
+               </ul>
+            </info>
+         </step>
+         <step>
+            <cmd>Click <b>SAVE</b>. </cmd>
+            <info>
+               <p>A modified report is generated on the scheduled day.</p>
+               <p>To delete a report:</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Find the report from the list and click <b>Delete</b>. </cmd>
+            <info>
+               <p>The <b>Delete report window</b> is displayed. </p>
+               <fig id="img-a420466e-087">
+                  <title>Img P0061 000</title>
+                  <image href="../assets/img_p0061_000.png" placement="break" width="1378" height="265">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Click <b>DELETE</b>. </cmd>
+            <info>
+               <p>The report is deleted from the Reports page.</p>
+               <p>On the SMS mobile app To edit a report:</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Log in to the SMS mobile application.</cmd>
+         </step>
+         <step>
+            <cmd>Tap <b>Reports</b> on the bottom menu. </cmd>
+            <info>
+               <p>The <b>Reports</b> page with a list of previously generated reports is displayed. </p>
+            </info>
+         </step>
+         <step>
+            <cmd>Tap the report that you want to edit.</cmd>
+         </step>
+         <step>
+            <cmd>Tap <b>EDIT REPORT</b> on the top right of the page. </cmd>
+            <info>
+               <fig id="img-439278e4-088">
+                  <title>Img P0062 000</title>
+                  <image href="../assets/img_p0062_000.png" placement="break" width="455" height="886">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <p>The <b>Edit report</b> page is displayed. </p>
+               <fig id="img-1803707c-089">
+                  <title>Img P0063 000</title>
+                  <image href="../assets/img_p0063_000.png" placement="break" width="387" height="886">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Change the following details, as required:</cmd>
+            <info>
+               <ul>
+                  <li>Report name</li>
+                  <li>Schedule</li>
+                  <li>Location</li>
+                  <li>Plant</li>
+                  <li>Process</li>
+                  <li>Motor</li>
+               </ul>
+            </info>
+         </step>
+         <step>
+            <cmd>Click <b>SAVE REPORT</b>. </cmd>
+            <info>
+               <p>A modified report is generated on the scheduled day.</p>
+               <p>To delete a report:</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Find the report from the list and swipe left.</cmd>
+            <info>
+               <p>A confirmation message is displayed.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Click <b>DELETE</b>. </cmd>
+            <info>
+               <p>The report is deleted from the Reports page.</p>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-click_create_report" xml:lang="en-us">
+   <title>Click CREATE REPORT .</title>
+   <shortdesc>The new report will be added to the list on the Reports page.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>report</keyword>
+        <keyword>CREATE</keyword>
+        <keyword>REPORT</keyword>
+        <keyword>Create</keyword>
+        <keyword>Report</keyword>
+        <keyword>Select</keyword>
+        <indexterm>report</indexterm>
+        <indexterm>CREATE</indexterm>
+        <indexterm>REPORT</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>The new report will be added to the list on the Reports page.</p>
+         <note type="note">You will not be able to view the report until the selected day of the report.</note>
+         <p>On the SMS mobile app</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Log in to the SMS mobile application.</cmd>
+         </step>
+         <step>
+            <cmd>Tap <b>Reports</b> on the bottom menu. </cmd>
+         </step>
+         <step>
+            <cmd>Tap <b>CREATE REPORT</b> on the top right of the page. </cmd>
+            <info>
+               <fig id="img-c91c1e32-074">
+                  <title>Img P0054 000</title>
+                  <image href="../assets/img_p0054_000.png" placement="break" width="426" height="832">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <p>The <b>Create report</b> page is displayed. </p>
+               <fig id="img-7a9f30f1-075">
+                  <title>Img P0055 000</title>
+                  <image href="../assets/img_p0055_000.png" placement="break" width="390" height="893">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Enter the following details to create a new report.</cmd>
+            <info>
+               <table id="tbl-26e60829-013">
+                  <title>Table 8 Details to be added to create a report</title>
+                  <tgroup cols="2">
+                     <colspec colname="c1"/>
+                     <colspec colname="c2"/>
+                     <thead>
+                        <row>
+                           <entry>Field</entry>
+                           <entry>Description</entry>
+                        </row>
+                     </thead>
+                     <tbody>
+                        <row>
+                           <entry>Report name</entry>
+                           <entry>Enter a name for the report.</entry>
+                        </row>
+                        <row>
+                           <entry>Schedule</entry>
+                           <entry>Select one or more days of the week when you want to receive the report. Note: The report will be sent at 8 AM GMT on the selected day(s) every week.</entry>
+                        </row>
+                        <row>
+                           <entry>Location, Plant, Process</entry>
+                           <entry>Select the motor’s location, plant, and process from the respective fields.</entry>
+                        </row>
+                        <row>
+                           <entry>Motor</entry>
+                           <entry>Select a specific motor or select All from the Motor drop-down list if you want to generate a report about all the motors belonging to a process.</entry>
+                        </row>
+                     </tbody>
+                  </tgroup>
+               </table>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

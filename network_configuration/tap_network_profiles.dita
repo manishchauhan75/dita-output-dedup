@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-tap_network_profiles" xml:lang="en-us">
+   <title>Tap Network Profiles .</title>
+   <shortdesc>The saved network profile is displayed.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Network</keyword>
+        <keyword>Profiles</keyword>
+        <keyword>Figure</keyword>
+        <keyword>placeholder</keyword>
+        <keyword>network</keyword>
+        <keyword>profile</keyword>
+        <indexterm>Network</indexterm>
+        <indexterm>Profiles</indexterm>
+        <indexterm>Figure</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <fig id="img-1748a98c-140">
+            <title>Img P0091 000</title>
+            <image href="../assets/img_p0091_000.png" placement="break" width="438" height="855">
+               <alt>placeholder</alt>
+            </image>
+         </fig>
+         <p>The saved network profile is displayed.</p>
+         <fig id="img-4882c059-141">
+            <title>Img P0092 000</title>
+            <image href="../assets/img_p0092_000.png" placement="break" width="462" height="922">
+               <alt>placeholder</alt>
+            </image>
+         </fig>
+      </context>
+      <steps>
+         <step>
+            <cmd>Tap the network name to view its details.</cmd>
+            <info>
+               <fig id="img-2b759eec-142">
+                  <title>Img P0093 000</title>
+                  <image href="../assets/img_p0093_000.png" placement="break" width="462" height="923">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Select or update the security type and password and tap <b>SAVE</b>. </cmd>
+         </step>
+         <step>
+            <cmd>To delete a network profile, tap <b>DELETE</b>. </cmd>
+            <info>
+               <p>A confirmation message is displayed.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Tap <b>DELETE</b>. </cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

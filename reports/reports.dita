@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-reports" xml:lang="en-us">
+   <title>Reports</title>
+   <shortdesc>The Reports page allows you to generate daily or weekly reports about any motor and</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>report</keyword>
+        <keyword>Reports</keyword>
+        <keyword>motor</keyword>
+        <keyword>device</keyword>
+        <keyword>about</keyword>
+        <keyword>status</keyword>
+        <indexterm>report</indexterm>
+        <indexterm>Reports</indexterm>
+        <indexterm>motor</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>The Reports page allows you to generate daily or weekly reports about any motor and the SMS device installed on it. The report displays the following important information about the selected motor and its SMS device:</p><ul>
+         <li>Health status of motor</li>
+         <li>Connection status of SMS device</li>
+         <li>Motor’s operation hours</li>
+         <li>Motor’s number of starts</li>
+      </ul><p>This section describes how to create a report, view a report, edit a report, and delete a report.</p>
+  </context></taskbody>
+</task>

@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-manage_users" xml:lang="en-us">
+   <title>Manage users</title>
+   <shortdesc>As an administrator, you can:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>placeholder</keyword>
+        <keyword>users</keyword>
+        <keyword>click</keyword>
+        <keyword>Figure</keyword>
+        <keyword>displayed</keyword>
+        <keyword>Manage</keyword>
+        <indexterm>placeholder</indexterm>
+        <indexterm>users</indexterm>
+        <indexterm>click</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>As an administrator, you can:</p>
+         <ul>
+            <li>
+               <xref href="manage_users.dita" scope="local">create a new user </xref>
+            </li>
+            <li>
+               <xref href="manage_users.dita" scope="local">resend invitation link </xref>
+            </li>
+            <li>
+               <xref href="manage_users.dita" scope="local">change a user’s role </xref>
+            </li>
+            <li>
+               <xref href="manage_users.dita" scope="local">remove a user </xref>
+            </li>
+         </ul>
+         <p>To create a new user:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Log in to the SMS web application.</cmd>
+            <info>
+               <image href="../assets/img_p0018_002.png" placement="inline" width="22" height="18">
+                     <alt>placeholder</alt>
+                  </image>
+               
+            </info>
+         </step>
+         <step>
+            <cmd>On the top right of the user interface, click the  arrow next to your name and click <b>Admin</b>. </cmd>
+            <info>
+               <fig id="img-5920711a-107">
+                  <title>Img P0074 001</title>
+                  <image href="../assets/img_p0074_001.png" placement="break" width="1007" height="342">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <p>The <b>Manage users</b> page is displayed with a list of all the existing users. </p>
+               <fig id="img-348b3765-108">
+                  <title>Img P0075 000</title>
+                  <image href="../assets/img_p0075_000.png" placement="break" width="1368" height="496">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Click <b>ADD USER</b>. </cmd>
+            <info>
+               <p>The <b>Add a new user to your account</b> pop-up window is displayed. </p>
+               <fig id="img-66b627ac-109">
+                  <title>Img P0075 001</title>
+                  <image href="../assets/img_p0075_001.png" placement="break" width="598" height="426">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Enter the new user’s first name, last name, and email address in their respective fields.</cmd>
+            <info>
+               <note type="note">The email address of the user cannot be changed later.</note>
+            </info>
+         </step>
+         <step>
+            <cmd>Select the new user’s role from the Role drop-down list.</cmd>
+         </step>
+         <step>
+            <cmd>Click <b>ADD USER</b>. </cmd>
+            <info>
+               <p>The new user is added to the list of existing users. An email with an invitation link is sent to the specified email address.</p>
+               <p>To resend invite or remove a user:</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Log in to the SMS web application.</cmd>
+            <info>
+               <image href="../assets/img_p0018_002.png" placement="inline" width="22" height="18">
+                     <alt>placeholder</alt>
+                  </image>
+               
+            </info>
+         </step>
+         <step>
+            <cmd>On the top right of the user interface, click the  arrow next to your name and click <b>Admin</b>. </cmd>
+            <info>
+               <p>The <b>Manage users</b> page is displayed with a list of all the existing users. </p>
+               <fig id="img-7efb269c-111">
+                  <title>Img P0076 000</title>
+                  <image href="../assets/img_p0076_000.png" placement="break" width="1370" height="477">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>From the list, search for the user to whom you want to resend the invitation link or remove.</cmd>
+            <info>
+               <note type="note">You can find the user by typing their name or assigned role in the Search box.</note>
+            </info>
+         </step>
+         <step>
+            <cmd>Do one of the following:</cmd>
+            <info>
+               <ul>
+                  <li>To resend an invitation link, click <b>Resend invite</b>. </li>
+               </ul>
+               <p>A confirmation message that the invitation link has been sent is displayed.</p>
+               <ul>
+                  <li>To remove a user, click <b>Remove user</b>. Click <b>REMOVE USER</b> again on the confirmation message. </li>
+               </ul>
+               <p>The user is removed and will no longer be able to access the web and mobile applications.</p>
+               <p>To change a user’s role:</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Log in to the SMS web application.</cmd>
+            <info>
+               <image href="../assets/img_p0018_002.png" placement="inline" width="22" height="18">
+                     <alt>placeholder</alt>
+                  </image>
+               
+            </info>
+         </step>
+         <step>
+            <cmd>On the top right of the user interface, click the  arrow next to your name and click <b>Admin</b>. </cmd>
+            <info>
+               <p>The <b>Manage users</b> page is displayed with a list of all the existing users. </p>
+            </info>
+         </step>
+         <step>
+            <cmd>From the list, search for the user whose role you want to change.</cmd>
+            <info>
+               <note type="note">You can find the user by typing their name or assigned role in the Search box.</note>
+               <fig id="img-5e892221-113">
+                  <title>Img P0077 000</title>
+                  <image href="../assets/img_p0077_000.png" placement="break" width="1333" height="443">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Click <b>Edit</b>. </cmd>
+            <info>
+               <p>The <b>Edit role</b> window is displayed. </p>
+               <fig id="img-31bc6172-114">
+                  <title>Img P0077 001</title>
+                  <image href="../assets/img_p0077_001.png" placement="break" width="596" height="380">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Change the user role and click <b>SAVE</b>. </cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

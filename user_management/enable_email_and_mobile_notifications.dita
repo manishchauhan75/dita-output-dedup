@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-enable_email_and_mobile_notifications" xml:lang="en-us">
+   <title>Enable email and mobile notifications</title>
+   <shortdesc>You can choose to receive email and push notifications on your phone about important changes</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>placeholder</keyword>
+        <keyword>notifications</keyword>
+        <keyword>email</keyword>
+        <keyword>mobile</keyword>
+        <keyword>Notifications</keyword>
+        <keyword>Enable</keyword>
+        <indexterm>placeholder</indexterm>
+        <indexterm>notifications</indexterm>
+        <indexterm>email</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>You can choose to receive email and push notifications on your phone about important changes in SMS devices attached to motors in your account.</p>
+         <p>On the SMS web application To enable email and mobile notifications:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Log in to the SMS web application.</cmd>
+            <info>
+               <image href="../assets/img_p0018_002.png" placement="inline" width="22" height="18">
+                     <alt>placeholder</alt>
+                  </image>
+               
+            </info>
+         </step>
+         <step>
+            <cmd>On the top right of the user interface, click the  arrow next to your name and click <b>Notifications</b>. </cmd>
+            <info>
+               <p>The <b>Notifications</b> page is displayed. </p>
+               <fig id="img-8c54aa46-130">
+                  <title>Img P0084 000</title>
+                  <image href="../assets/img_p0084_000.png" placement="break" width="872" height="273">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <image href="../assets/img_p0084_001.png" placement="break" width="71" height="52">
+                     <alt>placeholder</alt>
+                  </image>
+               
+            </info>
+         </step>
+         <step>
+            <cmd>Click the slider icon next to the respective setting to enable notifications.</cmd>
+            <info>
+               <p>It changes to blue.</p>
+               <fig id="img-b4bdb8b1-132">
+                  <title>Img P0084 002</title>
+                  <image href="../assets/img_p0084_002.png" placement="break" width="687" height="787">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

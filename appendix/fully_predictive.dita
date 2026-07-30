@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-fully_predictive" xml:lang="en-us">
+   <title>Fully Predictive</title>
+   <shortdesc>When Fully Predictive, Smart Motor Sensor is capable of detecting faults across all conditions observed</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Predictive</keyword>
+        <keyword>Learning</keyword>
+        <keyword>stage</keyword>
+        <keyword>status</keyword>
+        <keyword>Fully</keyword>
+        <keyword>indicator</keyword>
+        <indexterm>Predictive</indexterm>
+        <indexterm>Learning</indexterm>
+        <indexterm>stage</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>When Fully Predictive, Smart Motor Sensor is capable of detecting faults across all conditions observed throughout the Predictive Learning stage. During the Quick Learning stage, the status indicator on both the mobile and web application will remain blue with a Learning badge. During the Predictive Learning stage, the status indicator on both the mobile and web application will show the motor status.</p>
+<fig id="img-53684825-148">
+            <title>Img P0101 000</title>
+            <image href="../assets/img_p0101_000.png" placement="break" width="962" height="888">
+               <alt>placeholder</alt>
+            </image>
+         </fig>
+<p>ADI OtoSense ™ SMS can notify you about the progress through the learning stages with an email and a push notification in the mobile app once you have opted for these options in the Notification settings screen. From the second stage of ‘Predictive Learning’, the device can learn and detect faults, and the traffic lights will indicate the motor status.</p>
+<fig id="img-a5f537e6-149">
+            <title>Img P0101 001</title>
+            <image href="../assets/img_p0101_001.png" placement="break" width="1253" height="564">
+               <alt>placeholder</alt>
+            </image>
+         </fig>
+<p>When different RPMs, ambient temperatures and loads that initially learned are detected during normal motor operation, ADI OtoSense ™ SMS detects this and raises a performance alarm.</p></conbody>
+</concept>

@@ -1,0 +1,464 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-history_plot_tab" xml:lang="en-us">
+   <title>History plot tab</title>
+   <shortdesc>The History plot tab allows maintenance personnel to view the historical pattern of a particular</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>motor</keyword>
+        <keyword>Figure</keyword>
+        <keyword>placeholder</keyword>
+        <keyword>Select</keyword>
+        <keyword>displayed</keyword>
+        <keyword>Health</keyword>
+        <indexterm>motor</indexterm>
+        <indexterm>Figure</indexterm>
+        <indexterm>placeholder</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>The History plot tab allows maintenance personnel to view the historical pattern of a particular motor metric such as vibration or magnetic field strength. This helps them predict when problems might occur in the future.</p>
+         <fig id="img-760e9a9f-047">
+            <title>Img P0033 000</title>
+            <image href="../assets/img_p0033_000.png" placement="break" width="1380" height="774">
+               <alt>placeholder</alt>
+            </image>
+         </fig>
+         <p>
+            <i>4.4.4.1.</i>
+            <i>Parameters sub-tab </i>In the Parameters sub-tab, you can plot raw vibration data in X and Z axes (acceleration [m/s2], and magnetic field) in two different domains. </p>
+         <ul>
+            <li>time domain (sec) (WAVEFORM)</li>
+            <li>frequency domain (hertz)(FFT)</li>
+         </ul>
+         <p>The SMS device collects a sample of 2.5 seconds of data every 40 minutes. The horizontal axis shows these 2.5 seconds.</p>
+         <p>On the SMS web application To view parameter data:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Log in to the SMS web application.</cmd>
+         </step>
+         <step>
+            <cmd>
+               <xref href="search_for_a_motor.dita" scope="local">Select a motor on the left navigation pane or on the </xref>
+               <xref href="monitor_motor_condition_list_view.dita" scope="local">List view to display the motor’s </xref>information page. </cmd>
+         </step>
+         <step>
+            <cmd>Select the <b>History plot</b> tab. </cmd>
+            <info>
+               <p>The Parameters sub-tab is selected by default.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Select a parameter from the Motor parameters data drop-down list.</cmd>
+            <info>
+               <fig id="img-4d28333d-048">
+                  <title>Img P0034 000</title>
+                  <image href="../assets/img_p0034_000.png" placement="break" width="1381" height="707">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Select a date from the <b>Date</b> field. </cmd>
+         </step>
+         <step>
+            <cmd>Select a time range from the <b>Time range</b> field. </cmd>
+            <info>
+               <p>The corresponding waveform is displayed.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>To switch from one sample to another, click the different times the data was collected, below the horizontal axis.</cmd>
+            <info>
+               <fig id="img-bc4a10c8-049">
+                  <title>Img P0034 001</title>
+                  <image href="../assets/img_p0034_001.png" placement="break" width="1380" height="714">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>To zoom in on a specific time period, click and drag your mouse over the required dots. To zoom out, click <b>Reset zoom</b> on the bottom right of the page. </cmd>
+            <info>
+               <note type="note">Hover over a specific dot to view exact readings.</note>
+               <fig id="img-4a474284-050">
+                  <title>Img P0035 000</title>
+                  <image href="../assets/img_p0035_000.png" placement="break" width="1718" height="901">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <p>For more information on analyzing each parameter, see section <b>Sensor Information </b>
+                  <b>and Specifications</b> in the Analytics User Guide. </p>
+               <p>To download parameter data:</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Click <b>DATA DOWNLOAD</b> on the top right of the Parameters sub-tab. </cmd>
+            <info>
+               <p>The <b>Parameters Data Downloading</b> window is displayed. </p>
+               <fig id="img-c4007324-051">
+                  <title>Img P0035 001</title>
+                  <image href="../assets/img_p0035_001.png" placement="break" width="798" height="415">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Confirm the date and time range, and the selected parameter or modify these details, as required.</cmd>
+         </step>
+         <step>
+            <cmd>Specify a file name.</cmd>
+         </step>
+         <step>
+            <cmd>Click <b>QUERY</b>. </cmd>
+         </step>
+         <step>
+            <cmd>Select the displayed time index and click <b>GO</b>. </cmd>
+            <info>
+               <p>The data is downloaded to the specified file on your computer.</p>
+               <p>On the SMS mobile app To view parameter data:</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Log in to the SMS mobile application.</cmd>
+         </step>
+         <step>
+            <cmd>Tap <b>Motors </b>on the bottom menu. </cmd>
+            <info>
+               <p>The <b>Locations</b> list is displayed. </p>
+            </info>
+         </step>
+         <step>
+            <cmd>Select the corresponding location associated with the motor.</cmd>
+         </step>
+         <step>
+            <cmd>From the subsequent screens, select the corresponding plant, process, and motor name.</cmd>
+            <info>
+               <p>The motor’s information page is displayed.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Tap <b>History Plot</b> and then tap <b>Parameters</b> below it. </cmd>
+            <info>
+               <fig id="img-3e86e012-052">
+                  <title>Img P0036 000</title>
+                  <image href="../assets/img_p0036_000.png" placement="break" width="442" height="872">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Tap <b>SELECT VIBRATION</b> to select a parameter and tap <b>DONE</b>. </cmd>
+         </step>
+         <step>
+            <cmd>Tap <b>SELECT DATE</b> and <b>SELECT TIME</b> to select the date and time range of the parameter data that you require. </cmd>
+            <info>
+               <p>The corresponding waveform is displayed.</p>
+               <fig id="img-fb010147-053">
+                  <title>Img P0037 000</title>
+                  <image href="../assets/img_p0037_000.png" placement="break" width="997" height="926">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Stretch an area of the plot (using two fingers) to zoom in on a specific date or time period. To zoom out, tap <b>Reset zoom</b>. </cmd>
+         </step>
+         <step>
+            <cmd>Tap a specific dot on the plot to view exact readings.</cmd>
+            <info>
+               <p>
+                  <i>4.4.4.2.</i>
+                  <i>Performance sub-tab </i>In the Performance sub-tab, you can plot the RMS (Root Mean Squared) of the raw data for vibration X, Z axes (acceleration [m/s2], velocity [mm/s] and displacement [um]). You can also view the magnetic field, and the mean value for speed and temperatures (of both motor frame and environment). A set of the above data is acquired every 40 minutes since the SMS device is first activated. </p>
+               <p>On the SMS web application To view motor performance data:</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Log in to the SMS web application.</cmd>
+         </step>
+         <step>
+            <cmd>
+               <xref href="search_for_a_motor.dita" scope="local">Select a motor on the left navigation pane or on the </xref>
+               <xref href="monitor_motor_condition_list_view.dita" scope="local">List view to display the motor’s </xref>information page. </cmd>
+         </step>
+         <step>
+            <cmd>Select the <b>History plot</b> tab. </cmd>
+         </step>
+         <step>
+            <cmd>Select the <b>Performance</b> sub-tab. </cmd>
+         </step>
+         <step>
+            <cmd>Select one or more functions from the Motor performance data drop-down list.</cmd>
+            <info>
+               <fig id="img-2e05be3e-054">
+                  <title>Img P0038 000</title>
+                  <image href="../assets/img_p0038_000.png" placement="break" width="1380" height="484">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <note type="note">You can select a maximum of four functions to be visualized at any given time.</note>
+            </info>
+         </step>
+         <step>
+            <cmd>Click <b>DRAW PLOT</b>. </cmd>
+            <info>
+               <p>The plot of the selected functions is displayed.</p>
+               <fig id="img-33e07b10-055">
+                  <title>Img P0038 001</title>
+                  <image href="../assets/img_p0038_001.png" placement="break" width="1381" height="688">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>To zoom in on a specific time period, click and drag your mouse over the required dots. To zoom out, click <b>Reset zoom</b> on the bottom right of the page. </cmd>
+            <info>
+               <note type="note">Hover over a specific dot to view exact readings.</note>
+               <fig id="img-4c27c048-056">
+                  <title>Img P0039 000</title>
+                  <image href="../assets/img_p0039_000.png" placement="break" width="1379" height="698">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <p>For more information on motor and environment temperature functions, see section <b>Sensor Information and Specifications</b>→<b> Temperature sensors</b> in the Analytics User Guide. </p>
+               <p>To download performance data:</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Click <b>DATA DOWNLOAD</b> on the top right of the Performance sub-tab. </cmd>
+            <info>
+               <p>The <b>Performance Data Downloading</b> window is displayed. </p>
+               <fig id="img-1faf963a-057">
+                  <title>Img P0035 001</title>
+                  <image href="../assets/img_p0035_001.png" placement="break" width="798" height="415">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Confirm the date range, and the selected function(s) or modify these details, as required.</cmd>
+         </step>
+         <step>
+            <cmd>Specify a file name.</cmd>
+         </step>
+         <step>
+            <cmd>Click <b>GO</b>. </cmd>
+            <info>
+               <p>The data is downloaded to the specified file on your computer.</p>
+               <p>On the SMS mobile app To view motor performance data:</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Log in to the SMS mobile application.</cmd>
+         </step>
+         <step>
+            <cmd>Tap <b>Motors </b>on the bottom menu. </cmd>
+            <info>
+               <p>The <b>Locations</b> list is displayed. </p>
+            </info>
+         </step>
+         <step>
+            <cmd>Select the corresponding location associated with the motor.</cmd>
+         </step>
+         <step>
+            <cmd>From the subsequent screens, select the corresponding plant, process, and motor name.</cmd>
+            <info>
+               <p>The motor’s information page is displayed.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Tap <b>History Plot</b> and then tap <b>Performance</b> below it. </cmd>
+            <info>
+               <fig id="img-18bc40d6-058">
+                  <title>Img P0040 000</title>
+                  <image href="../assets/img_p0040_000.png" placement="break" width="432" height="850">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Tap <b>SELECT </b>to select one or two functions from the list and tap <b>DONE</b>. </cmd>
+            <info>
+               <fig id="img-ba7fddf7-059">
+                  <title>Img P0041 000</title>
+                  <image href="../assets/img_p0041_000.png" placement="break" width="412" height="816">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <note type="note">You can select a maximum of two functions to be visualized at any given time.</note>
+               <p>The plot of the selected functions with the data for the last 15 days is displayed.</p>
+               <fig id="img-488762ff-060">
+                  <title>Img P0042 000</title>
+                  <image href="../assets/img_p0042_000.png" placement="break" width="892" height="836">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Stretch an area of the plot (using two fingers) to zoom in on a specific date or time period. To zoom out, tap <b>Reset zoom</b>. </cmd>
+         </step>
+         <step>
+            <cmd>Tap a specific dot on the plot to view exact readings.</cmd>
+            <info>
+               <p>
+                  <i>4.4.4.3.</i>
+                  <i>Health sub-tab </i>In the Health sub-tab, you can view the health index of motor components and their performance. Each dot in the plot represents the health index for each sample data collected every 20 minutes for the chosen component. </p>
+               <p>For more information on health index and what each color on the plot represents, see <xref href="../alerts/view_health_index.dita" scope="local">Health Index. </xref>
+               </p>
+               <p>On the SMS web application To view health data:</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Log in to the SMS web application.</cmd>
+         </step>
+         <step>
+            <cmd>
+               <xref href="search_for_a_motor.dita" scope="local">Select a motor on the left navigation pane or on the </xref>
+               <xref href="monitor_motor_condition_list_view.dita" scope="local">List view to display the motor’s </xref>information page. </cmd>
+         </step>
+         <step>
+            <cmd>Select the <b>History plot</b> tab. </cmd>
+         </step>
+         <step>
+            <cmd>Select the <b>Health</b> sub-tab. </cmd>
+         </step>
+         <step>
+            <cmd>Select one or more components from the <b>Motor conditions</b> drop-down list. </cmd>
+            <info>
+               <fig id="img-f9f1686f-061">
+                  <title>Img P0043 000</title>
+                  <image href="../assets/img_p0043_000.png" placement="break" width="1378" height="502">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Click <b>DRAW PLOT</b>. </cmd>
+            <info>
+               <p>The health index plot of the selected components is displayed.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>To switch from one motor condition to another, click the names of the motor condition below the horizontal axis.</cmd>
+            <info>
+               <fig id="img-c78d4d5f-062">
+                  <title>Img P0043 001</title>
+                  <image href="../assets/img_p0043_001.png" placement="break" width="1379" height="671">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>To zoom in on a specific time period, click and drag your mouse over the required dots. To zoom out, click <b>Reset zoom </b>on the bottom right of the page. </cmd>
+            <info>
+               <note type="note">Hover over a specific dot to view exact readings.</note>
+               <fig id="img-f5874393-063">
+                  <title>Img P0044 000</title>
+                  <image href="../assets/img_p0044_000.png" placement="break" width="1379" height="684">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <p>For more information on health data, see section <b>Motor Condition Monitoring</b> in the Analytics User Guide. </p>
+               <p>To download health data:</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Click <b>DATA DOWNLOAD</b> on the top right of the Health sub-tab. </cmd>
+            <info>
+               <p>The <b>Health Data Downloading</b> window is displayed. </p>
+               <fig id="img-b1d3a303-064">
+                  <title>Img P0044 001</title>
+                  <image href="../assets/img_p0044_001.png" placement="break" width="792" height="426">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Confirm the date range, and the selected component(s) or modify these details, as required.</cmd>
+         </step>
+         <step>
+            <cmd>Specify a file name.</cmd>
+         </step>
+         <step>
+            <cmd>Click <b>GO</b>. </cmd>
+            <info>
+               <p>The data is downloaded to the specified file on your computer.</p>
+               <p>On the SMS mobile app To view health data:</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Log in to the SMS mobile application.</cmd>
+         </step>
+         <step>
+            <cmd>Tap <b>Motors</b> on the bottom menu. </cmd>
+            <info>
+               <p>The <b>Locations</b> list is displayed. </p>
+            </info>
+         </step>
+         <step>
+            <cmd>Select the corresponding location associated with the motor.</cmd>
+         </step>
+         <step>
+            <cmd>From the subsequent screens, select the corresponding plant, process, and motor name.</cmd>
+            <info>
+               <p>The motor’s information page is displayed.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Tap <b>History Plot</b> and then tap <b>Health</b> below it. </cmd>
+            <info>
+               <fig id="img-2bd7150e-065">
+                  <title>Img P0045 000</title>
+                  <image href="../assets/img_p0045_000.png" placement="break" width="432" height="852">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Tap <b>SELECT </b>and choose one or more health conditions from the list and tap <b>DONE</b>. </cmd>
+            <info>
+               <note type="note">You can select one or multiple motor conditions to view their health index. To view the health index of all the motor conditions, select <b>All</b> from the list. </note>
+               <fig id="img-681a73e0-066">
+                  <title>Img P0046 000</title>
+                  <image href="../assets/img_p0046_000.png" placement="break" width="426" height="841">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <p>The health index plot of the selected components with the data for the last 15 days is displayed.</p>
+               <fig id="img-d5905967-067">
+                  <title>Img P0047 000</title>
+                  <image href="../assets/img_p0047_000.png" placement="break" width="892" height="840">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Stretch an area of the plot (using two fingers) to zoom in on a specific date or time period. To zoom out, tap <b>Reset zoom</b>. </cmd>
+         </step>
+         <step>
+            <cmd>Tap a specific dot on the plot to view exact readings.</cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

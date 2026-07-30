@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA 2.x Topic//EN" "topic.dtd">
+<topic id="id-faqs" xml:lang="en-us">
+   <title>FAQs</title>
+   <shortdesc>To view frequently asked questions about the SMS device, the installation process, and the web</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>FAQs</keyword>
+        <keyword>frequently</keyword>
+        <keyword>asked</keyword>
+        <keyword>questions</keyword>
+        <keyword>about</keyword>
+        <keyword>device</keyword>
+        <indexterm>FAQs</indexterm>
+        <indexterm>frequently</indexterm>
+        <indexterm>asked</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <body>
+      <p>To view frequently asked questions about the SMS device, the installation process, and <xref href="https://faqs.otosensesms.com/1/en/topic/faq" scope="external" format="html">the web and mobile applications, see FAQs. </xref>
+      </p>
+   </body>
+</topic>

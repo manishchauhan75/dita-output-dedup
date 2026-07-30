@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-access_sms_web_application" xml:lang="en-us">
+   <title>Access SMS web application</title>
+   <shortdesc>To access the SMS web application, you need to be added as an authorized user</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>email</keyword>
+        <keyword>application</keyword>
+        <keyword>account</keyword>
+        <keyword>received</keyword>
+        <keyword>Welcome</keyword>
+        <keyword>Access</keyword>
+        <indexterm>email</indexterm>
+        <indexterm>application</indexterm>
+        <indexterm>account</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>To access the SMS web application, you need to be added as an authorized user by an admin. Once added, you will receive an invitation email with a <b>Get Started</b> link to create an account. </p>
+         <p>To access the SMS web application:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Check if you have received the invitation email from the ADI OtoSense™ admin.</cmd>
+         </step>
+         <step>
+            <cmd>Click the <b>Get started</b> link received in the email. </cmd>
+            <info>
+               <p>The <b>Welcome</b> page is displayed. </p>
+            </info>
+         </step>
+         <step>
+            <cmd>Enter your email address, first name, and last name.</cmd>
+         </step>
+         <step>
+            <cmd>Enter a password as per the OtoSense™ password policy and click <b>SIGN UP</b>. </cmd>
+            <info>
+               <fig id="img-a0cf8b54-001">
+                  <title>Img P0007 000</title>
+                  <image href="../assets/img_p0007_000.png" placement="break" width="452" height="631">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <p>The application sends a verification code to your email address.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Check if you have received the email with the verification code and enter the code.</cmd>
+            <info>
+               <fig id="img-214ad409-002">
+                  <title>Img P0008 000</title>
+                  <image href="../assets/img_p0008_000.png" placement="break" width="427" height="462">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Click <b>VERIFY</b> to activate your account. </cmd>
+            <info>
+               <p>Once your account is created, you will receive a Welcome email with a link to sign in to your account.</p>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

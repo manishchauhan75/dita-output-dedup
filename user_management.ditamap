@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="user_management">
+  <title>User Management</title>
+  <topicref href="user_management/user_management.dita">
+    <topicref href="user_management/admin_profile_settings.dita">
+      <topicref href="user_management/manage_users.dita"/>
+      <topicref href="user_management/manage_api_keys.dita">
+        <topicref href="user_management/click_create_api_key.dita"/>
+      </topicref>
+    </topicref>
+    <topicref href="user_management/user_profile_settings.dita">
+      <topicref href="user_management/change_profile_settings.dita">
+        <topicref href="user_management/tap_user_preference.dita"/>
+        <topicref href="user_management/tap_select_unit.dita"/>
+      </topicref>
+      <topicref href="user_management/enable_email_and_mobile_notifications.dita">
+        <topicref href="user_management/click_save_changes.dita"/>
+        <topicref href="user_management/tap_notifications.dita"/>
+      </topicref>
+      <topicref href="user_management/change_interface_language.dita"/>
+    </topicref>
+  </topicref>
+</map>

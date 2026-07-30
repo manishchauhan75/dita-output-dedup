@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-monitor_motor_condition_list_view" xml:lang="en-us">
+   <title>Monitor motor condition – List view</title>
+   <shortdesc>The List view displays a list of motors along with their current health status and</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>motor</keyword>
+        <keyword>List</keyword>
+        <keyword>placeholder</keyword>
+        <keyword>motors</keyword>
+        <keyword>View</keyword>
+        <keyword>status</keyword>
+        <indexterm>motor</indexterm>
+        <indexterm>List</indexterm>
+        <indexterm>placeholder</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>The List view displays a list of motors along with their current health status and other <xref href="view_motor_details.dita" scope="local">relevant motor details. Clicking a specific motor from this list takes you to the motor’s </xref>
+            <xref href="view_motor_details.dita" scope="local">information page. </xref>
+         </p>
+         <p>On the SMS web application To access the list view:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Log in to the SMS web application.</cmd>
+            <info>
+               <p>The <b>Dashboard</b> page is displayed. </p>
+            </info>
+         </step>
+         <step>
+            <cmd>Select the <b>List</b> tab. </cmd>
+            <info>
+               <p>You can customize the list view by applying filters. The following table explains the available filters and the motor details displayed on the List view.</p>
+               <note type="note">The list of motors displayed changes based on the selection on the left navigation pane. If a particular location or plant is selected, the list displays all the motors of only that location or plant.</note>
+               <fig id="img-0a853efb-018">
+                  <title>Img P0018 000</title>
+                  <image href="../assets/img_p0018_000.png" placement="break" width="1297" height="551">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <table id="tbl-1b4b3a54-010">
+                  <tgroup cols="2">
+                     <colspec colname="c1"/>
+                     <colspec colname="c2"/>
+                     <thead>
+                        <row>
+                           <entry>List Column</entry>
+                           <entry>Description</entry>
+                        </row>
+                     </thead>
+                     <tbody>
+                        <row>
+                           <entry>Search motors</entry>
+                           <entry>
+                              <p>The search box used to locate specific motors. To search for a motor from the list, type in any keyword related to the motor including its name, process, plant, description, status, or action. Figure 12 Search box on List View</p>
+                              <fig id="img-7cfb4a40-019">
+                                 <title>Img P0018 001</title>
+                                 <image href="../assets/img_p0018_001.png" placement="break" width="1004" height="308">
+                                    <alt>placeholder</alt>
+                                 </image>
+                              </fig>
+                           </entry>
+                        </row>
+                        <row>
+                           <entry>Motor</entry>
+                           <entry>
+                              <image href="../assets/img_p0018_002.png" placement="inline" width="22" height="18">
+                                    <alt>placeholder</alt>
+                                 </image>
+                              
+                              <p>The name of the motor. To filter or customize the motors list based on motor name, click the arrow and select one or more motor names from the drop-down list. Figure 13 Motor Filter on List View</p>
+                              <fig id="img-3daf1a86-021">
+                                 <title>Img P0018 003</title>
+                                 <image href="../assets/img_p0018_003.png" placement="break" width="756" height="367">
+                                    <alt>placeholder</alt>
+                                 </image>
+                              </fig>
+                           </entry>
+                        </row>
+                        <row>
+                           <entry>Plant / Process</entry>
+                           <entry>The plant and process name associated with the motor. To filter or customize the motors list based on their corresponding plant and process, click the arrow and select one or more combinations of plant and process name.</entry>
+                        </row>
+                     </tbody>
+                  </tgroup>
+               </table>
+               <table id="tbl-115bc00d-011">
+                  <title>Table 6 Motor details displayed on List View</title>
+                  <tgroup cols="2">
+                     <colspec colname="c1"/>
+                     <colspec colname="c2"/>
+                     <tbody>
+                        <row>
+                           <entry/>
+                           <entry>
+                              <fig id="img-e3d87073-022">
+                                 <title>Img P0019 000</title>
+                                 <image href="../assets/img_p0019_000.png" placement="break" width="972" height="372">
+                                    <alt>placeholder</alt>
+                                 </image>
+                              </fig>
+                              <p>Figure 14 Plant / Process Filter on List View</p>
+                           </entry>
+                        </row>
+                        <row>
+                           <entry>Status</entry>
+                           <entry>
+                              <image href="../assets/img_p0018_002.png" placement="inline" width="22" height="18">
+                                    <alt>placeholder</alt>
+                                 </image>
+                              
+                              <p>The current health status of the motor. To filter or customize the motors list based on their health status, click the arrow and select one or more health statuses from the drop- down list. Figure 15 Status Filter on List View</p>
+                              <fig id="img-6f703d38-024">
+                                 <title>Img P0019 002</title>
+                                 <image href="../assets/img_p0019_002.png" placement="break" width="900" height="310">
+                                    <alt>placeholder</alt>
+                                 </image>
+                              </fig>
+                           </entry>
+                        </row>
+                        <row>
+                           <entry>Description</entry>
+                           <entry>The description of the current health status. For example, if a motor’s status is Alarm, this field describes the fault detected with the motor.</entry>
+                        </row>
+                        <row>
+                           <entry>Action</entry>
+                           <entry>The suggested course of action to be taken to fix a fault.</entry>
+                        </row>
+                     </tbody>
+                  </tgroup>
+               </table>
+               <p>On the SMS mobile app To access the list view:</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Log in to the SMS mobile application.</cmd>
+            <info>
+               <p>The <b>Dashboard</b> page is displayed. </p>
+            </info>
+         </step>
+         <step>
+            <cmd>Tap <b>List</b>. </cmd>
+            <info>
+               <p>The list of motors added to your account is displayed in alphabetical order.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>
+               <xref href="view_motor_details.dita" scope="local">Tap a specific motor to navigate to the motor’s information page. </xref>
+            </cmd>
+            <info>
+               <fig id="img-7995a568-025">
+                  <title>Img P0020 000</title>
+                  <image href="../assets/img_p0020_000.png" placement="break" width="432" height="855">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

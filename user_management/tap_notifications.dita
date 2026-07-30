@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-tap_notifications" xml:lang="en-us">
+   <title>Tap Notifications .</title>
+   <shortdesc>The Notifications page is displayed.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Notifications</keyword>
+        <keyword>placeholder</keyword>
+        <keyword>displayed</keyword>
+        <keyword>Figure</keyword>
+        <keyword>mobile</keyword>
+        <keyword>slider</keyword>
+        <indexterm>Notifications</indexterm>
+        <indexterm>placeholder</indexterm>
+        <indexterm>displayed</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>The <b>Notifications</b> page is displayed. </p>
+         <fig id="img-5fcd4213-134">
+            <title>Img P0086 000</title>
+            <image href="../assets/img_p0086_000.png" placement="break" width="402" height="936">
+               <alt>placeholder</alt>
+            </image>
+         </fig>
+         <image href="../assets/img_p0084_001.png" placement="break" width="71" height="52">
+               <alt>placeholder</alt>
+            </image>
+         
+      </context>
+      <steps>
+         <step>
+            <cmd>Tap the slider icon next to the respective settings to enable notifications.</cmd>
+            <info>
+               <p>The icon changes to blue.</p>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

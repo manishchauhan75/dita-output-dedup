@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-intended_audience" xml:lang="en-us">
+   <title>Intended audience</title>
+   <shortdesc>This user guide is intended for plant maintenance, operations, and production teams.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Intended</keyword>
+        <keyword>audience</keyword>
+        <keyword>guide</keyword>
+        <keyword>intended</keyword>
+        <keyword>plant</keyword>
+        <keyword>maintenance</keyword>
+        <indexterm>Intended</indexterm>
+        <indexterm>audience</indexterm>
+        <indexterm>guide</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>This user guide is intended for plant maintenance, operations, and production teams.</p></conbody>
+</concept>

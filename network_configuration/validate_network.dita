@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA 2.x Topic//EN" "topic.dtd">
+<topic id="id-validate_network" xml:lang="en-us">
+   <title>Validate network</title>
+   <shortdesc>To learn how to validate your Wi-Fi network, see Section 3.6 Validate Wi-Fi network on</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>network</keyword>
+        <keyword>Validate</keyword>
+        <keyword>learn</keyword>
+        <keyword>validate</keyword>
+        <keyword>Section</keyword>
+        <keyword>OtoSense</keyword>
+        <indexterm>network</indexterm>
+        <indexterm>Validate</indexterm>
+        <indexterm>learn</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <body><p>To learn how to validate your Wi-Fi network, see <b>Section 3.6 Validate Wi-Fi network</b> on the ADI OtoSense™ Smart Motor Sensor Installation Guide. </p></body>
+</topic>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-click_create_api_key" xml:lang="en-us">
+   <title>Click CREATE API KEY .</title>
+   <shortdesc>A new key is created and listed in the manage API Keys page.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>click</keyword>
+        <keyword>placeholder</keyword>
+        <keyword>Click</keyword>
+        <keyword>Figure</keyword>
+        <keyword>window</keyword>
+        <keyword>Edit</keyword>
+        <indexterm>click</indexterm>
+        <indexterm>placeholder</indexterm>
+        <indexterm>Click</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>In the Create New Key window, enter the name of the API key, its role, and its description in their respective fields.</cmd>
+            <info>
+               <fig id="img-625cb5b8-118">
+                  <title>Img P0078 002</title>
+                  <image href="../assets/img_p0078_002.png" placement="break" width="597" height="421">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Click <b>CREATE KEY</b>. </cmd>
+            <info>
+               <p>A new key is created and listed in the manage API Keys page.</p>
+               <p>To manage an API key:</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Log in to the SMS web application.</cmd>
+            <info>
+               <image href="../assets/img_p0018_002.png" placement="inline" width="22" height="18">
+                     <alt>placeholder</alt>
+                  </image>
+               
+            </info>
+         </step>
+         <step>
+            <cmd>On the top right of the user interface, click the  arrow next to your name and click <b>API</b>. </cmd>
+            <info>
+               <p>The <b>Manage API Keys</b> page is displayed with a list of existing API keys. </p>
+               <fig id="img-990f7c8b-120">
+                  <title>Img P0079 001</title>
+                  <image href="../assets/img_p0079_001.png" placement="break" width="1053" height="325">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Find the API key that you want to edit or delete.</cmd>
+         </step>
+         <step>
+            <cmd>To edit an API key, click <b>Edit</b>. </cmd>
+         </step>
+         <step>
+            <cmd>In the Edit Key window, change the name, role or description as required and click <b>SAVE</b>. </cmd>
+         </step>
+         <step>
+            <cmd>To delete an API key, click <b>Delete</b>. </cmd>
+         </step>
+         <step>
+            <cmd>In the Delete API Key window, click <b>DELETE</b>. </cmd>
+            <info>
+               <fig id="img-1c50189c-121">
+                  <title>Img P0079 002</title>
+                  <image href="../assets/img_p0079_002.png" placement="break" width="975" height="318">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <p>To access API and IoT endpoints:</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Log in to the SMS web application.</cmd>
+         </step>
+         <step>
+            <cmd>On the top right of the user interface, click the  arrow next to your name and click <b>API</b>. </cmd>
+            <info>
+               <p>The <b>Manage API Keys</b> page is displayed with a list of existing API keys. </p>
+               <fig id="img-35c00569-122">
+                  <title>Img P0080 000</title>
+                  <image href="../assets/img_p0080_000.png" placement="break" width="1177" height="376">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Click the <b>Endpoints</b> tab. </cmd>
+            <info>
+               <p>The <b>Endpoints</b> page with the API and IoT endpoints are displayed. </p>
+            </info>
+         </step>
+         <step>
+            <cmd>Click <b>Copy</b> next to the respective endpoint link. </cmd>
+            <info>
+               <fig id="img-99ed9ab1-123">
+                  <title>Img P0080 001</title>
+                  <image href="../assets/img_p0080_001.png" placement="break" width="1405" height="473">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

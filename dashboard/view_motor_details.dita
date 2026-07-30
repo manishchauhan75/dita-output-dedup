@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-view_motor_details" xml:lang="en-us">
+   <title>View motor details</title>
+   <shortdesc>When you select a motor on the left navigation pane or on the List view,</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>motor</keyword>
+        <keyword>information</keyword>
+        <keyword>placeholder</keyword>
+        <keyword>View</keyword>
+        <keyword>mobile</keyword>
+        <keyword>select</keyword>
+        <indexterm>motor</indexterm>
+        <indexterm>information</indexterm>
+        <indexterm>placeholder</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>When you select a motor on the left navigation pane or on the List view, the application displays the motor’s information page.</p>
+         <table id="tbl-fc86f276-012">
+            <title>Table 7 List of tabs that display a motor's information</title>
+            <tgroup cols="2">
+               <colspec colname="c1"/>
+               <colspec colname="c2"/>
+               <thead>
+                  <row>
+                     <entry>Tab</entry>
+                     <entry>Description</entry>
+                  </row>
+               </thead>
+               <tbody>
+                  <row>
+                     <entry>Motor Status</entry>
+                     <entry>View the health status of each component of the motor.</entry>
+                  </row>
+                  <row>
+                     <entry>Parameters</entry>
+                     <entry>View the motor’s model information and operating parameters.</entry>
+                  </row>
+                  <row>
+                     <entry>History Plot</entry>
+                     <entry>Visualize the historical pattern of a specific motor function through graphs.</entry>
+                  </row>
+               </tbody>
+            </tgroup>
+         </table>
+         <p>On the SMS web application To access a motor’s information page:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Log in to the SMS web application.</cmd>
+         </step>
+         <step>
+            <cmd>On the left navigation menu, select a motor to view its corresponding motor information page.</cmd>
+            <info>
+               <note type="note">
+                  <xref href="monitor_motor_condition_list_view.dita" scope="local">Alternatively, you can select a motor from the List view to view the motor’s information </xref>page. </note>
+               <fig id="img-f9ff2bea-026">
+                  <title>Img P0021 000</title>
+                  <image href="../assets/img_p0021_000.png" placement="break" width="1381" height="637">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <p>This page also displays a cross-sectional image of the inner components of the selected motor.</p>
+               <note type="note">If any component needs repair or maintenance, that component is highlighted in red or yellow.</note>
+               <p>To view an image of the motor and its nameplate:</p>
+               <image href="../assets/img_p0021_001.png" placement="inline" width="43" height="45">
+                     <alt>placeholder</alt>
+                  </image>
+               
+            </info>
+         </step>
+         <step>
+            <cmd>Click the icon on the top right of the page.</cmd>
+            <info>
+               <p>The corresponding motor’s image and its nameplate are displayed.</p>
+               <p>On the SMS mobile app <xref href="monitor_motor_condition_list_view.dita" scope="local">You can access a motor’s information page either through the Motors page or the List </xref>
+                  <xref href="monitor_motor_condition_list_view.dita" scope="local">View on the Dashboard page</xref>
+                  <xref href="monitor_motor_condition_list_view.dita" scope="local">. The following procedure describes how to access a </xref>
+                  <xref href="monitor_motor_condition_list_view.dita" scope="local">motor’s information page through the Motors page. </xref>
+               </p>
+               <p>To access a motor’s information page:</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Log in to the SMS mobile application.</cmd>
+         </step>
+         <step>
+            <cmd>Tap <b>Motors </b>on the bottom menu. </cmd>
+            <info>
+               <p>The <b>Locations</b> list is displayed. </p>
+            </info>
+         </step>
+         <step>
+            <cmd>Select the corresponding location associated with the motor.</cmd>
+            <info>
+               <fig id="img-257f839f-028">
+                  <title>Img P0022 000</title>
+                  <image href="../assets/img_p0022_000.png" placement="break" width="422" height="832">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>From the subsequent screens, select the corresponding plant, process, and motor name.</cmd>
+            <info>
+               <fig id="img-4e83781d-029">
+                  <title>Img P0023 000</title>
+                  <image href="../assets/img_p0023_000.png" placement="break" width="1243" height="831">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <p>The motor’s information page is displayed.</p>
+               <fig id="img-3185bc42-030">
+                  <title>Img P0024 000</title>
+                  <image href="../assets/img_p0024_000.png" placement="break" width="426" height="843">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

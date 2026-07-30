@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-user_profile_settings" xml:lang="en-us">
+   <title>User profile settings</title>
+   <shortdesc>As a user with a Standard role, you can update your personal profile settings and</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>profile</keyword>
+        <keyword>settings</keyword>
+        <keyword>User</keyword>
+        <keyword>Standard</keyword>
+        <keyword>update</keyword>
+        <keyword>personal</keyword>
+        <indexterm>profile</indexterm>
+        <indexterm>settings</indexterm>
+        <indexterm>User</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>As a user with a <b>Standard</b> role, you can update your personal profile settings and enable email and mobile notifications about important updates. </p>
+  </context></taskbody>
+</task>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-search_or_filter_the_alerts_list" xml:lang="en-us">
+   <title>Search or filter the alerts list</title>
+   <shortdesc>Figure 75 Motor filter on Alerts page</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>placeholder</keyword>
+        <keyword>motor</keyword>
+        <keyword>filter</keyword>
+        <keyword>alerts</keyword>
+        <keyword>Alerts</keyword>
+        <keyword>based</keyword>
+        <indexterm>placeholder</indexterm>
+        <indexterm>motor</indexterm>
+        <indexterm>filter</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <table><tgroup cols="2"><thead><row><entry>Field</entry><entry>Description</entry></row></thead><tbody><row><entry>Search alerts</entry><entry>The search box that allows you to search for specific alerts. It is located on the top right of the Alerts page. To search for an alert from the list, type in any keyword related to the alert including the motor name, component name process / plant name, status, description, action, or month / year. Figure 74 Search box on Alerts page</entry></row><row><entry>Motor</entry><entry>The name of the motor. To filter or customize the alerts list based on the motor name, click the arrow and select one or more motor names from the drop-down list.</entry></row></tbody></tgroup></table><table id="tbl-2bb460d1-019">
+         <tgroup cols="2">
+            <colspec colname="c1"/>
+            <colspec colname="c2"/>
+            <tbody>
+               <row>
+                  <entry/>
+                  <entry>
+                     <fig id="img-d0b84b05-094">
+                        <title>Img P0067 000</title>
+                        <image href="../assets/img_p0067_000.png" placement="break" width="311" height="367">
+                           <alt>placeholder</alt>
+                        </image>
+                     </fig>
+                     <p>Figure 75 Motor filter on Alerts page</p>
+                  </entry>
+               </row>
+               <row>
+                  <entry>Componen t</entry>
+                  <entry>
+                     <image href="../assets/img_p0018_002.png" placement="inline" width="22" height="18">
+                           <alt>placeholder</alt>
+                        </image>
+                     
+                     <p>The name of the motor component / fault. To filter or customize the alerts list based on the motor component, click the arrow and select one or more components from the drop-down list. Figure 76 Component filter on Alerts page</p>
+                     <fig id="img-195b97ea-096">
+                        <title>Img P0067 002</title>
+                        <image href="../assets/img_p0067_002.png" placement="break" width="376" height="352">
+                           <alt>placeholder</alt>
+                        </image>
+                     </fig>
+                  </entry>
+               </row>
+               <row>
+                  <entry>Plant / Process</entry>
+                  <entry>The plant and process name associated with the motor. To filter or customize the alerts list based on their corresponding plant and process, click the arrow and select one or more combinations of plant and process name.</entry>
+               </row>
+            </tbody>
+         </tgroup>
+      </table><table id="tbl-4fedcb3a-020">
+         <title>Table 12 Alert details displayed on Alerts page</title>
+         <tgroup cols="2">
+            <colspec colname="c1"/>
+            <colspec colname="c2"/>
+            <tbody>
+               <row>
+                  <entry/>
+                  <entry>
+                     <fig id="img-6190220b-097">
+                        <title>Img P0068 000</title>
+                        <image href="../assets/img_p0068_000.png" placement="break" width="662" height="286">
+                           <alt>placeholder</alt>
+                        </image>
+                     </fig>
+                     <p>Figure 77 Plant and process filter on Alerts page</p>
+                  </entry>
+               </row>
+               <row>
+                  <entry>Status</entry>
+                  <entry>
+                     <image href="../assets/img_p0018_002.png" placement="inline" width="22" height="18">
+                           <alt>placeholder</alt>
+                        </image>
+                     
+                     <p>The current health status of the motor. To filter or customize the alerts list based on the health status, click the arrow and select one or more health statuses from the drop-down list. Figure 78 Status filter on Alerts page</p>
+                     <fig id="img-4e223a76-099">
+                        <title>Img P0068 002</title>
+                        <image href="../assets/img_p0068_002.png" placement="break" width="252" height="227">
+                           <alt>placeholder</alt>
+                        </image>
+                     </fig>
+                  </entry>
+               </row>
+               <row>
+                  <entry>Description</entry>
+                  <entry>The description of the alert. For example, if a motor’s status is Alarm, this field describes the exact fault detected with the motor or the component.</entry>
+               </row>
+               <row>
+                  <entry>Action</entry>
+                  <entry>The suggested course of action to be taken to fix a fault.</entry>
+               </row>
+               <row>
+                  <entry>Initial Alarm</entry>
+                  <entry>
+                     <image href="../assets/img_p0056_002.png" placement="inline" width="20" height="33">
+                           <alt>placeholder</alt>
+                        </image>
+                     
+                     <p>The date and time when the alarm was first raised. To sort the alerts list based on the initial alarm date, click the arrow to sort the list.</p>
+                  </entry>
+               </row>
+               <row>
+                  <entry>Recovered / Repaired</entry>
+                  <entry>The date and time when the motor was recovered or repaired. To sort the alerts list based on the recovered / repaired date, click the arrow to sort the list.</entry>
+               </row>
+            </tbody>
+         </tgroup>
+      </table>
+  </context></taskbody>
+</task>

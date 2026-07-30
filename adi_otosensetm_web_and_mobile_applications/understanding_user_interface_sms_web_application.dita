@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-understanding_user_interface_sms_web_application" xml:lang="en-us">
+   <title>Understanding user interface – SMS web application</title>
+   <shortdesc>The login or Dashboard page of the SMS web application provides various intuitive navigation elements.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>application</keyword>
+        <keyword>motors</keyword>
+        <keyword>interface</keyword>
+        <keyword>Displays</keyword>
+        <keyword>health</keyword>
+        <keyword>status</keyword>
+        <indexterm>application</indexterm>
+        <indexterm>motors</indexterm>
+        <indexterm>interface</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>The login or Dashboard page of the SMS web application provides various intuitive navigation elements. You can quickly access motor data and plant-specific insights on this page.</p><p>The user interface consists of the following major sections:</p><ul>
+            <li>Top Navigation Menu</li>
+            <li>Search Box</li>
+            <li>Left Navigation Pane</li>
+            <li>Graph and List View</li>
+            <li>Language Selector</li>
+            <li>User Profile Settings</li>
+         </ul><fig id="img-91cd4a22-006">
+            <title>Img P0010 000</title>
+            <image href="../assets/img_p0010_000.png" placement="break" width="917" height="423">
+               <alt>placeholder</alt>
+            </image>
+         </fig><note type="note">An administrator can view additional menu options under User Profile Settings. They are listed at the end of this table. </note><table id="tbl-04fc0976-003">
+         <tgroup cols="2">
+            <colspec colname="c1"/>
+            <colspec colname="c2"/>
+            <thead>
+               <row>
+                  <entry>Interface Component</entry>
+                  <entry>Description</entry>
+               </row>
+            </thead>
+            <tbody>
+               <row>
+                  <entry>Top Navigation Menu</entry>
+                  <entry>Displays four menu options that allow you to interact with various sections of the application: • Dashboard – Monitor and manage motor health • Map – View motors situated across locations on a map • Reports – Generate and view reports about specific motors • Alerts – Receive alerts about changes in motor status</entry>
+               </row>
+               <row>
+                  <entry>Search Box</entry>
+                  <entry>Allows you to locate the plant, process, or motor information quickly.</entry>
+               </row>
+               <row>
+                  <entry>Left Navigation Pane</entry>
+                  <entry>Displays motors in a tree view that organizes them by their respective locations, plants, and processes.</entry>
+               </row>
+               <row>
+                  <entry>Graph and List View</entry>
+                  <entry>Displays analytics summary of the health of all motors across locations. • Graph - Displays an interactive doughnut pie chart that visually represents the health of the motors using color- coded status indicators. You can hover over each color to view the number of motors in a specific status. • List - Displays the list of all motors along with their corresponding health status. You can click each list item to view detailed health status.</entry>
+               </row>
+               <row>
+                  <entry>Language Selector</entry>
+                  <entry>Allows you to switch the interface language to your preferred locale. The application supports five languages: • English (EN) • Spanish (ES)</entry>
+               </row>
+            </tbody>
+         </tgroup>
+      </table><table id="tbl-152f3504-004">
+         <title>Table 2 Interface components of SMS web application</title>
+         <tgroup cols="2">
+            <colspec colname="c1"/>
+            <colspec colname="c2"/>
+            <tbody>
+               <row>
+                  <entry/>
+                  <entry>• German (DE) • French (FR) • Japanese (JA)</entry>
+               </row>
+               <row>
+                  <entry>User Profile Settings</entry>
+                  <entry>Allows users to - • modify your user profile settings such as first name, last name, password, and preferred unit of measurement (My profile) • select the type of email and push notifications you want to receive (Notifications) • sign out of the application (Sign out)</entry>
+               </row>
+               <row>
+                  <entry>Admin Profile Settings</entry>
+                  <entry>Allows admins to - • create and manage users (Admin – Manage users) • assign roles • modify user details • remove users • resend invitations • manage API settings (API – Manage API Keys)</entry>
+               </row>
+            </tbody>
+         </tgroup>
+      </table>
+  </context></taskbody>
+</task>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA 2.x Topic//EN" "topic.dtd">
+<topic id="id-tap_user_preference" xml:lang="en-us">
+   <title>Tap User Preference .</title>
+   <shortdesc>Figure 99 Settings - User preference option placeholder</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>User</keyword>
+        <keyword>Preference</keyword>
+        <keyword>Figure</keyword>
+        <keyword>Settings</keyword>
+        <keyword>preference</keyword>
+        <keyword>option</keyword>
+        <indexterm>User</indexterm>
+        <indexterm>Preference</indexterm>
+        <indexterm>Figure</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <body><fig id="img-b6555684-127">
+            <title>Img P0082 000</title>
+            <image href="../assets/img_p0082_000.png" placement="break" width="461" height="912">
+               <alt>placeholder</alt>
+            </image>
+         </fig></body>
+</topic>

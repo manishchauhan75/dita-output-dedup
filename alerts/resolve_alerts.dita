@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-resolve_alerts" xml:lang="en-us">
+   <title>Resolve alerts</title>
+   <shortdesc>The Alerts page lets you resolve the Alarm alert after a motor or component has</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>alert</keyword>
+        <keyword>Alarm</keyword>
+        <keyword>Alerts</keyword>
+        <keyword>resolve</keyword>
+        <keyword>Resolve</keyword>
+        <keyword>alerts</keyword>
+        <indexterm>alert</indexterm>
+        <indexterm>Alarm</indexterm>
+        <indexterm>Alerts</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <ul>
+         <li>
+            <p>The Alerts page lets you resolve the Alarm alert after a motor or component has been repaired or replaced.</p>
+            <p>After an alert is marked as repaired, the Alarm alert is removed, and the time of repair is registered. During the next data acquisition, the SMS device will evaluate the component condition again and update the status. If the same Alarm alert appears again, it means that the fault was not fixed properly.</p>
+         </li>
+      </ul><note type="note">Alerts cannot be resolved using the SMS mobile app.</note><p>On the SMS web application To resolve an Alarm alert:</p><p>A new window with the health plot is displayed.</p><p>The Alarm alert is resolved, and a Repairing alert is displayed on the Alerts page.</p>
+  </context>
+  <steps id="steps_111734">
+    <step>
+      <cmd>Log in to the web application using your login credentials.</cmd>
+    </step>
+    <step>
+      <cmd>On the top navigation menu, click <b>Alerts</b>.</cmd>
+    </step>
+    <step>
+      <cmd>Click the alert that you want to resolve.</cmd>
+    </step>
+    <step>
+      <cmd>Click the <b>Repairing</b> tab.</cmd>
+      <info><fig id="img-28ed5fe5-105">
+         <title>Img P0073 000</title>
+         <image href="../assets/img_p0073_000.png" placement="break" width="1188" height="691">
+            <alt>placeholder</alt>
+         </image>
+      </fig></info>
+    </step>
+    <step>
+      <cmd>Add comments about the repair in the comment box, if required and click <b>MARK AS </b>
+            <b>REPAIRED</b>.</cmd>
+    </step>
+  </steps></taskbody>
+</task>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-quick_learning" xml:lang="en-us">
+   <title>Quick Learning</title>
+   <shortdesc>Smart Motor Sensor requires approximately 7 days to create an initial model of how the</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Sensor</keyword>
+        <keyword>Smart</keyword>
+        <keyword>Motor</keyword>
+        <keyword>Quick</keyword>
+        <keyword>Learning</keyword>
+        <keyword>motor</keyword>
+        <indexterm>Sensor</indexterm>
+        <indexterm>Smart</indexterm>
+        <indexterm>Motor</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>Smart Motor Sensor requires approximately 7 days to create an initial model of how the motor operates in its unique environment*. Smart Motor Sensor will not predict faults during this stage.</p>
+      <note type="note">Smart Motor Sensor only learns when the motor is in operation, and the Sensor is within proximity of a stable Wi-Fi connection.</note>
+   </conbody>
+</concept>

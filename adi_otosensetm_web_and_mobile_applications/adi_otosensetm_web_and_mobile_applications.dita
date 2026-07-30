@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-adi_otosensetm_web_and_mobile_applications" xml:lang="en-us">
+   <title>ADI OtoSense™ web and mobile applications</title>
+   <shortdesc>The ADI OtoSense™ SMS application allows you to monitor and manage the health of motors</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>motor</keyword>
+        <keyword>mobile</keyword>
+        <keyword>application</keyword>
+        <keyword>OtoSense</keyword>
+        <keyword>health</keyword>
+        <keyword>device</keyword>
+        <indexterm>motor</indexterm>
+        <indexterm>mobile</indexterm>
+        <indexterm>application</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>The ADI OtoSense™ SMS application allows you to monitor and manage the health of motors fitted with SMS devices. It has a user-friendly interface that:</p>
+      <ul>
+         <li>provides a snapshot of the health of motors located across multiple locations.</li>
+         <li>indicates when a motor is in good working condition, when a fault is detected, and when a motor needs maintenance.</li>
+         <li>identifies the exact motor component that needs repair and suggests a course of action.</li>
+      </ul>
+      <p>The application also supports analysis of the raw data collected by the SMS device. Motor maintenance experts can visualize the present and historical data of various motor parameters to help them understand a motor’s health and predict future problems.</p>
+      <p>This application is available for both web-based and mobile platforms. The SMS mobile application offers most of the same functionality and user interface as the web-based application. With the mobile app, you can also:</p>
+      <ul>
+         <li>edit motor details</li>
+         <li>receive push notifications about changes in motor status</li>
+         <li>validate the plant’s Wi-Fi network</li>
+         <li>reset the SMS device</li>
+         <li>configure a new SMS device</li>
+      </ul>
+   </conbody>
+</concept>

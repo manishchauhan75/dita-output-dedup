@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-advanced_options" xml:lang="en-us">
+   <title>Advanced Options</title>
+   <shortdesc>The SMS mobile app provides the following advanced options that allow users to:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Advanced</keyword>
+        <keyword>Options</keyword>
+        <keyword>mobile</keyword>
+        <keyword>reset</keyword>
+        <keyword>provides</keyword>
+        <keyword>following</keyword>
+        <indexterm>Advanced</indexterm>
+        <indexterm>Options</indexterm>
+        <indexterm>mobile</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>The SMS mobile app provides the following advanced options that allow users to:</p><ul>
+         <li>
+            <xref href="export_logs.dita" scope="local">export logs for debugging purposes </xref>
+         </li>
+         <li>
+            <xref href="export_logs.dita" scope="local">reset sensor to change Wi-Fi network details</xref>
+         </li>
+         <li>
+            <xref href="reset_sensor.dita" scope="local">reset the SMS mobile app to factory settings </xref>
+         </li>
+      </ul>
+  </context></taskbody>
+</task>

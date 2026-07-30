@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-benefits" xml:lang="en-us">
+   <title>Benefits</title>
+   <shortdesc>This section describes the benefits of using an SMS device.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>device</keyword>
+        <keyword>motor</keyword>
+        <keyword>Benefits</keyword>
+        <keyword>benefits</keyword>
+        <keyword>using</keyword>
+        <keyword>insights</keyword>
+        <indexterm>device</indexterm>
+        <indexterm>motor</indexterm>
+        <indexterm>Benefits</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <ul>
+         <li>
+            <p>This section describes the benefits of using an SMS device.</p>
+            <p>The SMS device translates the collected data into actionable insights. Here are some of the benefits of using the SMS device:</p>
+         </li>
+         <li>
+            <p>
+               <b>Non-intrusive Installation</b>: The SMS device can be attached to active motors, ensuring continuous operation. </p>
+            <p>
+               <b>Enhanced Plant Efficiency</b>: The SMS device monitors the health of a motor’s components and sends alerts about anomalies and degradation that can lead to faults, enabling efficient maintenance planning and reducing unexpected breakdowns. </p>
+            <p>
+               <b>Secure Motor Data</b>: The SMS device safely stores all the motor data on the ADI OtoSense™ Server, preventing data loss during power outages. </p>
+            <p>
+               <b>Better Inventory Management</b>: The SMS device assists in identifying the required spare components, thereby assisting in minimizing surplus inventory and expenditure. </p>
+            <p>
+               <b>Reduced Maintenance Costs</b>: The SMS device helps extend motor life by providing maintenance insights that reduce repair costs and downtime. </p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

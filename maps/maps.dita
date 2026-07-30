@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-maps" xml:lang="en-us">
+   <title>Maps</title>
+   <shortdesc>The Map view allows you to visually locate motors in your network. You can choose</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Satellite</keyword>
+        <keyword>satellite</keyword>
+        <keyword>location</keyword>
+        <keyword>Figure</keyword>
+        <keyword>placeholder</keyword>
+        <keyword>Maps</keyword>
+        <indexterm>Satellite</indexterm>
+        <indexterm>satellite</indexterm>
+        <indexterm>location</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>The Map view allows you to visually locate motors in your network. You can choose between two viewing modes:</p>
+         <ul>
+            <li>
+               <b>Map View</b>: Displays locations using standard map imagery. </li>
+            <li>
+               <b>Satellite View</b>: Displays a detailed satellite image of the locations. </li>
+         </ul>
+         <p>To open map or satellite view:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Log in to the SMS web application.</cmd>
+         </step>
+         <step>
+            <cmd>On the top navigation menu, click one of the options:</cmd>
+         </step>
+         <step>
+            <cmd>
+               <b>Map</b> – to display map view </cmd>
+         </step>
+         <step>
+            <cmd>
+               <b>Satellite</b> – to display satellite view </cmd>
+            <info>
+               <p>The Map or Satellite view is displayed with location icons pinpointing the site of motors.</p>
+               <fig id="img-135e93e4-069">
+                  <title>Img P0050 000</title>
+                  <image href="../assets/img_p0050_000.png" placement="break" width="1216" height="870">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <fig id="img-1a85a769-070">
+                  <title>Img P0051 000</title>
+                  <image href="../assets/img_p0051_000.png" placement="break" width="1380" height="676">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Click the location icon to view motor data relevant to that location.</cmd>
+            <info>
+               <fig id="img-41f527cc-071">
+                  <title>Img P0051 001</title>
+                  <image href="../assets/img_p0051_001.png" placement="break" width="850" height="633">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

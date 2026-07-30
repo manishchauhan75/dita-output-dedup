@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-user_management" xml:lang="en-us">
+   <title>User Management</title>
+   <shortdesc>This section describes the procedure to change account settings in the SMS application. The settings</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>settings</keyword>
+        <keyword>User</keyword>
+        <keyword>Management</keyword>
+        <keyword>change</keyword>
+        <keyword>Standard</keyword>
+        <keyword>Admin</keyword>
+        <indexterm>settings</indexterm>
+        <indexterm>User</indexterm>
+        <indexterm>Management</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>This section describes the procedure to change account settings in the SMS application. The settings differ based on the user’s assigned role, either <b>Standard</b> or <b>Admin</b>. </p><p>Both Admin and Standard Users can perform common tasks from their respective <xref href="change_profile_settings.dita" scope="local">profile pages such as update personal information or </xref>
+         <xref href="enable_email_and_mobile_notifications.dita" scope="local">change email notification settings. </xref>
+      </p>
+  </context></taskbody>
+</task>

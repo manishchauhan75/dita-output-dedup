@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-admin_profile_settings" xml:lang="en-us">
+   <title>Admin profile settings</title>
+   <shortdesc>The admin profile page allows administrators to have full control over their organization's account. As</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>profile</keyword>
+        <keyword>Admin</keyword>
+        <keyword>settings</keyword>
+        <keyword>admin</keyword>
+        <keyword>access</keyword>
+        <keyword>securely</keyword>
+        <indexterm>profile</indexterm>
+        <indexterm>Admin</indexterm>
+        <indexterm>settings</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>The admin profile page allows administrators to have full control over their organization's account. As an admin, you can:</p><ul>
+         <li>add and remove users</li>
+         <li>grant or revoke user access to web and mobile applications</li>
+         <li>securely create and manage API keys securely</li>
+         <li>access API and IoT endpoints linked to their subscription</li>
+      </ul>
+  </context></taskbody>
+</task>

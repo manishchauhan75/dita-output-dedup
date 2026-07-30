@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-learning_process" xml:lang="en-us">
+   <title>Learning Process</title>
+   <shortdesc>ADI OtoSense ™ SMS requires a learning process about the operation of the motor to</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>motor</keyword>
+        <keyword>Learning</keyword>
+        <keyword>process</keyword>
+        <keyword>learning</keyword>
+        <keyword>device</keyword>
+        <keyword>mobile</keyword>
+        <indexterm>motor</indexterm>
+        <indexterm>Learning</indexterm>
+        <indexterm>process</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>ADI OtoSense ™ SMS requires a learning process about the operation of the motor to create a motor model that will ‘learn’ to predict motor component faults. This learning process comprises of 3 stages: Quick Learning (approximately 7 days), Predictive Learning (approximately 4 weeks) and Fully Predictive (ongoing). During this process, we recommend that the motor should run at all RPMs, temperatures and with all loads that will apply in a typical operation, if possible, to create the best model. While commissioning the device by using the mobile app, you are guided to mount the device on the motor and confirm when this is done so that the learning process starts and can collect motor data from the beginning. If for any reason, the device is not mounted on the motor at the time of installation, you will be able to choose the option: ‘Save and mount later’. Learning will begin when you confirm that this has been completed on the mobile app.</p><fig id="img-725386e2-147">
+            <title>Img P0099 000</title>
+            <image href="../assets/img_p0099_000.png" placement="break" width="436" height="882">
+               <alt>placeholder</alt>
+            </image>
+         </fig><p>You can view the 3 stages of the learning process either on the web or mobile app and know which stage you are currently on:</p>
+  </context></taskbody>
+</task>

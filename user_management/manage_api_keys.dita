@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA 2.x Reference//EN" "reference.dtd">
+<reference id="id-manage_api_keys" xml:lang="en-us">
+   <title>Manage API keys</title>
+   <shortdesc>The Manage API Keys page in Admin profile allows administrators to:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Manage</keyword>
+        <keyword>placeholder</keyword>
+        <keyword>Keys</keyword>
+        <keyword>create</keyword>
+        <keyword>REST</keyword>
+        <keyword>click</keyword>
+        <indexterm>Manage</indexterm>
+        <indexterm>placeholder</indexterm>
+        <indexterm>Keys</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <refbody>    <section>
+      <p>The Manage API Keys page in Admin profile allows administrators to:</p>
+      <ul>
+            <li>
+               <xref href="manage_api_keys.dita" scope="local">create and </xref>
+               <xref href="click_create_api_key.dita" scope="local">manage API keys </xref>
+            </li>
+            <li>
+               <xref href="click_create_api_key.dita" scope="local">access API and IoT endpoints for your subscription </xref>
+            </li>
+         </ul>
+      <p>For more information on REST API, see the ADI OtoSense™ REST API Guide.</p>
+      <p>To create an API key:</p>
+      <ol>
+    <li><p>Log in to the SMS web application.</p>
+      <image href="../assets/img_p0018_002.png" placement="inline" width="22" height="18">
+                     <alt>placeholder</alt>
+                  </image>
+               </li>
+    <li><p>On the top right of the user interface, click the  arrow next to your name and click <b>API</b>.</p>
+      <fig id="img-833ae6b1-116">
+                  <title>Img P0078 000</title>
+                  <image href="../assets/img_p0078_000.png" placement="break" width="1013" height="382">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <p>The <b>Manage API Keys</b> page is displayed with a list of existing API keys. </p>
+               <fig id="img-4c22345e-117">
+                  <title>Img P0078 001</title>
+                  <image href="../assets/img_p0078_001.png" placement="break" width="1128" height="337">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig></li>
+    </ol>
+    </section></refbody>
+</reference>

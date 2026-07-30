@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-tap_parameters-1" xml:lang="en-us">
+   <title>Tap Parameters .</title>
+   <shortdesc>An alert message is displayed.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Parameters</keyword>
+        <keyword>Scroll</keyword>
+        <keyword>RELEARN</keyword>
+        <keyword>Figure</keyword>
+        <keyword>Relearn</keyword>
+        <keyword>button</keyword>
+        <indexterm>Parameters</indexterm>
+        <indexterm>Scroll</indexterm>
+        <indexterm>RELEARN</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>    <ol>
+    <li><p>Scroll up and tap <b>RELEARN</b>.</p>
+      <fig id="img-b80f2bb3-068">
+                  <title>Img P0048 000</title>
+                  <image href="../assets/img_p0048_000.png" placement="break" width="432" height="862">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <p>An alert message is displayed.</p></li>
+    <li><p>Tap <b>CONTINUE</b>.</p>
+      <p>The re-learning process begins.</p></li>
+    </ol></conbody>
+</concept>

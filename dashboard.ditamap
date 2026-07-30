@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="dashboard">
+  <title>Dashboard</title>
+  <topicref href="dashboard/dashboard.dita">
+    <topicref href="dashboard/search_for_a_motor.dita"/>
+    <topicref href="dashboard/monitor_motor_condition_graph_view.dita">
+      <topicref href="dashboard/colorcoded_status_indicators.dita"/>
+    </topicref>
+    <topicref href="dashboard/monitor_motor_condition_list_view.dita"/>
+    <topicref href="dashboard/view_motor_details.dita">
+      <topicref href="dashboard/motor_status_tab.dita"/>
+      <topicref href="dashboard/parameters_tab.dita">
+        <topicref href="dashboard/tap_parameters.dita"/>
+      </topicref>
+      <topicref href="dashboard/history_plot_tab.dita"/>
+    </topicref>
+    <topicref href="dashboard/initiate_a_relearning_process.dita">
+      <topicref href="dashboard/tap_parameters-1.dita"/>
+    </topicref>
+    <topicref href="dashboard/change_the_motors_status_to_repairing.dita">
+      <topicref href="dashboard/tap_parameters-2.dita"/>
+    </topicref>
+  </topicref>
+</map>

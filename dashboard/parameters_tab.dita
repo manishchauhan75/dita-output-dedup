@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-parameters_tab" xml:lang="en-us">
+   <title>Parameters tab</title>
+   <shortdesc>The Parameters tab displays comprehensive information about the model of the motor and its operating</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>motor</keyword>
+        <keyword>placeholder</keyword>
+        <keyword>Parameters</keyword>
+        <keyword>information</keyword>
+        <keyword>operating</keyword>
+        <keyword>range</keyword>
+        <indexterm>motor</indexterm>
+        <indexterm>placeholder</indexterm>
+        <indexterm>Parameters</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>The Parameters tab displays comprehensive information about the model of the motor and its operating parameters such as Rated Voltage, Rated Current, and Rated Speed. The information in this tab is based on the motor information provided at the time of commissioning the SMS device.</p>
+         <p>On this tab, you can also monitor the current connection status to the ADI OtoSense™ Server.</p>
+         <p>
+            <xref href="parameters_tab.dita" scope="local">Additionally, you can view the motor’s operating hours and the number of times it has </xref>
+            <xref href="parameters_tab.dita" scope="local">started</xref>
+            <xref href="parameters_tab.dita" scope="local"> over a given time range. </xref>
+         </p>
+         <p>On the SMS mobile app, you can</p>
+         <p>• <xref href="initiate_a_relearning_process.dita" scope="local">initiate a re-learning process, and </xref>
+         </p>
+         <p>• <xref href="change_the_motors_status_to_repairing.dita" scope="local">set a motor’s status to ‘repairing’ when a motor is under repair. </xref>
+         </p>
+         <fig id="img-076d4382-036">
+            <title>Img P0028 000</title>
+            <image href="../assets/img_p0028_000.png" placement="break" width="1290" height="781">
+               <alt>placeholder</alt>
+            </image>
+         </fig>
+         <p>On the SMS web application To view the operating hours and the number of starts:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Log in to the web application.</cmd>
+         </step>
+         <step>
+            <cmd>
+               <xref href="search_for_a_motor.dita" scope="local">Select a motor on the left navigation pane or on the </xref>
+               <xref href="monitor_motor_condition_list_view.dita" scope="local">List view to display the </xref>
+               <xref href="view_motor_details.dita" scope="local">motor’s </xref>
+               <xref href="view_motor_details.dita" scope="local">information page. </xref>
+            </cmd>
+         </step>
+         <step>
+            <cmd>
+               <xref href="view_motor_details.dita" scope="local">Select the </xref>
+               <xref href="view_motor_details.dita" scope="local">Parameters</xref> tab. </cmd>
+            <info>
+               <image href="../assets/img_p0028_001.png" placement="inline" width="28" height="32">
+                     <alt>placeholder</alt>
+                  </image>
+               
+            </info>
+         </step>
+         <step>
+            <cmd>Click the calendar icon next to Operation Hours to choose the time range.</cmd>
+            <info>
+               <p>A calendar view is displayed.</p>
+               <fig id="img-62e5a285-038">
+                  <title>Img P0028 002</title>
+                  <image href="../assets/img_p0028_002.png" placement="break" width="1192" height="557">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Select the required months and dates.</cmd>
+         </step>
+         <step>
+            <cmd>Click <b>Apply </b>to view the number of hours the motor has been operating in the specified time range. </cmd>
+            <info>
+               <fig id="img-2b2c52e7-039">
+                  <title>Img P0029 000</title>
+                  <image href="../assets/img_p0029_000.png" placement="break" width="751" height="460">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <image href="../assets/img_p0028_001.png" placement="inline" width="28" height="32">
+                     <alt>placeholder</alt>
+                  </image>
+               
+            </info>
+         </step>
+         <step>
+            <cmd>Similarly, click the calendar icon next to Number of Starts to choose the time range.</cmd>
+            <info>
+               <p>A calendar view is displayed.</p>
+               <fig id="img-9f6c8ce4-041">
+                  <title>Img P0029 002</title>
+                  <image href="../assets/img_p0029_002.png" placement="break" width="1303" height="682">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Select the required months and dates.</cmd>
+         </step>
+         <step>
+            <cmd>Click <b>Apply</b> to view how many times the motor has started in the specified time range. </cmd>
+            <info>
+               <fig id="img-bc6eebf9-042">
+                  <title>Img P0030 000</title>
+                  <image href="../assets/img_p0030_000.png" placement="break" width="1381" height="337">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <p>On the SMS mobile app To view the operating hours and the number of starts:</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Log in to the SMS mobile application.</cmd>
+         </step>
+         <step>
+            <cmd>Tap <b>Motors </b>on the bottom menu. </cmd>
+            <info>
+               <p>The <b>Locations</b> list is displayed. </p>
+            </info>
+         </step>
+         <step>
+            <cmd>Select the corresponding location associated with the motor.</cmd>
+         </step>
+         <step>
+            <cmd>From the subsequent screens, select the corresponding plant, process, and motor name.</cmd>
+            <info>
+               <p>The motor’s information page is displayed.</p>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

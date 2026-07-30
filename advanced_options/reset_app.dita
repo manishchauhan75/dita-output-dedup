@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-reset_app" xml:lang="en-us">
+   <title>Reset app</title>
+   <shortdesc>Resetting the SMS mobile app removes any stored information such as network profiles, logs, and</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Reset</keyword>
+        <keyword>mobile</keyword>
+        <keyword>Settings</keyword>
+        <keyword>Resetting</keyword>
+        <keyword>removes</keyword>
+        <keyword>stored</keyword>
+        <indexterm>Reset</indexterm>
+        <indexterm>mobile</indexterm>
+        <indexterm>Settings</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>Resetting the SMS mobile app removes any stored information such as network profiles, logs, and authentication references.</p>
+         <p>To reset the SMS mobile app:</p>
+    <ol>
+    <li>Log in to the SMS mobile application.</li>
+    <li>Tap <b>Settings</b> on the bottom menu.</li>
+    <li><p>Scroll down and tap <b>Reset App</b>.</p>
+      <fig id="img-238c8d27-146">
+                  <title>Img P0096 000</title>
+                  <image href="../assets/img_p0096_000.png" placement="break" width="458" height="903">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <p>A confirmation message is displayed.</p></li>
+    </ol></conbody>
+</concept>

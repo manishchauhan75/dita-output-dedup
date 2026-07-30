@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA 2.x Topic//EN" "topic.dtd">
+<topic id="id-dashboard" xml:lang="en-us">
+   <title>Dashboard</title>
+   <shortdesc>The Dashboard provides an at-a-glance view of the health status of motors located across different</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Dashboard</keyword>
+        <keyword>provides</keyword>
+        <keyword>glance</keyword>
+        <keyword>health</keyword>
+        <keyword>status</keyword>
+        <keyword>motors</keyword>
+        <indexterm>Dashboard</indexterm>
+        <indexterm>provides</indexterm>
+        <indexterm>glance</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <body>
+      <p>The Dashboard provides an at-a-glance view of the health status of motors located across different locations. It presents this information in either graph view or list view.</p>
+   </body>
+</topic>

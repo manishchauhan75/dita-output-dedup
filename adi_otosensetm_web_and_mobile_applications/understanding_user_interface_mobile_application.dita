@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-understanding_user_interface_mobile_application" xml:lang="en-us">
+   <title>Understanding user interface – mobile application</title>
+   <shortdesc>The home page of the SMS mobile application provides various intuitive navigation elements.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>mobile</keyword>
+        <keyword>status</keyword>
+        <keyword>Allows</keyword>
+        <keyword>motor</keyword>
+        <keyword>application</keyword>
+        <keyword>View</keyword>
+        <indexterm>mobile</indexterm>
+        <indexterm>status</indexterm>
+        <indexterm>Allows</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>The home page of the SMS mobile application provides various intuitive navigation elements.</p><p>The user interface consists of the following components:</p><ul>
+            <li>Graph View</li>
+            <li>List View</li>
+            <li>Bottom Navigation Pane</li>
+            <li>Dashboard</li>
+            <li>Motors</li>
+            <li>Reports</li>
+            <li>Alerts</li>
+            <li>Settings</li>
+         </ul><fig id="img-62bd6abd-007">
+            <title>Img P0012 000</title>
+            <image href="../assets/img_p0012_000.png" placement="break" width="470" height="927">
+               <alt>placeholder</alt>
+            </image>
+         </fig><table id="tbl-acc3d4ba-005">
+         <tgroup cols="2">
+            <colspec colname="c1"/>
+            <colspec colname="c2"/>
+            <thead>
+               <row>
+                  <entry>Interface Component</entry>
+                  <entry>Description</entry>
+               </row>
+            </thead>
+            <tbody>
+               <row>
+                  <entry>Graph View</entry>
+                  <entry>• Displays an interactive doughnut pie chart that visually represents the health status of the motors using color-coded status indicators. You can tap each color to view the number of motors in a specific status. • Allows you to commission a new SMS device.</entry>
+               </row>
+               <row>
+                  <entry>List View</entry>
+                  <entry>Displays an alphabetical list of all motors along with their corresponding health status. You can tap each list item to view detailed health status of the selected motor.</entry>
+               </row>
+               <row>
+                  <entry>Dashboard</entry>
+                  <entry>Allows you to monitor and manage motor health in Graph view and List view.</entry>
+               </row>
+               <row>
+                  <entry>Motors</entry>
+                  <entry>Allows you to • navigate to a specific motor by selecting its corresponding location, process, and plant and • commission a new SMS device or add a motor.</entry>
+               </row>
+               <row>
+                  <entry>Reports</entry>
+                  <entry>Allows you to generate and view reports about specific motors.</entry>
+               </row>
+               <row>
+                  <entry>Alerts</entry>
+                  <entry>Allows you to view any alerts that you have received about changes in motor status.</entry>
+               </row>
+               <row>
+                  <entry>Settings</entry>
+                  <entry>Allows you to</entry>
+               </row>
+            </tbody>
+         </tgroup>
+      </table><table id="tbl-c734a65c-006">
+         <title>Table 3 Interface components of SMS mobile application</title>
+         <tgroup cols="2">
+            <colspec colname="c1"/>
+            <colspec colname="c2"/>
+            <tbody>
+               <row>
+                  <entry/>
+                  <entry>• access the Network Validator tool to test your network setup • add network profiles • change email and push notification settings • modify language settings and preferred unit of measurement • export logs • reset sensor • reset SMS mobile app • access the FAQ document, privacy statement, and license agreement.</entry>
+               </row>
+            </tbody>
+         </tgroup>
+      </table>
+  </context></taskbody>
+</task>

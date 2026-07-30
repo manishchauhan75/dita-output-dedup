@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-initiate_a_relearning_process" xml:lang="en-us">
+   <title>Initiate a re-learning process</title>
+   <shortdesc>You can initiate the re-learning process manually in the SMS mobile app.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>process</keyword>
+        <keyword>learning</keyword>
+        <keyword>motor</keyword>
+        <keyword>Initiate</keyword>
+        <keyword>initiate</keyword>
+        <keyword>mobile</keyword>
+        <indexterm>process</indexterm>
+        <indexterm>learning</indexterm>
+        <indexterm>motor</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>You can initiate the re-learning process manually in the SMS mobile app.</p>
+         <p>To initiate a re-learning process:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Log in to the SMS mobile application.</cmd>
+         </step>
+         <step>
+            <cmd>Tap <b>Motors </b>on the bottom menu. </cmd>
+            <info>
+               <p>The <b>Locations</b> list is displayed. </p>
+            </info>
+         </step>
+         <step>
+            <cmd>Select the corresponding location associated with the motor.</cmd>
+         </step>
+         <step>
+            <cmd>From the subsequent screens, select the corresponding plant, process, and motor name.</cmd>
+            <info>
+               <p>The motor’s information page is displayed.</p>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

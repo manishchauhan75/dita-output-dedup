@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="reports">
+  <title>Reports</title>
+  <topicref href="reports/reports.dita">
+    <topicref href="reports/create_a_report.dita">
+      <topicref href="reports/click_create_report.dita"/>
+      <topicref href="reports/tap_create_report.dita"/>
+    </topicref>
+    <topicref href="reports/view_a_report.dita"/>
+    <topicref href="reports/edit_delete_a_report.dita"/>
+  </topicref>
+</map>

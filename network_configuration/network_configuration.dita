@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA 2.x Topic//EN" "topic.dtd">
+<topic id="id-network_configuration" xml:lang="en-us">
+   <title>Network Configuration</title>
+   <shortdesc>The SMS mobile app features a Network Validator tool using which you can validate your</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Network</keyword>
+        <keyword>Configuration</keyword>
+        <keyword>mobile</keyword>
+        <keyword>network</keyword>
+        <keyword>features</keyword>
+        <keyword>Validator</keyword>
+        <indexterm>Network</indexterm>
+        <indexterm>Configuration</indexterm>
+        <indexterm>mobile</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <body>
+      <p>The SMS mobile app features a Network Validator tool using which you can validate your plant’s Wi-Fi network when deploying an SMS device in a new location.</p>
+      <p>You can also choose to save your network information on the SMS mobile app for future use.</p>
+   </body>
+</topic>
