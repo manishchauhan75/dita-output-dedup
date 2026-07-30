@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-cli_configuration-2" xml:lang="en-us">
+   <title>CLI Configuration</title>
+   <shortdesc>l To disable the SSH agent forwarding, use the following command:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>config</keyword>
+        <keyword>disable</keyword>
+        <keyword>forwarding</keyword>
+        <keyword>following</keyword>
+        <keyword>command</keyword>
+        <keyword>ACOS</keyword>
+        <indexterm>config</indexterm>
+        <indexterm>disable</indexterm>
+        <indexterm>forwarding</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>l To disable the SSH agent forwarding, use the following command:</p><codeblock>ACOS(config)# ssh-config disable-agent-forwarding</codeblock><p>l To disable SSH TCP port forwarding, use the following command:</p><codeblock>ACOS(config)# sshd-config disable-tcp-forwarding</codeblock><p>l To disable SSH X11 forwarding, use the following command:</p><codeblock>ACOS(config)# sshd-config disable-x11-forwarding</codeblock><p>l To change the SSH port number, use the following command:</p><codeblock>ACOS(config)# sshd-config tcp-port &lt;22, 1025-64999&gt;</codeblock>
+  </context></taskbody>
+</task>

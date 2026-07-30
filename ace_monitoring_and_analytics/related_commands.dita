@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-related_commands" xml:lang="en-us">
+   <title>Related Commands</title>
+   <shortdesc>Example of monitoring commands in CLI:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Related</keyword>
+        <keyword>Commands</keyword>
+        <keyword>Example</keyword>
+        <keyword>monitoring</keyword>
+        <keyword>commands</keyword>
+        <keyword>source</keyword>
+        <indexterm>Related</indexterm>
+        <indexterm>Commands</indexterm>
+        <indexterm>Example</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>Example of monitoring commands in CLI:</p>
+<p>l Monitor x-flow source information:</p>
+<codeblock>ACOS(config-visibility)# monitor xflow source</codeblock></conbody>
+</concept>

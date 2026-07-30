@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-adc_and_cgn_on_same_device" xml:lang="en-us">
+   <title>ADC and CGN on Same Device</title>
+   <shortdesc>ACOS supports both ADC and CGNv6 configuration. Either one may be configured in any partition,</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>partition</keyword>
+        <keyword>configured</keyword>
+        <keyword>objects</keyword>
+        <keyword>options</keyword>
+        <keyword>available</keyword>
+        <keyword>ACOS</keyword>
+        <indexterm>partition</indexterm>
+        <indexterm>configured</indexterm>
+        <indexterm>objects</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>ACOS supports both ADC and CGNv6 configuration. Either one may be configured in any partition, but they may not be configured together in the same partition.</p>
+<p>When you login to the device using the CLI, all ADC and CGN options are available by default in the shared partition (see the <i>Configuration Application Delivery Partitions</i>guide for more information about partitions). When an ADC object is configured (for example, an SLB server), all CGN options are automatically disabled until all ADC </p>
+<p>objects are removed. Similarly, if a CGN object is configured, then all ADC options are disabled until the CGN objects are all removed.</p>
+<p>When an L3V partition is created, the behavior is the same as the shared partition. All ADC and CGN objects are available until either one is configured.</p>
+<p>While creating partitions, you can use the application-type command to explicitly specify the type of objects that are available in any partition, before any objects are configured. For example, the following command creates an L3V partition called “PART-ADC” which will only have ADC options available:</p>
+<codeblock xml:space="preserve">ACOS(config)# partition PART-ADC id 1 application-type adc</codeblock>
+<p>The behavior in the GUI is slightly different. The GUI menu options are static and will not make ADC or CGN objects unavailable based on the existing configuration. Therefore, it is up to the user to maintain records about which types of objects are configured in each partition. If an attempt is made to use the GUI to configure a CGN object in a partition that already contains ADC objects, the user will see an error message.</p></conbody>
+</concept>

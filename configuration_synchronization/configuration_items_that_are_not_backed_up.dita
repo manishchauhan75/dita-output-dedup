@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-configuration_items_that_are_not_backed_up" xml:lang="en-us">
+   <title>Configuration Items that are Not Backed Up</title>
+   <shortdesc>Interface-specific management access l settings LACP settings l Interface settings l Hostname l MAC addresses</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>settings</keyword>
+        <keyword>Configuration</keyword>
+        <keyword>Items</keyword>
+        <keyword>Backed</keyword>
+        <keyword>Interface</keyword>
+        <keyword>addresses</keyword>
+        <indexterm>settings</indexterm>
+        <indexterm>Configuration</indexterm>
+        <indexterm>Items</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><table id="tbl-05bb4400-012">
+         <tgroup cols="2">
+            <colspec colname="c1"/>
+            <colspec colname="c2"/>
+            <tbody>
+               <row>
+                  <entry>Interface-specific management access l settings</entry>
+                  <entry>LACP settings l Interface settings l</entry>
+               </row>
+            </tbody>
+         </tgroup>
+      </table>
+<table id="tbl-3fb84ffa-013">
+         <tgroup cols="2">
+            <colspec colname="c1"/>
+            <colspec colname="c2"/>
+            <tbody>
+               <row>
+                  <entry>Hostname l MAC addresses l Management IP addresses l Static Trunks or VLANs l</entry>
+                  <entry>OSPF or IS-IS settings l ARP entries or settings l</entry>
+               </row>
+            </tbody>
+         </tgroup>
+      </table>
+<note type="note">On multi-PU platforms, the partitions on PU2 do not get synchronized.</note></conbody>
+</concept>

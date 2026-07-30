@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-recovery_timeout" xml:lang="en-us">
+   <title>Recovery Timeout</title>
+   <shortdesc>The recovery timeout is the number of minutes the ACOS device waits after detecting one</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>timeout</keyword>
+        <keyword>errors</keyword>
+        <keyword>recovery</keyword>
+        <keyword>minutes</keyword>
+        <keyword>Recovery</keyword>
+        <keyword>hardware</keyword>
+        <indexterm>timeout</indexterm>
+        <indexterm>errors</indexterm>
+        <indexterm>recovery</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>The recovery timeout is the number of minutes the ACOS device waits after detecting one of the hardware or software errors above before recovering the system.</p>
+      <p>l Recovery timeout for hardware errors – By default, the ACOS device reboots as soon as it has gathered diagnostic information. Typically, this occurs within 1 minute of detection of the error (no timeout). You can change the recovery timeout for hardware errors to 1-1440 minutes.</p>
+      <p>l Recovery timeout for software errors – Fail-safe waits for the system to recover through normal operation, before triggering a recovery. The default recovery timeout for software errors is 3 minutes. You can change it to 1-1440 minutes.</p>
+   </conbody>
+</concept>

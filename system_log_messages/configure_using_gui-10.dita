@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_using_gui-10" xml:lang="en-us">
+   <title>Configure Using GUI</title>
+   <shortdesc>To configure log rate limiting using the GUI:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Configure</keyword>
+        <keyword>Using</keyword>
+        <keyword>configure</keyword>
+        <keyword>limiting</keyword>
+        <keyword>using</keyword>
+        <keyword>System</keyword>
+        <indexterm>Configure</indexterm>
+        <indexterm>Using</indexterm>
+        <indexterm>configure</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>To configure log rate limiting using the GUI:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>1. Hover over <b>System</b> in the navigation bar, and select <b>Settings</b>.</cmd>
+         </step>
+         <step>
+            <cmd>2. Click <b>Logging</b> on the menu bar.</cmd>
+         </step>
+         <step>
+            <cmd>
+               <xref href="system_log_settings.dita" scope="local">Change settings as needed. (For descriptions of the settings, see Configurable </xref>
+               <xref href="system_log_settings.dita" scope="local">System Log Settings.)</xref>
+            </cmd>
+         </step>
+         <step>
+            <cmd>4. Click <b>OK</b>.</cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

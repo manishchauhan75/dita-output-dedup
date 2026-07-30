@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-mtu_interface_settings" xml:lang="en-us">
+   <title>MTU Interface Settings</title>
+   <shortdesc>The following commands show detailed information for the interfaces, which includes the MTU settings:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>packets</keyword>
+        <keyword>bytes</keyword>
+        <keyword>Received</keyword>
+        <keyword>input</keyword>
+        <keyword>output</keyword>
+        <keyword>disabled</keyword>
+        <indexterm>packets</indexterm>
+        <indexterm>bytes</indexterm>
+        <indexterm>Received</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>The following commands show detailed information for the interfaces, which includes the MTU settings:</p>
+<codeblock>ACOS(config)# show interface ve 10
+VirtualEthernet 10 is up, line protocol is up
+  Hardware is VirtualEthernet, Address is 001f.a004.c0e2
+  Internet address is 110.10.10.1, Subnet mask is 255.255.255.0
+  IPv6 address is 2001:10::241 Prefix 64 Type: unicast
+  IPv6 link-local address is fe80::21f:a0ff:fe04:c0e2 Prefix 64 Type: 
+unicast
+  Router Interface for L2 Vlan 10
+  IP MTU is 1500 bytes
+  28 packets input  2024 bytes
+  Received  0 broadcasts, Received 24 multicasts, Received 4 unicasts
+  10 packets output  692 bytes
+  Transmitted  8 broadcasts, Transmitted 2 multicasts, Transmitted 0 
+unicasts
+  300 second input rate: 48 bits/sec, 0 packets/sec
+  300 second output rate: 16 bits/sec, 0 packets/sec
+ACOS(config)# show interface ethernet 15
+  Ethernet 15 is disabled, line protocol is down
+  Hardware is GigabitEthernet, Address is 001f.a005.53e0
+  Internet address is 0.0.0.0, Subnet mask is 0.0.0.0
+  Configured Speed auto, Actual unknown Configured Duplex auto, Actual 
+unknown
+  Member of L2 Vlan 300, Port is Tagged
+  Flow Control is disabled, IP MTU is 6000 bytes
+  Port as Mirror disabled, Monitoring this Port disabled
+  0 packets input,  0 bytes
+  Received 0 broadcasts,  Received 0 multicasts,  Received 0 unicasts
+  0 input errors,  0 CRC  0 frame
+  0 runts  0 giants
+  0 packets output  0 bytes
+  Transmitted 0 broadcasts  0 multicasts  0 unicasts
+  0 output errors  0 collisions
+  300 second input rate: 0 bits/sec, 0 packets/sec, 0% utilization
+  300 second output rate: 0 bits/sec, 0 packets/sec, 0% utilization
+ACOS(config)# show interface ethernet 16
+  Ethernet 16 is disabled, line protocol is down
+  Hardware is GigabitEthernet, Address is 001f.a005.53e1
+  Internet address is 0.0.0.0, Subnet mask is 0.0.0.0
+  Configured Speed auto, Actual unknown Configured Duplex auto, Actual 
+unknown
+  Member of L2 Vlan 300, Port is Tagged
+  Flow Control is disabled, IP MTU is 6000 bytes
+  Port as Mirror disabled, Monitoring this Port disabled
+  0 packets input,  0 bytes
+  Received 0 broadcasts,  Received 0 multicasts,  Received 0 unicasts
+  0 input errors,  0 CRC  0 frame
+  0 runts  0 giants
+  0 packets output  0 bytes
+  Transmitted 0 broadcasts  0 multicasts  0 unicasts
+  0 output errors  0 collisions
+  300 second input rate: 0 bits/sec, 0 packets/sec, 0% utilization
+  300 second output rate: 0 bits/sec, 0 packets/sec, 0% utilization</codeblock>
+<fig id="img-9f54c944-016">
+            <title>Img P0021 001</title>
+            <image href="../assets/img_p0021_001.png" placement="break" width="2551" height="3301">
+               <alt>placeholder</alt>
+            </image>
+         </fig></conbody>
+</concept>

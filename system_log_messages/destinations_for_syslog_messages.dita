@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-destinations_for_syslog_messages" xml:lang="en-us">
+   <title>Destinations for Syslog Messages</title>
+   <shortdesc>The ACOS device can send Syslog messages to the following places:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Syslog</keyword>
+        <keyword>places</keyword>
+        <keyword>default</keyword>
+        <keyword>Destinations</keyword>
+        <keyword>Messages</keyword>
+        <keyword>ACOS</keyword>
+        <indexterm>Syslog</indexterm>
+        <indexterm>places</indexterm>
+        <indexterm>default</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <ul>
+         <li>
+            <p>The ACOS device can send Syslog messages to the following places:</p>
+         </li>
+         <li>
+            <p>l Local buffer (default level: Debugging - 7)</p>
+         </li>
+         <li>
+            <p>l Console CLI session (default level: Error - 3)</p>
+         </li>
+         <li>
+            <p>l Console SSH and Telnet sessions</p>
+         </li>
+         <li>
+            <p>l External Syslog server</p>
+         </li>
+         <li>
+            <p>l Syslog server in another partition</p>
+         </li>
+         <li>
+            <p>l Email address(es)</p>
+         </li>
+         <li>
+            <p>l SNMP servers (for events that are logged by SNMP traps)</p>
+         </li>
+         <li>
+            <p>Logging to the local buffer and to CLI sessions is enabled by default. Logging to other places requires additional configuration.</p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

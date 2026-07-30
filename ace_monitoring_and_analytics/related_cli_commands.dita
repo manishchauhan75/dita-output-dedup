@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-related_cli_commands" xml:lang="en-us">
+   <title>Related CLI Commands</title>
+   <shortdesc>The important anomaly detection related CLI commands are as follows:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>anomaly</keyword>
+        <keyword>detection</keyword>
+        <keyword>Related</keyword>
+        <keyword>Commands</keyword>
+        <keyword>important</keyword>
+        <keyword>related</keyword>
+        <indexterm>anomaly</indexterm>
+        <indexterm>detection</indexterm>
+        <indexterm>Related</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>The important anomaly detection related CLI commands are as follows:</p><p>l Enable anomaly detection in Visibility Configuration mode:</p><codeblock>ACOS(config-visibility)# anomaly-detection</codeblock><p>l Configure sensitivity for anomaly detection</p><codeblock>ACOS(config-visibility-anomaly-detection)# sensitivity high </codeblock>
+  </context></taskbody>
+</task>

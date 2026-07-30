@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-prerequisites" xml:lang="en-us">
+   <title>Pre-requisites</title>
+   <shortdesc>Before starting an SCP-based upgrade with Duo MFA, ensure the following:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>requisites</keyword>
+        <keyword>Before</keyword>
+        <keyword>starting</keyword>
+        <keyword>based</keyword>
+        <keyword>upgrade</keyword>
+        <keyword>ensure</keyword>
+        <indexterm>requisites</indexterm>
+        <indexterm>Before</indexterm>
+        <indexterm>starting</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>Before starting an SCP-based upgrade with Duo MFA, ensure the following:</p><ul>
+         <li>Perform an SSH/SCP login test to confirm whether the authentication method is configured for direct passcodes, push notifications, or SMS passcodes.</li>
+      </ul>
+  </context>
+  <steps id="steps_122157">
+    <step>
+      <cmd><xref href="https://duo.com/docs/duounix#system-configuration" scope="external" format="html">Set up Duo Unix on the authentication server. For more information, see Duo Unix </xref>
+            <xref href="https://duo.com/docs/duounix#system-configuration" scope="external" format="html">Get Started and </xref>
+            <xref href="https://help.duo.com/s/article/2231?language=en_US" scope="external" format="html">Enable Password Login.</xref></cmd>
+    </step>
+  </steps></taskbody>
+</task>

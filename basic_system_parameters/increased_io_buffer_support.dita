@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-increased_io_buffer_support" xml:lang="en-us">
+   <title>Increased I/O Buffer Support</title>
+   <shortdesc>On some higher-end models only, you can enable the big-buff-pool option to expand support from</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>buffers</keyword>
+        <keyword>FPGA</keyword>
+        <keyword>Approximate</keyword>
+        <keyword>buffer</keyword>
+        <keyword>system</keyword>
+        <keyword>million</keyword>
+        <indexterm>buffers</indexterm>
+        <indexterm>FPGA</indexterm>
+        <indexterm>Approximate</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>On some higher-end models only, you can enable the<b> big-buff-pool </b>option to expand support from 4 million to 8 million buffers and increase the buffer index from 22 to 24 bits.</p>
+         <note type="note">Some models may require 96 GB of memory to support this feature. Please check that your system meets this requirement by using the <b>show memory system</b> command and checking the output. </note>
+         <p>Enter the following command to enable more I/O buffers for the system:</p>
+         <codeblock>ACOS(config)# big-buff-pool</codeblock>
+         <p>Use the <b>no</b> version of the command to remove a larger buffer for the system:</p>
+         <codeblock>ACOS(config)# no big-buff-pool
+This will modify your boot profile to disable big I/O buffer pool.
+It will take effect starting from the next reboot.
+Please confirm: You want to disable the big I/O buffer pool(N/Y)?:</codeblock>
+         <p>Use the <b>show system platform buffer-stats</b> command to view statistics for the I/O buffer pool:</p>
+         <codeblock>ACOS(config)# show system platform buffer-stats
+Buffers available in various states/threads...
+---------------------------------------------------
+Thread       Cache        App   AppQueue       Misc
+---------------------------------------------------
+Q0          136034          0          0          0
+Q1          127873          0          0          0
+Q2          154496          0          0          0
+Q3          154515          0          0          0
+Q4          154511          0          0          0
+Q5          153147          0          0          0
+Q6          154511          0          0          0
+Q7          153147          0          0          0
+Q8          153829          0          0          0
+Q9          153147          0          0          0
+Q10         154511          0          0          0
+Q11         153147          0          0          0
+Approximate # buffers in App      0
+Approximate # buffers in App_cp   0
+Approximate # buffers in Cache_cp 1024
+Approximate # buffers in Cache    1802868
+Approximate # buffers in Queue    0
+Approximate # buffers in misc     0
+Approximate # buffers in dfree    745472
+Approximate # buffers free        2391436
+Approximate # buffers avail in HW 1639073
+# Capsules in per thread pool:
+          t00 t01 t02 t03 t04 t05
+  FPGA0:   9  11  11  11  11  11
+  FPGA1:  21  15  15  15  15  15
+  FPGA2:  10  19  19  19  19  19
+  FPGA3:  21  22  22  22  22  22
+          t06 t07 t08 t09 t10 t11
+  FPGA0:   5  16  16  16  16  16
+  FPGA1:  17  17  17  17  17  17
+  FPGA2:  12  12  11  11  11  11
+  FPGA3:  21  22  22  22  22  22
+Approximate # of operations on Global buffer pool:
+             GetsD0     PutsD0     GetsD1     PutsD1
+  FPGA0: 0x00000016 0x00000052 0x00000000 0x00000037
+  FPGA1: 0x00000000 0x00000033 0x00000000 0x00000032
+  FPGA2: 0x00000000 0x0000003d 0x00000016 0x0000004a
+  FPGA3: 0x00000000 0x00000010 0x00000000 0x00000013
+Approximate # buffers in total    4194304</codeblock>
+      </context>
+   </taskbody>
+</task>

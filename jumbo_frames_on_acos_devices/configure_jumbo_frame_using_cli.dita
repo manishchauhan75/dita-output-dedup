@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_jumbo_frame_using_cli" xml:lang="en-us">
+   <title>Configure Jumbo Frame Using CLI</title>
+   <shortdesc>The following topics are covered:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Jumbo</keyword>
+        <keyword>Frame</keyword>
+        <keyword>Configure</keyword>
+        <keyword>Using</keyword>
+        <keyword>following</keyword>
+        <keyword>topics</keyword>
+        <indexterm>Jumbo</indexterm>
+        <indexterm>Frame</indexterm>
+        <indexterm>Configure</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>The following topics are covered:</p>
+         <p>
+            <xref href="global_jumbo_frame_support_on_acos_device.dita" scope="local">Global Jumbo Frame Support on ACOS Device</xref>
+            <xref href="global_jumbo_frame_support_on_acos_device.dita" scope="local">142</xref>
+         </p>
+         <p>
+            <xref href="change_mtu_on_interface-1.dita" scope="local">Change MTU on Interface</xref>
+            <xref href="change_mtu_on_interface-1.dita" scope="local">143</xref>
+         </p>
+         <p>
+            <xref href="create_and_apply_tcpproxy_template_to_vip.dita" scope="local">Create and Apply TCP-proxy Template to VIP</xref>
+            <xref href="create_and_apply_tcpproxy_template_to_vip.dita" scope="local">143</xref>
+         </p>
+         <p>
+            <xref href="disable_jumbo_frame_support.dita" scope="local">Disable Jumbo Frame Support</xref>
+            <xref href="disable_jumbo_frame_support.dita" scope="local">144</xref>
+         </p>
+         <p>
+            <xref href="mtu_interface_settings.dita" scope="local">MTU Interface Settings</xref>
+            <xref href="mtu_interface_settings.dita" scope="local">144</xref>
+         </p>
+      </context>
+   </taskbody>
+</task>

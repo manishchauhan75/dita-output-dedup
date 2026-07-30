@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="system_security_settings">
+  <title>System Security Settings</title>
+  <topicref href="system_security_settings/system_security_settings.dita">
+    <topicref href="system_security_settings/set_control_plane_security.dita">
+      <topicref href="system_security_settings/cli_configuration.dita"/>
+    </topicref>
+    <topicref href="system_security_settings/set_sourcerouted_packet_drop.dita">
+      <topicref href="system_security_settings/cli_configuration-1.dita"/>
+      <topicref href="system_security_settings/limitation.dita"/>
+    </topicref>
+    <topicref href="system_security_settings/set_up_ssh_access.dita">
+      <topicref href="system_security_settings/cli_configuration-2.dita"/>
+    </topicref>
+    <topicref href="system_security_settings/disk_encryption.dita">
+      <topicref href="system_security_settings/prerequisites-1.dita"/>
+      <topicref href="system_security_settings/cli_configuration-3.dita"/>
+      <topicref href="system_security_settings/additional_notes.dita">
+        <topicref href="system_security_settings/limitations.dita"/>
+      </topicref>
+    </topicref>
+    <topicref href="system_security_settings/encryption_keys.dita">
+      <topicref href="system_security_settings/key_considerations.dita"/>
+      <topicref href="system_security_settings/cli_configuration-4.dita">
+        <topicref href="system_security_settings/initial_passphrase_setup.dita"/>
+        <topicref href="system_security_settings/updating_existing_passphrase.dita"/>
+      </topicref>
+      <topicref href="system_security_settings/downgrade_the_system.dita"/>
+      <topicref href="system_security_settings/limitations-1.dita"/>
+    </topicref>
+  </topicref>
+</map>

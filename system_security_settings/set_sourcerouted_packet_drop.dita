@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-set_sourcerouted_packet_drop" xml:lang="en-us">
+   <title>Set Source-Routed Packet Drop</title>
+   <shortdesc>Source-routed packets allow you to specify the exact path a route must take through the</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>packets</keyword>
+        <keyword>Source</keyword>
+        <keyword>routed</keyword>
+        <keyword>level</keyword>
+        <keyword>system</keyword>
+        <keyword>Routed</keyword>
+        <indexterm>packets</indexterm>
+        <indexterm>Source</indexterm>
+        <indexterm>routed</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>Source-routed packets allow you to specify the exact path a route must take through the network. ACOS supports dropping IPv4 and IPv6 source-routed packets at the system-level for both control and data plane packets. lt enhances the system-level security by preventing IP spoofing, traffic redirection, and packet sniffing.</p>
+      <p>Source-routed packets are dropped at the kernel level, and drop counters are maintained for both IPv4 and IPv6. It applies only to Layer 3 forwarded traffic.</p>
+   </conbody>
+</concept>

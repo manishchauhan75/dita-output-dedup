@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-boolean_operators" xml:lang="en-us">
+   <title>Boolean Operators</title>
+   <shortdesc>A logging email filter consists of a set of conditions joined by Boolean expressions (AND</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Boolean</keyword>
+        <keyword>conditions</keyword>
+        <keyword>Reverse</keyword>
+        <keyword>Polish</keyword>
+        <keyword>Notation</keyword>
+        <keyword>match</keyword>
+        <indexterm>Boolean</indexterm>
+        <indexterm>conditions</indexterm>
+        <indexterm>Reverse</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <ul>
+         <li>
+            <p>A logging email filter consists of a set of conditions joined by Boolean expressions (AND / OR / NOT).</p>
+            <p>The CLI Boolean expression syntax is based on Reverse Polish Notation (also called Postfix Notation), a notation method that places an operator (AND, OR, NOT) after all of its operands (in this case, the conditions list).</p>
+         </li>
+         <li>
+            <p>After listing all the conditions, specify the Boolean operator(s). The following operators are supported:</p>
+         </li>
+         <li>
+            <p>l AND – All conditions must match in order for a log message to be emailed.</p>
+            <p>l OR – Any one or more of the conditions must match in order for a log message to be emailed.</p>
+         </li>
+         <li>
+            <p>l NOT – A log message is emailed only if it does not match the condition</p>
+         </li>
+      </ul>
+      <note type="note">
+         <xref href="http://en.wikipedia.org/wiki/Reverse_Polish_notation" scope="external" format="html">For more information about Reverse Polish Notation, see the link: http://en.wikipedia.org/wiki/Reverse_Polish_notation.</xref>
+      </note>
+   </conbody>
+</concept>

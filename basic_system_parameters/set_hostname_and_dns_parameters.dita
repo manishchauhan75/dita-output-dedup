@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-set_hostname_and_dns_parameters" xml:lang="en-us">
+   <title>Set Hostname and DNS Parameters</title>
+   <shortdesc>The following topics are covered:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Hostname</keyword>
+        <keyword>Parameters</keyword>
+        <keyword>following</keyword>
+        <keyword>topics</keyword>
+        <keyword>covered</keyword>
+        <keyword>Configure</keyword>
+        <indexterm>Hostname</indexterm>
+        <indexterm>Parameters</indexterm>
+        <indexterm>following</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>The following topics are covered:</p>
+         <p>
+            <xref href="configure_using_gui-5.dita" scope="local">Configure Using GUI</xref>
+            <xref href="configure_using_gui-5.dita" scope="local">45</xref>
+         </p>
+         <p>
+            <xref href="configure_using_cli-5.dita" scope="local">Configure Using CLI</xref>
+            <xref href="configure_using_cli-5.dita" scope="local">45</xref>
+         </p>
+         <note type="note">Do not use a period (.) in the hostname. The ACOS device will interpret text that appears after the period as the DNS suffix instead of the DNS suffix you configure.</note>
+      </context>
+   </taskbody>
+</task>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-additional_notes-1" xml:lang="en-us">
+   <title>Additional Notes</title>
+   <shortdesc>lJumbo frame support is not available on all platforms. See the Release Notes for a</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>frame</keyword>
+        <keyword>support</keyword>
+        <keyword>Notes</keyword>
+        <keyword>Jumbo</keyword>
+        <keyword>platforms</keyword>
+        <keyword>supported</keyword>
+        <indexterm>frame</indexterm>
+        <indexterm>support</indexterm>
+        <indexterm>Notes</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <ul>
+         <li>
+            <p>lJumbo frame support is not available on all platforms. See the <i>Release Notes</i> for a list of supported platforms.</p>
+            <p>l Jumbo frame support is disabled by default. You can enable jumbo frame support on a global basis for the device.</p>
+            <p>l The maximum transmission unit (MTU) is not automatically changed on any of the interfaces and must be explicitly configured on those interfaces that will be used for jumbo frames; this can be done using either the GUI or the CLI.</p>
+         </li>
+         <li>
+            <p>l On non-FTA models, you can increase the MTU on individual Ethernet interfaces up to 9216 bytes.</p>
+         </li>
+         <li>
+            <p>l Jumbo frames (L4) are supported on most 64-bit models and are not supported on 32-bit models.</p>
+            <p>l If your configuration uses VEs, you must enable jumbo on the individual Ethernet ports first, then enable it on the VEs that use the ports. If the VE uses more than port, the MTU on the VE should be the same or smaller than the MTU on each port.</p>
+         </li>
+         <li>
+            <p>l It is not recommended to enable jumbo frame support on 10/100 Mbps ports.</p>
+            <p>l Setting the MTU on an interface indirectly sets the frame size of incoming packets to the same value. (This is the maximum receive unit [MRU]).</p>
+         </li>
+         <li>
+            <p>The following topics are covered:</p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

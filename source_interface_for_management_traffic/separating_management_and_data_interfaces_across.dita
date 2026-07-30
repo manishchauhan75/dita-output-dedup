@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-separating_management_and_data_interfaces_across" xml:lang="en-us">
+   <title>Separating Management and Data Interfaces Across Networks</title>
+   <shortdesc>The management interface and the data interfaces must be in separate networks. If both tables</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>routes</keyword>
+        <keyword>route</keyword>
+        <keyword>management</keyword>
+        <keyword>tables</keyword>
+        <keyword>Separating</keyword>
+        <keyword>Management</keyword>
+        <indexterm>routes</indexterm>
+        <indexterm>route</indexterm>
+        <indexterm>management</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>The management interface and the data interfaces must be in separate networks. If both tables have routes to the same destination subnet, some operations (for example, <b>ping</b>) may have unexpected results. An exception is the default route (0.0.0.0/0), which can be in both tables.</p>
+      <p>To display the routes in the management route table, use the <b>show ip route mgmt</b>command.</p>
+      <p>To display the data plane routes, use the <b>show ip route</b> or <b>show ip fib</b> commands.</p>
+   </conbody>
+</concept>

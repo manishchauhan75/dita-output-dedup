@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_using_gui-11" xml:lang="en-us">
+   <title>Configure Using GUI</title>
+   <shortdesc>Hover over System in the navigation bar, and select Monitoring .</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Flow</keyword>
+        <keyword>field</keyword>
+        <keyword>information</keyword>
+        <keyword>Optional</keyword>
+        <keyword>address</keyword>
+        <keyword>sampling</keyword>
+        <indexterm>Flow</indexterm>
+        <indexterm>field</indexterm>
+        <indexterm>information</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>1. Hover over<b> System</b> in the navigation bar, and select <b>Monitoring</b>.</cmd>
+         </step>
+         <step>
+            <cmd>2. Click<b> sFlow</b> on the menu bar. The sFlow update page appears.</cmd>
+         </step>
+         <step>
+            <cmd>Enter an IP address for the sFlow agent. By default, the management IP of ACOS is used, but you may enter a different address if desired.</cmd>
+            <info>
+               <note type="note">This information will appear in the Layer 4 information section of the sFlow datagram. Although the information is “textual” and is not used for routing decisions, it may be helpful in identifying which sFlow agent a particular packet came from, particularly in complex networks that have more than one sFlow agent. </note>
+            </info>
+         </step>
+         <step>
+            <cmd>(Optional) Enable Source IP use mgmt if you wish to use the ACOS device’s management IP as the source address for exported sFlow datagrams. This changes the source address on the sFlow datagrams but has no effect on which interface the ACOS device selects for exporting sFlow datagrams.</cmd>
+         </step>
+         <step>
+            <cmd>(Optional) In the<b> Counter Polling Interval</b>
+               <xref href="counter_polling_interval.dita" scope="local"> field, specify the time interval at which the counter of interface statistics will be sampled. (See Counter Polling Interval </xref>for more information.)</cmd>
+         </step>
+         <step>
+            <cmd>(Optional) In the <b>Packet Sampling Rate</b> field, alter the default value if desired. <xref href="packet_sampling_rate.dita" scope="local">Smaller numbers increase the sampling frequency, and larger numbers decrease the sampling frequency. (See Packet Sampling Rate for more information.)</xref>
+            </cmd>
+         </step>
+         <step>
+            <cmd>7. (Optional) In the<b> Max Header</b> field, specify the number of bytes, from 14-512, that should be copied from a sampled packet.</cmd>
+         </step>
+         <step>
+            <cmd>8. (Optional) Select <b>Enable </b>in the CPU Usage field to enable CPU utilization monitoring.</cmd>
+         </step>
+         <step>
+            <cmd>9. (Optional) Select<b> Enable</b> in the Enable HTTP field to enable sFlow counter polling on HTTP interfaces.</cmd>
+         </step>
+         <step>
+            <cmd>In the Collector section:</cmd>
+         </step>
+         <step>
+            <cmd>a. Select the<b> IPv4 </b>or<b> IPv6 </b>radio button for Type.</cmd>
+         </step>
+         <step>
+            <cmd>Enter an IPv4 or IPv6 address in the Address field, depending on which IP protocol version was selected for Type.</cmd>
+         </step>
+         <step>
+            <cmd>c. Enter a value in the<b> Port</b> field. This is the port on the collector where sFlow traffic will be sent. By default, traffic is sent to UDP port 6343. </cmd>
+         </step>
+         <step>
+            <cmd>d. Click <b>Add</b> to add the sFlow collector’s information</cmd>
+         </step>
+         <step>
+            <cmd>To enable time-based sFlow sampling, specify polling interfaces in the Polling Ethernet and/or Polling VE fields.</cmd>
+         </step>
+         <step>
+            <cmd>To enable packet volume-based sFlow sampling, specify sampling interfaces in the Sampling Ethernet and/or Sampling VE fields.</cmd>
+         </step>
+         <step>
+            <cmd>13. Click <b>Configure </b>to save your changes.</cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

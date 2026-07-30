@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="link_monitoring">
+  <title>Link Monitoring</title>
+  <topicref href="link_monitoring/link_monitoring.dita">
+    <topicref href="link_monitoring/link_monitoring_actions.dita"/>
+    <topicref href="link_monitoring/link_monitor_template_sequence_numbers.dita"/>
+    <topicref href="link_monitoring/link_monitor_template_logical_operators.dita"/>
+    <topicref href="link_monitoring/configuring_link_monitor.dita"/>
+  </topicref>
+</map>

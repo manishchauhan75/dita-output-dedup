@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-notification_template_properties" xml:lang="en-us">
+   <title>Notification Template Properties</title>
+   <shortdesc>A maximum of 8 notification templates can be configured on ACOS. These templates are global,</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>templates</keyword>
+        <keyword>bound</keyword>
+        <keyword>Notification</keyword>
+        <keyword>Template</keyword>
+        <keyword>partition</keyword>
+        <keyword>Properties</keyword>
+        <indexterm>templates</indexterm>
+        <indexterm>bound</indexterm>
+        <indexterm>Notification</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>A maximum of 8 notification templates can be configured on ACOS. These templates are global, and can be bound to any partition. Notification templates have the following properties:</p>
+      <ul>
+         <li>
+            <p>l By default, a template is active after creation.</p>
+         </li>
+         <li>
+            <p>l An incomplete template cannot be bound to a partition.</p>
+         </li>
+         <li>
+            <p>l Template must be disabled before modification, unless it is not bound.</p>
+         </li>
+         <li>
+            <p>l Template cannot be deleted when it is bound.</p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

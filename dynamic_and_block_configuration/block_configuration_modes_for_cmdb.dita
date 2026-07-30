@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-block_configuration_modes_for_cmdb" xml:lang="en-us">
+   <title>Block Configuration Modes for CMDB</title>
+   <shortdesc>The following topics are covered:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Block</keyword>
+        <keyword>Mode</keyword>
+        <keyword>Configuration</keyword>
+        <keyword>Modes</keyword>
+        <keyword>CMDB</keyword>
+        <keyword>following</keyword>
+        <indexterm>Block</indexterm>
+        <indexterm>Mode</indexterm>
+        <indexterm>Configuration</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>The following topics are covered:</p>
+      <p>
+         <xref href="blockmerge_mode.dita" scope="local">Block-Merge Mode</xref>
+         <xref href="blockmerge_mode.dita" scope="local">111</xref>
+      </p>
+      <p>
+         <xref href="blockreplace_mode.dita" scope="local">Block-Replace Mode</xref>
+         <xref href="blockreplace_mode.dita" scope="local">113</xref>
+      </p>
+      <p>
+         <xref href="expected_behaviors_in_block_mode.dita" scope="local">Expected Behaviors in Block Mode</xref>
+         <xref href="expected_behaviors_in_block_mode.dita" scope="local">114</xref>
+      </p>
+   </conbody>
+</concept>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-l3v_partitions" xml:lang="en-us">
+   <title>L3V Partitions</title>
+   <shortdesc>and their configurations are restored; however, if you are restoring to a device which supports</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>partitions</keyword>
+        <keyword>device</keyword>
+        <keyword>example</keyword>
+        <keyword>Partitions</keyword>
+        <keyword>configurations</keyword>
+        <keyword>restored</keyword>
+        <indexterm>partitions</indexterm>
+        <indexterm>device</indexterm>
+        <indexterm>example</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>L3v partitions and their configurations are restored; however, if you are restoring to a device which supports a fewer number of partitions (for example, 32) than you have configured from the backup device (for example, 64) then any partitions and corresponding configuration beyond 32 are lost.</p>
+   </conbody>
+</concept>

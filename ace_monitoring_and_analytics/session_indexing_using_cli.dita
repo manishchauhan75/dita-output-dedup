@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-session_indexing_using_cli" xml:lang="en-us">
+   <title>Session Indexing Using CLI</title>
+   <shortdesc>To enable session indexing, use the following CLI command:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>ACOS</keyword>
+        <keyword>config</keyword>
+        <keyword>visibility</keyword>
+        <keyword>following</keyword>
+        <keyword>command</keyword>
+        <keyword>monitor</keyword>
+        <indexterm>ACOS</indexterm>
+        <indexterm>config</indexterm>
+        <indexterm>visibility</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>To enable session indexing, use the following CLI command:</p><codeblock>ACOS(config)# visibility
+ACOS(config-visibility)# monitor traffic dest 
+ACOS(config-visibility-monitor:traffic)# index-sessions</codeblock><p>To enable per CPU list for session indexing, use the following CLI command:</p><codeblock>ACOS(config-visibility-monitor:traffic)# index-sessions per-cpu</codeblock><p>To disable session indexing, use the following CLI command:</p><codeblock>ACOS(config-visibility-monitor:traffic)# no index-sessions</codeblock><p>To disable per CPU list, use the following CLI command:</p><codeblock>ACOS(config-visibility-monitor:traffic)# no index-sessions per-cpu</codeblock>
+  </context></taskbody>
+</task>

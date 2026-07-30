@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-setting_the_ntp_server_authentication" xml:lang="en-us">
+   <title>Setting the NTP Server Authentication</title>
+   <shortdesc>NTP server authentication keys are stored using a special A10 Networks encryption algorithm to conceal</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>authentication</keyword>
+        <keyword>server</keyword>
+        <keyword>Server</keyword>
+        <keyword>Authentication</keyword>
+        <keyword>using</keyword>
+        <keyword>Configure</keyword>
+        <indexterm>authentication</indexterm>
+        <indexterm>server</indexterm>
+        <indexterm>Server</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>NTP server authentication keys are stored using a special A10 Networks encryption algorithm to conceal the clear-text form of the authentication key. You can add the ID numbers of encrypted authentication keys to a list of trusted keys, and apply the trusted keys to one or more NTP servers.</p><p>An NTP server can operate in either an authentication or a non-authentication mode. If an authentication key is specified in the client’s NTP request, the NTP server appends a message authentication code (MAC) to the response packet header, using the authentication key. The NTP client compares the MAC of the NTP server against the specified authentication key and accepts the packet from the NTP server if the MAC matches.</p>
+  </context>
+  <steps id="steps_12213701">
+    <step>
+      <cmd>The following topics are covered:</cmd>
+    </step>
+    <step>
+      <cmd>
+               <xref href="configure_ntp_server_authentication.dita" scope="local">Configure NTP Server Authentication</xref>
+               <xref href="configure_ntp_server_authentication.dita" scope="local">43</xref>
+            </cmd>
+    </step>
+    <step>
+      <cmd>
+               <xref href="configure_using_gui-4.dita" scope="local">Configure Using GUI</xref>
+               <xref href="configure_using_gui-4.dita" scope="local">43</xref>
+            </cmd>
+    </step>
+    <step>
+      <cmd>
+               <xref href="configure_using_cli-4.dita" scope="local">Configure Using CLI</xref>
+               <xref href="configure_using_cli-4.dita" scope="local">43</xref>
+            </cmd>
+    </step>
+  </steps></taskbody>
+</task>

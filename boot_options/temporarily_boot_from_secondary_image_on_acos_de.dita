@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-temporarily_boot_from_secondary_image_on_acos_de" xml:lang="en-us">
+   <title>Temporarily Boot from Secondary Image on ACOS Device</title>
+   <shortdesc>To temporarily change the storage location within the same boot device (SSD or CF) from</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>ACOS</keyword>
+        <keyword>image</keyword>
+        <keyword>storage</keyword>
+        <keyword>bootloader</keyword>
+        <keyword>reboot</keyword>
+        <keyword>Image</keyword>
+        <indexterm>ACOS</indexterm>
+        <indexterm>image</indexterm>
+        <indexterm>storage</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>To temporarily change the storage location within the same boot device (SSD or CF) from the primary to the secondary image, interrupt the boot sequence to access the bootloader menu.</p><p>To access the bootloader menu, reboot the ACOS device, then press Esc within 3 seconds when prompted.</p><p>When the bootloader menu appears, use the Up and Down arrow keys to select the image area from which to boot, and press Enter. The menu does not automatically time out. You must press Enter to reboot using the selected image.</p><note type="caution">Each storage area has its own version of the startup-config. When you save configuration changes, they are saved only to the startup-config in the storage area from which the ACOS device was booted. </note><note type="caution">If you plan to reboot from a different storage area, but you want to use <xref href="permanently_change_storage_area_for_future_reboo.dita" scope="local">the same configuration, first save the configuration to the other storage area. (The procedures in Permanently Change Storage Area for </xref>
+            <xref href="permanently_change_storage_area_for_future_reboo.dita" scope="local">Future Reboots include steps for this.)</xref>
+         </note><note type="note">The bootloader menu is available on all new ACOS devices. To install the bootloader menu on upgraded devices, see the description of the <b>boot-block-fix</b> command in the <i>Command Line Interface Reference</i>. </note><codeblock>ACOS# reboot
+Rebooting System Now !!!
+Proceed with reboot? [yes/no]:yes
+INIT:
+Shutting down........Restarting system.
+Press `ESC' to enter the boot menu... 1
+  Admin presses Esc within 3 seconds.
+   #      #     ###     #     #
+  # #    ##    #   #    ##    # ###### ##### #    #  ####  #####  #    #  
+####
+ #   #  # #   #     #   # #   # #        #   #    # #    # #    # #   #  #
+#     #   #   #     #   #  #  # #####    #   #    # #    # #    # ####    
+####
+#######   #   #     #   #   # # #        #   # ## # #    # #####  #  #     
+   #
+#     #   #    #   #    #    ## #        #   ##  ## #    # #   #  #   #  # 
+   #
+#     # #####   ###     #     # ######   #   #    #  ####  #    # #    #  
+####
+Copyright 2005-2015 by A10 Networks, Inc.  All A10 Networks products are
+protected by one or more of the following US patents and patents pending:
+7716378, 7675854, 7647635, 7552126, 20090049537, 20080229418, 20080040789,
+20070283429, 20070271598, 20070180101
+-------------------------------------------------------------------
+ 0: ACOS (Primary Image)
+ 1: ACOS (Secondary Image)
+-------------------------------------------------------------------
+Use the Up and Down arrow keys to select the image from which to boot.
+Press enter to boot the selected image.
+  Admin presses down arrow to select 1.
+    Highlighted entry is 1:
+  Admin presses Enter to reboot using the selected image.
+Booting 'ACOS (Secondary Image)'
+Please wait while the system boots...
+Booting........................[OK]
+ACOS login: </codeblock>
+  </context></taskbody>
+</task>

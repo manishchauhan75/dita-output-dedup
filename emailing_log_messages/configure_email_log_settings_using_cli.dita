@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-configure_email_log_settings_using_cli" xml:lang="en-us">
+   <title>Configure Email Log Settings Using CLI</title>
+   <shortdesc>This section contains CLI examples of Email logging configuration.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>logging</keyword>
+        <keyword>messages</keyword>
+        <keyword>email</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>buffer</keyword>
+        <keyword>Email</keyword>
+        <indexterm>logging</indexterm>
+        <indexterm>messages</indexterm>
+        <indexterm>email</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>This section contains CLI examples of Email logging configuration.</p>
+         <p>The following command configures the ACOS device to buffer log messages to be emailed. Messages will be emailed only when the buffer reaches 32 messages, or 30 minutes passes since the previous log message email, whichever happens first.</p>
+         <codeblock>ACOS(config)# logging email buffer number 32 time 30</codeblock>
+         <p>The following command resets the buffer settings to their default values.</p>
+         <codeblock>ACOS(config)# no logging email buffer number time</codeblock>
+         <p>The following command configures a filter that matches on log messages if they are information-level messages and contain the string “abc”. The <b>trigger</b> option is not used, so the messages will be buffered rather than emailed immediately. </p>
+         <codeblock>ACOS(config)# logging email filter 1 "level information pattern abc and"</codeblock>
+         <p>The following command reconfigures the filter to immediately email matching messages.</p>
+         <codeblock>ACOS(config)# logging email filter "1 level information pattern abc and" 
+trigger</codeblock></conbody>
+</concept>

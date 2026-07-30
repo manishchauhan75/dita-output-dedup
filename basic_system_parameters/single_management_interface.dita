@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-single_management_interface" xml:lang="en-us">
+   <title>Single Management Interface</title>
+   <shortdesc>The management interface (MGMT) is an Ethernet interface to which you can assign a single</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>management</keyword>
+        <keyword>address</keyword>
+        <keyword>interface</keyword>
+        <keyword>single</keyword>
+        <keyword>device</keyword>
+        <keyword>ACOS</keyword>
+        <indexterm>management</indexterm>
+        <indexterm>address</indexterm>
+        <indexterm>interface</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>The management interface (MGMT) is an Ethernet interface to which you can assign a single IPv4 address and a single IPv6 address. The management interface is separate from the Ethernet data interfaces.</p><ul>
+            <li>
+               <p>
+                  <xref href="single_management_interface.dita" scope="local">The following Figure 7 shows an example of the management interface on a Thunder </xref>Series device. </p>
+            </li>
+         </ul><fig id="img-2f52e413-011">
+            <title>Img P0050 004</title>
+            <image href="../assets/img_p0050_004.png" placement="break" width="473" height="204">
+               <alt>placeholder</alt>
+            </image>
+         </fig><p>By default, the ACOS device attempts to use a route from the main route table for management connections originated on the ACOS device. You can enable the ACOS <xref href="../source_interface_for_management_traffic/source_interface_for_management_traffic.dita" scope="local">device to use the management route table to initiate management connections instead. (For information, see Source Interface for Management Traffic.)</xref>
+         </p><note type="note">ACOS allows the usage of the same IP address for both the mgmt IP address and the NAT pool address. However, in Layer 2 (transparent) deployments, if you do configure the same address in both places, and later delete one of the addresses, a reload is required for the changes to take effect.</note><ul>
+            <li>
+               <p>The following topics are covered:</p>
+            </li>
+            <li>
+               <p>
+                  <xref href="configure_using_cli-8.dita" scope="local">Configure Using CLI</xref>
+                  <xref href="configure_using_cli-8.dita" scope="local">52</xref>
+               </p>
+            </li>
+            <li>
+               <p>
+                  <xref href="configure_using_gui-8.dita" scope="local">Configure Using GUI</xref>
+                  <xref href="configure_using_gui-8.dita" scope="local">52</xref>
+               </p>
+            </li>
+         </ul>
+  </context></taskbody>
+</task>

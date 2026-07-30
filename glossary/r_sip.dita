@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-r_sip" xml:lang="en-us">
+   <title>R SIP</title>
+   <shortdesc>RADIUS The Session Initiation Protocol (Sip) is a sig-The Remote Authentic-naling protocol used to ation</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Protocol</keyword>
+        <keyword>RADIUS</keyword>
+        <keyword>protocol</keyword>
+        <keyword>device</keyword>
+        <keyword>modify</keyword>
+        <keyword>provides</keyword>
+        <indexterm>Protocol</indexterm>
+        <indexterm>RADIUS</indexterm>
+        <indexterm>protocol</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>
+         <b>RADIUS</b>The Session Initiation Protocol (Sip) is a sig-The Remote Authentic-naling protocol used to ation Dial-In User Service establish, modify, and (RADIUS) provides cent-terminate multimedia ses-ralized authentication sions such as voice and and accounting services video calls over IP net-for application access works.control.</p>
+      <p>
+         <b>SNMP</b>
+         <b>RSA</b>The Simple Network The Rivest–Shamir–Adle-Man-agement Protocol man (RSA) is used for (SNMP) is a standard secure communication, internet protocol used certificate-based encryp-for collecting and man-tion, and digital sig-aging information on nature validation.managed devices over IP networks and for chan-<b>S</b>ging the information to modify device behavior.<b>SCP</b>
+      </p>
+      <p>Secure Copy Protocol <b>T</b>(SCP) is a secure file-transfer method <b>TACACS</b>transfering files from a The Terminal Access Con-device to another device troller Access-Control over an encrypted SSH System Plus (TACACS+) channel.provides centralized administrative authen-tication for managing </p>
+      <p>administrator access to A10 devices operate the ACOS device.together as one unified, scalable, highly available <b>TFTP</b>platform with a single management point. The Trivial File Transfer Protocol (TFTP) is an <b>VRID</b>unencrypted file-transfer protocol used to move The Virtual Router Iden-configuration files, firm-tifier(VRID) used by ware, and logs, typically VRRP-A to group redund-in controlled or isolated ant firewalls that share environments.virtual IPs. </p>
+   </conbody>
+</concept>

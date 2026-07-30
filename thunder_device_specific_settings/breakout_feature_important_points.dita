@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-breakout_feature_important_points" xml:lang="en-us">
+   <title>Breakout Feature - Important Points</title>
+   <shortdesc>The following is a list of important points for applying this feature:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>feature</keyword>
+        <keyword>breakout</keyword>
+        <keyword>physical</keyword>
+        <keyword>speed</keyword>
+        <keyword>front</keyword>
+        <keyword>ports</keyword>
+        <indexterm>feature</indexterm>
+        <indexterm>breakout</indexterm>
+        <indexterm>physical</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <ul>
+         <li>
+            <p>The following is a list of important points for applying this feature:</p>
+            <p>lAs each lane of a Falcon chip can optionally run at a flexible speed of <b>10G</b>, the port-level command “speed-forced-40g” can be applied.</p>
+            <p>lWith ACOS implementation, all the front ports of <b>Thunder 7650</b> are “speed-forced capable”, while only the front ports from one to eight are “breakout capable.” </p>
+         </li>
+         <li>
+            <p>l The “ speed-forced ” feature can be applied without even a system reload or reboot on-the-go.</p>
+         </li>
+         <li>
+            <p>But the “ breakout ” feature must be reloaded for configuration to take effect.</p>
+         </li>
+         <li>
+            <p>This could create a configuration event issue among the threads or the processes.</p>
+         </li>
+         <li>
+            <p>l This implies enabling both features simultaneously on the same front ports is not presently supported.</p>
+         </li>
+         <li>
+            <p>Only one feature can be enabled at a time on a given physical port.</p>
+            <p>l To enable the port breakout feature on a given physical interface, the cited port- breakout command can be issued with a mandatory keyword to specify the desired breakout mode.</p>
+         </li>
+         <li>
+            <p>Presently, <b>4x25G</b> and <b>2x50G </b>are two breakout modes that are supported.</p>
+            <p>l When a physical front port is breaking out into two or four logical ones, the physical port number of it stays unchanged while one or three logical ports are augmented after the last physical one.</p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

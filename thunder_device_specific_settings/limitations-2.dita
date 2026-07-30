@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-limitations-2" xml:lang="en-us">
+   <title>Limitations</title>
+   <shortdesc>The system forced-group-speed command does not allow you to configure different speeds for individual ports</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>ports</keyword>
+        <keyword>group</keyword>
+        <keyword>Limitations</keyword>
+        <keyword>system</keyword>
+        <keyword>forced</keyword>
+        <keyword>speed</keyword>
+        <indexterm>ports</indexterm>
+        <indexterm>group</indexterm>
+        <indexterm>Limitations</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>The <b>system forced-group-speed</b> command does not allow you to configure different speeds for individual ports within a group. For example, you cannot set 10G on ports 01–02 and 25G on ports 03–04.</p>
+  </context></taskbody>
+</task>

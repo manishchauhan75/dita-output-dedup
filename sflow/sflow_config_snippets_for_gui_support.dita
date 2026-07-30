@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-sflow_config_snippets_for_gui_support" xml:lang="en-us">
+   <title>sFlow Config Snippets for GUI Support</title>
+   <shortdesc>To support GUI functionality, small blocks of sFlow CLI config snippets have been added to</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Flow</keyword>
+        <keyword>snippets</keyword>
+        <keyword>config</keyword>
+        <keyword>appear</keyword>
+        <keyword>below</keyword>
+        <keyword>statistics</keyword>
+        <indexterm>Flow</indexterm>
+        <indexterm>snippets</indexterm>
+        <indexterm>config</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>To support GUI functionality, small blocks of sFlow CLI config snippets have been added to the config. These sFlow snippets (below) may even appear in the config for users who are NOT using sFlow.</p>
+<note type="note">If you see the sFlow config snippets below, it is recommended that you do NOT delete them, as deleting them may block access to the statistics that the GUI needs to generate certain charts.</note>
+<p>Starting with the 4.1.4 release, the following sFlow configuration snippets may appear in the shared partition:</p>
+<codeblock>sflow setting local-collection
+sflow collector ip 127.0.0.1 6343</codeblock>
+<p>And starting with the 4.1.4-P2 release, the following config snippet may appear in an L3V partition:</p>
+<codeblock>sflow collector ip 127.0.0.1 6343</codeblock>
+<p>The GUI requires presence of these sFlow snippets to display statistics in the charts that appear in the Dashboards panels (for example, FW Dashboard and SSLi Dashboard).</p>
+<p>ACOS automatically adds these snippets to provide a better user-experience. The sFlow snippets enable local statistics collection, without which the charts in the GUI would appear blank.</p></conbody>
+</concept>

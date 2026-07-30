@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-overview_of_port_mirroring" xml:lang="en-us">
+   <title>Overview of Port Mirroring</title>
+   <shortdesc>Port mirroring is used to send copies of network packets (inbound, outbound, or both) from</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>mirroring</keyword>
+        <keyword>Port</keyword>
+        <keyword>packets</keyword>
+        <keyword>monitoring</keyword>
+        <keyword>supported</keyword>
+        <keyword>devices</keyword>
+        <indexterm>mirroring</indexterm>
+        <indexterm>Port</indexterm>
+        <indexterm>packets</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>Port mirroring is used to send copies of network packets (inbound, outbound, or both) from a monitored port to a separate port for monitoring. This is often used for the purpose of troubleshooting, debugging, and for analyzing traffic.</p>
+      <ul>
+         <li>
+            <p>Up to four physical Ethernet data interfaces can be configured as mirror ports.</p>
+         </li>
+         <li>
+            <p>L3V port mirroring can be based on the port and optionally, the VLAN ID.</p>
+         </li>
+      </ul>
+      <note type="note">The port mirroring and monitoring feature is supported on all A10 Thunder Series devices that are supported with this software release; it is NOT supported on vThunder platforms.</note>
+      <p>lSince mirrored packets are handled by the switching ASIC directly, not the CPU, do not use the <b>debug packet</b> command to test packet mirroring on FTA devices.</p>
+      <ul>
+         <li>
+            <p>l Instead, verify that packets are received on the neighboring devices.</p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA 2.x Topic//EN" "topic.dtd">
+<topic id="id-example-1" xml:lang="en-us">
+   <title>Example</title>
+   <shortdesc>The following command displays the ports 05 to 08 configured to maximum speed of 25Gbps.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Full</keyword>
+        <keyword>None</keyword>
+        <keyword>Down</keyword>
+        <keyword>Example</keyword>
+        <keyword>following</keyword>
+        <keyword>command</keyword>
+        <indexterm>Full</indexterm>
+        <indexterm>None</indexterm>
+        <indexterm>Down</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <body><p>The following command displays the ports 05 to 08 configured to maximum speed of 25Gbps.</p>
+<codeblock>ACOS(config)# show interfaces brief
+Port                Link  Dupl  Speed  Trunk Vlan Encap     MAC             IP Address          
+IPs Flags  Name
+--------------------------------------------------------------------------------------------------
+-------------
+mgmt                Up    Full  1000   N/A   N/A  N/A       001f.a046.84f0  10.67.3.193/24        
+1
+1                   Up    Full  25000  none  17   N/A       001f.a046.84f8  0.0.0.0/0             
+0
+2                   Up    Full  25000  none  2    N/A       001f.a046.84f9  0.0.0.0/0             
+0
+3                   Up    Full  25000  none  2    N/A       001f.a046.84fa  0.0.0.0/0             
+0
+4                   Up    Full  25000  none  3    N/A       001f.a046.84fb  0.0.0.0/0             
+0
+5                   Up    Full  25000  none  3    N/A       001f.a046.84fc  0.0.0.0/0             
+0
+6                   Up    Full  25000  none  4    N/A    x   001f.a046.84fd  0.0.0.0/0             
+0
+7                   Up    Full  25000  none  4    N/A       001f.a046.84fe  0.0.0.0/0             
+0
+8                   Up    Full  25000  none  5    N/A       001f.a046.84ff  0.0.0.0/0             
+0
+9                   Down  None  None   none  5    N/A       001f.a046.8500  0.0.0.0/0             
+0
+10                  Down  None  None   none  6    N/A       001f.a046.8501  0.0.0.0/0             
+0
+11                  Down  None  None   none  6    N/A       001f.a046.8502  0.0.0.0/0             
+0
+12                  Down  None  None   none  7    N/A       001f.a046.8503  0.0.0.0/0             
+0
+13                  Down  None  None   none  7    N/A       001f.a046.8504  0.0.0.0/0             
+0
+14                  Down  None  None   none  8    N/A       001f.a046.8505  0.0.0.0/0             
+0
+15                  Down  None  None   none  8    N/A       001f.a046.8506  0.0.0.0/0             
+0
+16                  Down  None  None   none  9    N/A       001f.a046.8507  0.0.0.0/0             
+0
+17                  Up    Full  10000  none  9    N/A       001f.a046.8508  0.0.0.0/0             
+0
+18                  Up    Full  10000  none  10   N/A       001f.a046.8509  0.0.0.0/0             
+0
+19                  Up    Full  10000  none  10   N/A       001f.a046.850a  0.0.0.0/0             
+0
+20                  Up    Full  10000  none  11   N/A       001f.a046.850b  0.0.0.0/0             
+0
+21                  Up    Full  25000  none  11   N/A       001f.a046.850c  0.0.0.0/0             
+0
+22                  Up    Full  25000  none  12   N/A       001f.a046.850d  0.0.0.0/0             
+0
+23                  Up    Full  25000  none  12   N/A       001f.a046.850e  0.0.0.0/0             
+0
+24                  Up    Full  25000  none  13   N/A       001f.a046.850f  0.0.0.0/0             
+0
+25                  Up    Full  40000  none  13   N/A       001f.a046.8510  0.0.0.0/0             
+0
+26                  Up    Full  40000  none  14</codeblock></body>
+</topic>

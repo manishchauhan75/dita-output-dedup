@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-deployment_modes" xml:lang="en-us">
+   <title>Deployment Modes</title>
+   <shortdesc>You can deploy the ACOS device into your network as a Layer 2 switch (transparent</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Deployment</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>device</keyword>
+        <keyword>Layer</keyword>
+        <keyword>network</keyword>
+        <keyword>deployment</keyword>
+        <indexterm>Deployment</indexterm>
+        <indexterm>ACOS</indexterm>
+        <indexterm>device</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>You can deploy the ACOS device into your network as a Layer 2 switch (transparent mode) or a Layer 3 router (route mode). In either of the deployment modes, the ACOS device has a dedicated Ethernet management interface, different from the Ethernet data interfaces. You can assign an IPv4 address and/or an IPv6 address to the management interface.</p><p>For network deployment examples, see the following:</p><p>l Transparent Mode Deployment</p><p>l Routed Mode Deployment</p>
+  </context></taskbody>
+</task>

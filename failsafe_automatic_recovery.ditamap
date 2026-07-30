@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="fail-safe_automatic_recovery">
+  <title>Fail-Safe Automatic Recovery</title>
+  <topicref href="failsafe_automatic_recovery/failsafe_automatic_recovery.dita">
+    <topicref href="failsafe_automatic_recovery/error_types_monitored_by_automatic_recovery.dita">
+      <topicref href="failsafe_automatic_recovery/hardware_errors.dita"/>
+      <topicref href="failsafe_automatic_recovery/software_errors.dita"/>
+      <topicref href="failsafe_automatic_recovery/recovery_timeout.dita"/>
+      <topicref href="failsafe_automatic_recovery/total_memory_decrease.dita"/>
+    </topicref>
+    <topicref href="failsafe_automatic_recovery/configure_failsafe_automatic_recovery.dita">
+      <topicref href="failsafe_automatic_recovery/example_of_failsafe_for_total_memory_decrease.dita"/>
+    </topicref>
+  </topicref>
+</map>

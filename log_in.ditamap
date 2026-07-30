@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="log_in">
+  <title>Log In</title>
+  <topicref href="log_in/log_in.dita">
+    <topicref href="log_in/user_interfaces.dita"/>
+    <topicref href="log_in/log_into_cli.dita"/>
+    <topicref href="log_in/log_into_gui.dita">
+      <topicref href="log_in/default_passwordpolicy_complexity_criteria.dita"/>
+    </topicref>
+    <topicref href="log_in/console_restart.dita"/>
+    <topicref href="log_in/reset_system_password.dita"/>
+    <topicref href="log_in/adc_and_cgn_on_same_device.dita"/>
+  </topicref>
+</map>

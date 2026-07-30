@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-baremetal" xml:lang="en-us">
+   <title>BareMetal</title>
+   <shortdesc>The Thunder Bare Metal product line offers high-performance software to manage the high demands of</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Thunder</keyword>
+        <keyword>software</keyword>
+        <keyword>BareMetal</keyword>
+        <keyword>Bare</keyword>
+        <keyword>Metal</keyword>
+        <keyword>product</keyword>
+        <indexterm>Thunder</indexterm>
+        <indexterm>software</indexterm>
+        <indexterm>BareMetal</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>The Thunder Bare Metal product line offers high-performance software to manage the high demands of today’s application networking and security workloads. The Thunder software (ACOS) includes Application Delivery Controller (ADC) and Carrier-grade Network address translation (CGNAT) solutions.</p>
+      <p>
+         <xref href="https://documentation.a10networks.com/docs/Install/Software/bare-metal-installation/" scope="external" format="html">For more information, see Baremetal Documentation. </xref>
+      </p>
+   </conbody>
+</concept>

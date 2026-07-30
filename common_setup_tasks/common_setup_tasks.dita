@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-common_setup_tasks" xml:lang="en-us">
+   <title>Common Setup Tasks</title>
+   <shortdesc>This part of the document outlines the steps to access the ACOS device device and</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>device</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>Common</keyword>
+        <keyword>Setup</keyword>
+        <keyword>Tasks</keyword>
+        <keyword>document</keyword>
+        <indexterm>device</indexterm>
+        <indexterm>ACOS</indexterm>
+        <indexterm>Common</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>This part of the document outlines the steps to access the ACOS device device and configure essential system settings. It includes instructions and examples for the following tasks:</p><ul>
+         <li>
+            <p> l<xref href="../log_in/log_in.dita" scope="local"> Log In</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="../upgrade_acos_image/upgrade_acos_image.dita" scope="local"> Upgrade ACOS Image</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="../basic_system_parameters/basic_system_parameters.dita" scope="local"> Basic System Parameters</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="../system_security_settings/system_security_settings.dita" scope="local"> System Security Settings</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="../thunder_device_specific_settings/thunder_device_specific_settings.dita" scope="local"> Thunder Device Specific Settings</xref>
+            </p>
+         </li>
+      </ul>
+  </context></taskbody>
+</task>

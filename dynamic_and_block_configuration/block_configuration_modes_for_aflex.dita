@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-block_configuration_modes_for_aflex" xml:lang="en-us">
+   <title>Block Configuration Modes for aFleX</title>
+   <shortdesc>aFleX can also be configured in-line within block-merge and block-replace mode. Within the CLI, you</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>FleX</keyword>
+        <keyword>block</keyword>
+        <keyword>enter</keyword>
+        <keyword>commands</keyword>
+        <keyword>aflex</keyword>
+        <keyword>command</keyword>
+        <indexterm>FleX</indexterm>
+        <indexterm>block</indexterm>
+        <indexterm>enter</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>aFleX can also be configured in-line within block-merge and block-replace mode. Within the CLI, you enter the command <b>aflex-scripts start</b>to enter the aFleX configuration mode. aFleX commands should be entered in-line following that. When you are finished, simply enter a period (.) to indicate the end of the aFleX commands to be committed. All of these commands should be entered within the “block-merge” or “block-replace” mode in order for the aFleX commands to take effect.</p><p>Like the “block-merge” and “block-replace” mode in the CLI, the application of the aFleX commands is dependent on all features passing. One failed command will mean that not of the commands are entered into the running configuration.</p><ul>
+            <li>
+               <p>To enter aFleX commands in-line within “block-merge” or “block-replace” mode, enter the following command at the block configuration level:</p>
+            </li>
+         </ul><codeblock>aflex-scripts start</codeblock><p>Each aFlex can then be entered using the convention where the header contains &lt;aflex-script aflexName , followed by the actual aFleX and then a closing bracket (&gt;). A period is used to indicate the end of all scripts.</p><codeblock>&lt;aflex-script aflexName
+aflex code {
+...
+}
+&gt;</codeblock><p>To indicate the end of all the aFleX commands, enter the following symbol at the end of the aFleX commands:</p><codeblock>.</codeblock><p>To view all aFleX commands as part of the running configuration, enter the running- config display aflex global configuration command in the CLI, then enter the show running-config command.</p>
+  </context></taskbody>
+</task>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-data_interfaces_and_ip_subnet_support" xml:lang="en-us">
+   <title>Data Interfaces and IP Subnet Support</title>
+   <shortdesc>The ACOS device has a management interface and data interfaces. The management interface is a</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>interface</keyword>
+        <keyword>management</keyword>
+        <keyword>interfaces</keyword>
+        <keyword>Ethernet</keyword>
+        <keyword>address</keyword>
+        <keyword>ACOS</keyword>
+        <indexterm>interface</indexterm>
+        <indexterm>management</indexterm>
+        <indexterm>interfaces</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>The ACOS device has a management interface and data interfaces. The management interface is a physical Ethernet port. A data interface is a physical Ethernet port, a trunk group, or a Virtual Ethernet (VE) interface.</p>
+      <p>The management interface can have a single IPv4 address and/or a single IPv6 address.</p>
+      <p>An ACOS device deployed in transparent mode (Layer 2) can have a single IP address for all data interfaces. The IP address of the data interfaces must be in a different subnet than the management interface’s address.</p>
+      <p>An ACOS device deployed in route mode (Layer 3) can have separate IP addresses on each data interface. No two interfaces can have IP addresses that are in the same subnet. This applies to the management interface and all data interfaces.</p>
+   </conbody>
+</concept>

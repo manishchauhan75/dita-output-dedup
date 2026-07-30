@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="system_overview">
+  <title>System Overview</title>
+  <topicref href="system_overview/system_overview.dita">
+    <topicref href="system_overview/intended_audience.dita"/>
+    <topicref href="system_overview/prerequisite.dita"/>
+    <topicref href="system_overview/acos_product_overview.dita">
+      <topicref href="system_overview/a10_thunder_series_physical_appliance.dita"/>
+      <topicref href="system_overview/virtual_thunder_vthunder_appliance.dita"/>
+      <topicref href="system_overview/thunder_container_cthunder.dita"/>
+      <topicref href="system_overview/baremetal.dita"/>
+      <topicref href="system_overview/acos_software_processes.dita"/>
+      <topicref href="system_overview/memory_preallocation.dita"/>
+    </topicref>
+    <topicref href="system_overview/thunder_hardware_interfaces.dita">
+      <topicref href="system_overview/data_interfaces_and_ip_subnet_support.dita"/>
+    </topicref>
+    <topicref href="system_overview/deployment_modes.dita">
+      <topicref href="system_overview/transparent_mode_deployment_examples.dita">
+        <topicref href="system_overview/configure_using_cli.dita"/>
+        <topicref href="system_overview/configure_using_gui.dita"/>
+      </topicref>
+      <topicref href="system_overview/route_mode_deployment_example.dita">
+        <topicref href="system_overview/configuring_the_default_route.dita"/>
+        <topicref href="system_overview/click_create_route.dita"/>
+        <topicref href="system_overview/configure_using_cli-1.dita"/>
+        <topicref href="system_overview/configure_using_gui-1.dita"/>
+      </topicref>
+    </topicref>
+    <topicref href="system_overview/where_do_i_start.dita"/>
+  </topicref>
+</map>

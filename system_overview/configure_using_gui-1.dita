@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_using_gui-1" xml:lang="en-us">
+   <title>Configure Using GUI</title>
+   <shortdesc>“e1”). The configuration page appears.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>configuration</keyword>
+        <keyword>address</keyword>
+        <keyword>section</keyword>
+        <keyword>click</keyword>
+        <keyword>Configure</keyword>
+        <keyword>Using</keyword>
+        <indexterm>configuration</indexterm>
+        <indexterm>address</indexterm>
+        <indexterm>section</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>1. Hover over <b>Network</b> in the navigation bar and select <b>Interfaces</b>.</cmd>
+         </step>
+         <step>
+            <cmd>2. If you are not already on the LAN index page, click <b>LAN</b> on the menu bar.</cmd>
+         </step>
+         <step>
+            <cmd>3. Click <b>Edit</b> in the Actions column for the interface number (for example, Interface </cmd>
+            <info>
+               <p>“e1”). The configuration page appears.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>To assign an IPv4 address, locate the “IP” section and then click the plus symbol ( ) to display the configuration fields for that section, and enter the address information.</cmd>
+         </step>
+         <step>
+            <cmd>To assign an IPv6 address, locate the “IPv6” section and then click the plus symbol ( ) to display the configuration fields for that section, and enter the address information.</cmd>
+         </step>
+         <step>
+            <cmd>c. Click <b>Update</b>.</cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

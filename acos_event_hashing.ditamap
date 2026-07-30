@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="acos_event_-_hashing">
+  <title>ACOS Event - Hashing</title>
+  <topicref href="acos_event_hashing/acos_event_hashing.dita">
+    <topicref href="acos_event_hashing/hashing_support_for_acos_event.dita">
+      <topicref href="acos_event_hashing/log_distribution_by_roundrobin_method.dita"/>
+      <topicref href="acos_event_hashing/log_distribution_by_hashing_method.dita"/>
+    </topicref>
+  </topicref>
+</map>

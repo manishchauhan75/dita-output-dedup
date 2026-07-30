@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-notification_template_examples" xml:lang="en-us">
+   <title>Notification Template Examples</title>
+   <shortdesc>The following topics are covered:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Template</keyword>
+        <keyword>Notification</keyword>
+        <keyword>Examples</keyword>
+        <keyword>following</keyword>
+        <keyword>topics</keyword>
+        <keyword>covered</keyword>
+        <indexterm>Template</indexterm>
+        <indexterm>Notification</indexterm>
+        <indexterm>Examples</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <steps id="steps_122130">
+    <step>
+      <cmd>The following topics are covered:</cmd>
+    </step>
+    <step>
+      <cmd>
+               <xref href="create_notification_template.dita" scope="local">Create Notification Template</xref>
+               <xref href="create_notification_template.dita" scope="local">181</xref>
+            </cmd>
+    </step>
+    <step>
+      <cmd>
+               <xref href="delete_template.dita" scope="local">Delete Template</xref>
+               <xref href="delete_template.dita" scope="local">182</xref>
+            </cmd>
+    </step>
+    <step>
+      <cmd>
+               <xref href="enable_template.dita" scope="local">Enable Template</xref>
+               <xref href="enable_template.dita" scope="local">182</xref>
+            </cmd>
+    </step>
+    <step>
+      <cmd>
+               <xref href="disable_template.dita" scope="local">Disable Template</xref>
+               <xref href="disable_template.dita" scope="local">182</xref>
+            </cmd>
+    </step>
+    <step>
+      <cmd>
+               <xref href="bind_template.dita" scope="local">Bind Template</xref>
+               <xref href="bind_template.dita" scope="local">183</xref>
+            </cmd>
+    </step>
+  </steps></taskbody>
+</task>

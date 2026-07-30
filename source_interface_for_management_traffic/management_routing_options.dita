@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-management_routing_options" xml:lang="en-us">
+   <title>Management Routing Options</title>
+   <shortdesc>You can configure the ACOS device to use the management interface as the source interface</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>management</keyword>
+        <keyword>interface</keyword>
+        <keyword>route</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>table</keyword>
+        <keyword>device</keyword>
+        <indexterm>management</indexterm>
+        <indexterm>interface</indexterm>
+        <indexterm>route</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>You can configure the ACOS device to use the management interface as the source interface for the following management protocols, used for automated management traffic:</p><ul>
+         <li>
+            <p>l SYSLOG</p>
+         </li>
+         <li>
+            <p>l SNMPD</p>
+         </li>
+         <li>
+            <p>l NTP</p>
+         </li>
+         <li>
+            <p>l RADIUS</p>
+         </li>
+         <li>
+            <p>l TACACS+</p>
+         </li>
+         <li>
+            <p>l SMTP</p>
+            <p>For example, when use of the management interface as the source interface for control traffic is enabled, all log messages sent to remote log servers are sent through the management interface. Likewise, the management route table is used to find a route to the log server. The ACOS device does not attempt to use any routes from the main route table to reach the server, even if a route in the main route table could be used.</p>
+            <p>In addition, on a case-by-case basis, you can enable use of the management interface and management route table for the following types of management connections to remote devices:</p>
+         </li>
+         <li>
+            <p>l Upgrade of the ACOS software</p>
+         </li>
+         <li>
+            <p>l SSH or Telnet connection to a remote host</p>
+         </li>
+         <li>
+            <p>l Import or export of files</p>
+         </li>
+         <li>
+            <p>lExport of <b>show techsupport</b> output</p>
+         </li>
+         <li>
+            <p>l Reload of black/white lists</p>
+         </li>
+         <li>
+            <p>l SSL loads (keys, certificates, and Certificate Revocation Lists)</p>
+         </li>
+         <li>
+            <p>l Copy or restore of configurations</p>
+         </li>
+         <li>
+            <p>l Backups</p>
+         </li>
+      </ul>
+  </context></taskbody>
+</task>

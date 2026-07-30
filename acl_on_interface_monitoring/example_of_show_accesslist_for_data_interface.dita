@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-example_of_show_accesslist_for_data_interface" xml:lang="en-us">
+   <title>Example of show access-list for data interface :</title>
+   <shortdesc>When ACLs are applied to the management interface, the hit counts are generated. This helps</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>access</keyword>
+        <keyword>interface</keyword>
+        <keyword>ACLs</keyword>
+        <keyword>Example</keyword>
+        <keyword>When</keyword>
+        <keyword>applied</keyword>
+        <indexterm>access</indexterm>
+        <indexterm>interface</indexterm>
+        <indexterm>ACLs</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><codeblock>ACOS(config)#show access-list
+access-list 5 4 permit host 66.66.66.105 log Data plane hits: 37</codeblock>
+<p>When ACLs are applied to the management interface, the hit counts are generated. This helps to monitor both permitted and denied traffic, track the total number of hits, and evaluate the effectiveness of ACLs.</p></conbody>
+</concept>

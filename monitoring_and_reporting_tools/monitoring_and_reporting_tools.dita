@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-monitoring_and_reporting_tools" xml:lang="en-us">
+   <title>Monitoring and Reporting Tools</title>
+   <shortdesc>This part of the document describes about monitoring tools for the ACOS devices.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Monitoring</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>Reporting</keyword>
+        <keyword>Tools</keyword>
+        <keyword>document</keyword>
+        <keyword>describes</keyword>
+        <indexterm>Monitoring</indexterm>
+        <indexterm>ACOS</indexterm>
+        <indexterm>Reporting</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <ul>
+         <li>
+            <p>This part of the document describes about monitoring tools for the ACOS devices.</p>
+         </li>
+         <li>
+            <p>The ACOS device can send alerts to administrators through the following methods:</p>
+         </li>
+         <li>
+            <p> l<xref href="../system_log_messages/system_log_messages.dita" scope="local"> System Log Messages</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="../acos_event_hashing/acos_event_hashing.dita" scope="local"> ACOS Event - Hashing</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="../emailing_log_messages/emailing_log_messages.dita" scope="local"> Emailing Log Messages</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="../link_monitoring/link_monitoring.dita" scope="local"> Link Monitoring</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="../ace_monitoring_and_analytics/ace_monitoring_and_analytics.dita" scope="local"> ACE Monitoring and Analytics</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="../multiple_portmonitoring_mirror_ports/multiple_portmonitoring_mirror_ports.dita" scope="local"> Multiple Port-Monitoring Mirror Ports</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="../sflow/sflow.dita" scope="local"> sFlow</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="../call_home/call_home.dita" scope="local"> Call Home</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="../simple_network_management_protocol_snmp/simple_network_management_protocol_snmp.dita" scope="local"> Simple Network Management Protocol (SNMP)</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="../acl_on_interface_monitoring/acl_on_interface_monitoring.dita" scope="local"> ACL on Interface Monitoring</xref>
+            </p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

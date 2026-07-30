@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-verifying_the_configuration" xml:lang="en-us">
+   <title>Verifying the Configuration</title>
+   <shortdesc>To use URI as a host, use the command:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>visibility</keyword>
+        <keyword>reporting</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>config</keyword>
+        <keyword>Verifying</keyword>
+        <keyword>Configuration</keyword>
+        <indexterm>visibility</indexterm>
+        <indexterm>reporting</indexterm>
+        <indexterm>ACOS</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><codeblock>ACOS(config-visibility-reporting)#show run visibility
+!Section configuration: 94 bytes
+!
+visibility
+  reporting
+    template notification ipv6
+      host ip6 1::1 use-mgmt-port
+!</codeblock>
+<p>To use URI as a host, use the command:</p>
+<codeblock>ACOS(config-visibility-reporting-notifica...)#host host-name 
+a10networks.com
+ACOS(config-visibility-reporting-notifica...)#protocol http 80</codeblock>
+<note type="note">The default protocol is HTTPS and port 443.</note></conbody>
+</concept>

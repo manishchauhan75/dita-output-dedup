@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-granularity" xml:lang="en-us">
+   <title>Granularity</title>
+   <shortdesc>The granularity can be configured by the user for all rate based calculations . Granularity</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Granularity</keyword>
+        <keyword>granularity</keyword>
+        <keyword>seconds</keyword>
+        <keyword>configured</keyword>
+        <keyword>based</keyword>
+        <keyword>calculations</keyword>
+        <indexterm>Granularity</indexterm>
+        <indexterm>granularity</indexterm>
+        <indexterm>seconds</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>The granularity can be configured by the user for all rate based calculations . Granularity is the time selection interval specified, for example, a default value of 5 seconds. to collect monitoring information for each monitoring parameter. Supported values are 1 to 300 seconds.</p>
+<p>Using the <b>granularity</b> command. </p>
+<codeblock>ACOS (config-visibility)# granularity 60</codeblock></conbody>
+</concept>

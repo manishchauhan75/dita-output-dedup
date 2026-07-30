@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-limitation" xml:lang="en-us">
+   <title>Limitation</title>
+   <shortdesc>The following is the limitation:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Limitation</keyword>
+        <keyword>following</keyword>
+        <keyword>limitation</keyword>
+        <keyword>impacts</keyword>
+        <keyword>Layer</keyword>
+        <keyword>forwarded</keyword>
+        <indexterm>Limitation</indexterm>
+        <indexterm>following</indexterm>
+        <indexterm>limitation</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>The following is the limitation:</p>
+      <p>It impacts only the Layer 3 forwarded traffic.</p>
+   </conbody>
+</concept>

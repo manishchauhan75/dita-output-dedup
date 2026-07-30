@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-understanding_configuration_profiles" xml:lang="en-us">
+   <title>Understanding Configuration Profiles</title>
+   <shortdesc>Configuration files are managed as configuration profiles. A configuration profile is simply a configuration file.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>configuration</keyword>
+        <keyword>profiles</keyword>
+        <keyword>profile</keyword>
+        <keyword>Configuration</keyword>
+        <keyword>locally</keyword>
+        <keyword>config</keyword>
+        <indexterm>configuration</indexterm>
+        <indexterm>profiles</indexterm>
+        <indexterm>profile</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>Configuration files are managed as configuration profiles. A configuration profile is simply a configuration file. You can locally save multiple configuration profiles on the ACOS device. The configuration management commands described in this section enable you to do the following:</p>
+      <ul>
+         <li>
+            <p>l Save the startup-config or running-config to a configuration profile.</p>
+         </li>
+         <li>
+            <p>l Copy locally saved configuration profiles.</p>
+         </li>
+         <li>
+            <p>l Delete locally saved configuration profiles.</p>
+         </li>
+         <li>
+            <p>l Compare two configuration profiles side by side to see the differences between the configurations.</p>
+            <p>l Link the command option “startup-config” to a configuration profile other than the one stored in the image area used for the most recent reboot. (This is the profile that “startup-config” refers to by default.) This option makes it easier to test a configuration without altering the configuration stored in the image area.</p>
+         </li>
+      </ul>
+      <note type="note">Although the enable and admin passwords are loaded as part of the system configuration, they are not saved in the configuration profiles. Changes to the enable password or to the admin username or password take effect globally, regardless of the values that were in effect when a given configuration profile was saved.</note>
+   </conbody>
+</concept>

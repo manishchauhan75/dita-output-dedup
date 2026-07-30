@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-sflow_configuration" xml:lang="en-us">
+   <title>sFlow Configuration</title>
+   <shortdesc>The following topics are covered:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Flow</keyword>
+        <keyword>Configure</keyword>
+        <keyword>Configuration</keyword>
+        <keyword>following</keyword>
+        <keyword>topics</keyword>
+        <keyword>covered</keyword>
+        <indexterm>Flow</indexterm>
+        <indexterm>Configure</indexterm>
+        <indexterm>Configuration</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <steps id="steps_122147">
+    <step>
+      <cmd>The following topics are covered:</cmd>
+    </step>
+    <step>
+      <cmd>
+               <xref href="configure_sflow_data_collection.dita" scope="local">Configure sFlow Data Collection</xref>
+               <xref href="configure_sflow_data_collection.dita" scope="local">196</xref>
+            </cmd>
+    </step>
+    <step>
+      <cmd>
+               <xref href="configure_using_gui-11.dita" scope="local">Configure Using GUI</xref>
+               <xref href="configure_using_gui-11.dita" scope="local">197</xref>
+            </cmd>
+    </step>
+    <step>
+      <cmd>
+               <xref href="configure_using_cli-11.dita" scope="local">Configure Using CLI</xref>
+               <xref href="configure_using_cli-11.dita" scope="local">198</xref>
+            </cmd>
+    </step>
+    <step>
+      <cmd>
+               <xref href="sflow_config_snippets_for_gui_support.dita" scope="local">sFlow Config Snippets for GUI Support</xref>
+               <xref href="sflow_config_snippets_for_gui_support.dita" scope="local">199</xref>
+            </cmd>
+    </step>
+    <step>
+      <cmd>
+               <xref href="other_details.dita" scope="local">Other Details</xref>
+               <xref href="other_details.dita" scope="local">200</xref>
+            </cmd>
+    </step>
+  </steps></taskbody>
+</task>

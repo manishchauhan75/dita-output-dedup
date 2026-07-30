@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-configure_alerts_for_modular_license" xml:lang="en-us">
+   <title>Configure Alerts for Modular License</title>
+   <shortdesc>ACOS supports monitoring and alert management of the modular license (software- driven license) bandwidth usage</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>bandwidth</keyword>
+        <keyword>alert</keyword>
+        <keyword>license</keyword>
+        <keyword>usage</keyword>
+        <keyword>SNMP</keyword>
+        <keyword>Syslog</keyword>
+        <indexterm>bandwidth</indexterm>
+        <indexterm>alert</indexterm>
+        <indexterm>license</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>ACOS supports monitoring and alert management of the modular license (software- driven license) bandwidth usage for Thunder or vThunder devices. This feature provides SNMP messages and Syslog logging when the device's bandwidth usage exceeds the configurable threshold. The axSystemBandwidthThresholdAlert trap is provided to support this feature.</p>
+      <p>If you have modular license enabled on the device and the ACOS software image is upgraded to 6.0.4, the following threshold is set by default.</p>
+      <p>l Warning Threshold: When bandwidth usage reaches 75% and persists for 7 consecutive days, the SNMP and Syslog messages are triggered.</p>
+      <p>l Critical Threshold: When bandwidth usage reaches 95% and persists for two consecutive days, the SNMP and Syslog messages are triggered.</p>
+      <ul>
+         <li>
+            <p>These threshold can be customized based on your business need.</p>
+            <p>An emergency alert is generated when bandwidth usage hits 100%, which is regarded as an emergency threshold and its value cannot be modified. The system will send a message every time the bandwidth hits 100% at a rate of one message per hour at most.</p>
+         </li>
+         <li>
+            <p>Let's say the modular license bandwidth utilization over the next 7 days is as follows:</p>
+         </li>
+      </ul>
+      <table id="tbl-37d4f971-025">
+         <tgroup cols="7">
+            <colspec colname="c1"/>
+            <colspec colname="c2"/>
+            <colspec colname="c3"/>
+            <colspec colname="c4"/>
+            <colspec colname="c5"/>
+            <colspec colname="c6"/>
+            <colspec colname="c7"/>
+            <thead>
+               <row>
+                  <entry>Sunday</entry>
+                  <entry>Monday</entry>
+                  <entry>Tuesday</entry>
+                  <entry>Wednesday</entry>
+                  <entry>Thursday</entry>
+                  <entry>Friday</entry>
+                  <entry>Saturday</entry>
+               </row>
+            </thead>
+            <tbody>
+               <row>
+                  <entry>73%</entry>
+                  <entry>77%</entry>
+                  <entry>97%</entry>
+                  <entry>97%</entry>
+                  <entry>83%</entry>
+                  <entry>62%</entry>
+                  <entry>103%</entry>
+               </row>
+            </tbody>
+         </tgroup>
+      </table>
+      <ul>
+         <li>
+            <p>l Monday shows a 77% bandwidth utilization. However, it does not qualify as a critical, warning, or emergency alert.</p>
+            <p>l Tuesday and Wednesday show 97% bandwidth utilization for two consecutive days. Therefore, the system triggers a critical message and sends the Syslog and SNMP traps to alert the user.</p>
+            <p>l Saturday shows 103% bandwidth utilization. Therefore, the system triggers an emergency message and sends the Syslog and SNMP trap to alert the user.</p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

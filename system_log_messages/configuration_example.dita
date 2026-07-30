@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configuration_example" xml:lang="en-us">
+   <title>Configuration Example</title>
+   <shortdesc>l To modify the default warning threshold percentage, use the following command:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>threshold</keyword>
+        <keyword>system</keyword>
+        <keyword>warning</keyword>
+        <keyword>command</keyword>
+        <keyword>modify</keyword>
+        <keyword>default</keyword>
+        <indexterm>threshold</indexterm>
+        <indexterm>system</indexterm>
+        <indexterm>warning</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>l To modify the default warning threshold percentage, use the following command:</p><codeblock>ACOS(config)# system bandwidth warning-threshold &lt;50-80&gt;</codeblock><p>l To modify the critical threshold percentage, use the following command:</p><codeblock>ACOS(config)# system bandwidth critical-threshold &lt;81-99&gt;</codeblock><note type="note">You cannot remove these configurations from the system using <b> no</b>
+         </note><codeblock>system bandwidth {warning-threshold | critical-threshold} </codeblock><p>command. Instead, the system will revert to the default threshold values 75% and 95% respectively.</p>
+  </context></taskbody>
+</task>

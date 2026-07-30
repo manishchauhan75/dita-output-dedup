@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-intended_audience" xml:lang="en-us">
+   <title>Intended Audience</title>
+   <shortdesc>ACOS is typically deployed by IT teams in enterprise and service provider environments. The content</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>guide</keyword>
+        <keyword>Thunder</keyword>
+        <keyword>Intended</keyword>
+        <keyword>Audience</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>typically</keyword>
+        <indexterm>guide</indexterm>
+        <indexterm>Thunder</indexterm>
+        <indexterm>Intended</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>ACOS is typically deployed by IT teams in enterprise and service provider environments. The content in this guide is written for technical professionals who install, configure, or maintain Thunder appliances in production networks.</p><ul>
+         <li>
+            <p>This guide is intended for:</p>
+         </li>
+         <li>
+            <p>l System Administrators and Network Engineers configuring and maintaining Thunder or vThunder appliances.</p>
+         </li>
+         <li>
+            <p>l Data Center Operators managing device health, system logs, and upgrades.</p>
+         </li>
+         <li>
+            <p>l Integration Specialists working with third-party platforms such as Microsoft SCVMM.</p>
+         </li>
+         <li>
+            <p>l Security Administrators enforcing compliance, securing access, and monitoring system activity.</p>
+         </li>
+      </ul>
+  </context></taskbody>
+</task>

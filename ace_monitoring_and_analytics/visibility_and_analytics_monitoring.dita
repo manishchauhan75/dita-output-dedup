@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-visibility_and_analytics_monitoring" xml:lang="en-us">
+   <title>Visibility and Analytics Monitoring</title>
+   <shortdesc>ACOS users with critical infrastructure can monitor network resources through visibility and analytics. ACOS supports</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>ACOS</keyword>
+        <keyword>monitor</keyword>
+        <keyword>resources</keyword>
+        <keyword>system</keyword>
+        <keyword>server</keyword>
+        <keyword>Thunder</keyword>
+        <indexterm>ACOS</indexterm>
+        <indexterm>monitor</indexterm>
+        <indexterm>resources</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>ACOS users with critical infrastructure can monitor network resources through visibility and analytics. ACOS supports a logging system to monitor resources like system interface statistics, virtual server, remote server, and virtual port.</p>
+      <p>All ACOS platforms, ACOS Thunder, vThunder, and Thunder Container, have native support for Prometheus. A Prometheus server can query various stats and rate metrics for analysis as specified in its configuration.</p>
+   </conbody>
+</concept>

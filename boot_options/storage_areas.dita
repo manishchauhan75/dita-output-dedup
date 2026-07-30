@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-storage_areas" xml:lang="en-us">
+   <title>Storage Areas</title>
+   <shortdesc>The ACOS device has four storage areas (also called “image areas”) that can contain software</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>storage</keyword>
+        <keyword>device</keyword>
+        <keyword>areas</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>compact</keyword>
+        <keyword>flash</keyword>
+        <indexterm>storage</indexterm>
+        <indexterm>device</indexterm>
+        <indexterm>areas</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <ul>
+         <li>
+            <p>The ACOS device has four storage areas (also called “image areas”) that can contain software images and configuration files:</p>
+         </li>
+         <li>
+            <p>l Primary storage on the Solid State Drive (SSD) or disk</p>
+         </li>
+         <li>
+            <p>l Secondary storage on the SSD or disk</p>
+         </li>
+         <li>
+            <p>l Primary storage on the compact flash (CF)</p>
+         </li>
+         <li>
+            <p>l Secondary storage on the compact flash</p>
+         </li>
+      </ul>
+      <note type="note">Not all storage areas are available on all devices.</note>
+      <p>The SSD or disk storage areas are used for normal operation. The compact flash storage areas are used only for system recovery.</p>
+      <note type="note">In this document, references to SSD can refer to the hard disk in some older ACOS devices.</note>
+      <p>Normally, each time the ACOS device is rebooted, the device uses the same storage area that was used for the previous reboot. For example, if the primary storage area of the SSD or disk was used for the previous reboot, the system image and startup- config from the primary storage area are used for the next reboot.</p>
+      <p>Unless you change the storage area selection or interrupt the boot sequence to specify a different storage area, the ACOS device always uses the same storage area each time the device is rebooted.</p>
+      <note type="note">The ACOS device always tries to boot using the SSD or disk first. The compact flash is used only if the SSD or hard disk is unavailable. If you need to boot from compact flash for system recovery, contact A10 Networks. </note>
+      <ul>
+         <li>
+            <p>The following topics are covered:</p>
+         </li>
+         <li>
+            <p>
+               <xref href="current_storage_information.dita" scope="local">Current Storage Information</xref>
+               <xref href="current_storage_information.dita" scope="local">119</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="storage_location_for_future_reboots.dita" scope="local">Storage Location for Future Reboots</xref>
+               <xref href="storage_location_for_future_reboots.dita" scope="local">121</xref>
+            </p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

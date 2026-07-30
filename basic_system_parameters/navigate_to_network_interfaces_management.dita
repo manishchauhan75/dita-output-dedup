@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-navigate_to_network_interfaces_management" xml:lang="en-us">
+   <title>Navigate to Network &gt; Interfaces &gt; Management .</title>
+   <shortdesc>l Configure the duplexity of the management interface.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Configure</keyword>
+        <keyword>interface</keyword>
+        <keyword>Management</keyword>
+        <keyword>management</keyword>
+        <keyword>Navigate</keyword>
+        <keyword>Network</keyword>
+        <indexterm>Configure</indexterm>
+        <indexterm>interface</indexterm>
+        <indexterm>Management</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>On the Management page:</cmd>
+            <info>
+               <p>l Configure the duplexity of the management interface.</p>
+               <p>l Configure the speed of the management interface.</p>
+               <note type="note">The available selection of speeds in this field depends on the device you are configuring. Devices with no 1G interface, for example, will not have a 1G option in this field.</note>
+               <p>l Configure the IPv4, IPv6, and LLDP settings.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>3. Click <b>Configure</b> to save your changes. </cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

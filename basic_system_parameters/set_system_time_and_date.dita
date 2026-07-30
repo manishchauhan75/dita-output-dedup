@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-set_system_time_and_date" xml:lang="en-us">
+   <title>Set System Time and Date</title>
+   <shortdesc>This section provides instructions for setting the time and date on your system.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Setting</keyword>
+        <keyword>System</keyword>
+        <keyword>Time</keyword>
+        <keyword>Date</keyword>
+        <keyword>section</keyword>
+        <keyword>provides</keyword>
+        <indexterm>Setting</indexterm>
+        <indexterm>System</indexterm>
+        <indexterm>Time</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <ul>
+         <li>
+            <p>This section provides instructions for setting the time and date on your system.</p>
+         </li>
+         <li>
+            <p>The following topics are covered:</p>
+         </li>
+         <li>
+            <p>
+               <xref href="set_the_clock.dita" scope="local">Set the Clock</xref>
+               <xref href="set_the_clock.dita" scope="local">39</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="setting_the_ntp_interface.dita" scope="local">Setting the NTP Interface</xref>
+               <xref href="setting_the_ntp_interface.dita" scope="local">41</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="setting_the_ntp_server.dita" scope="local">Setting the NTP Server</xref>
+               <xref href="setting_the_ntp_server.dita" scope="local">41</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="setting_the_ntp_server_authentication.dita" scope="local">Setting the NTP Server Authentication</xref>
+               <xref href="setting_the_ntp_server_authentication.dita" scope="local">42</xref>
+            </p>
+         </li>
+      </ul>
+  </context></taskbody>
+</task>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-session_indexing" xml:lang="en-us">
+   <title>Session Indexing</title>
+   <shortdesc>When “Session Indexing” is enabled for an application, administrators can view the sessions that are</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Session</keyword>
+        <keyword>Indexing</keyword>
+        <keyword>administrators</keyword>
+        <keyword>When</keyword>
+        <keyword>enabled</keyword>
+        <keyword>application</keyword>
+        <indexterm>Session</indexterm>
+        <indexterm>Indexing</indexterm>
+        <indexterm>administrators</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>When “Session Indexing” is enabled for an application, administrators can view the sessions that are uploading data to the monitoring entities. The primary use case of “Session indexing” is to make the debugging easier for the administrators.</p>
+      <p>The following topics are covered:</p>
+      <p>
+         <xref href="session_indexing_using_cli.dita" scope="local">Session Indexing Using CLI</xref>
+         <xref href="session_indexing_using_cli.dita" scope="local">188</xref>
+      </p>
+   </conbody>
+</concept>

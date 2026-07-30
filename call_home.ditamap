@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="call_home">
+  <title>Call Home</title>
+  <topicref href="call_home/call_home.dita">
+    <topicref href="call_home/enable_call_home.dita"/>
+    <topicref href="call_home/disable_call_home.dita"/>
+    <topicref href="call_home/verify_call_home_registration.dita"/>
+    <topicref href="call_home/information_collected_using_call_home.dita"/>
+  </topicref>
+</map>

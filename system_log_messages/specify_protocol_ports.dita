@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-specify_protocol_ports" xml:lang="en-us">
+   <title>Specify Protocol Ports</title>
+   <shortdesc>You can also specify a protocol port. The default port is 514. If you specify</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>specify</keyword>
+        <keyword>protocol</keyword>
+        <keyword>servers</keyword>
+        <keyword>syslog</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>config</keyword>
+        <indexterm>specify</indexterm>
+        <indexterm>protocol</indexterm>
+        <indexterm>servers</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>You can also specify a protocol port. The default port is 514. If you specify multiple servers, then all servers specified must use the same protocol port to listen for syslog messages; you can only specify one protocol port per command.</p>
+         <p>The following example configures 20.20.10.8 and 30.30.10.5 as syslog servers listening on port 515, and 40.40.5.9 as a syslog server listening on port 517:</p>
+         <codeblock>ACOS(config)# logging host 20.20.10.8 port 515
+ACOS(config)# logging host 30.30.10.5 port 515
+ACOS(config)# logging host 40.40.5.9 port 517</codeblock></conbody>
+</concept>

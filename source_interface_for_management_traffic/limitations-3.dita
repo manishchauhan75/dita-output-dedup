@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-limitations-3" xml:lang="en-us">
+   <title>Limitations</title>
+   <shortdesc>The current release has the following limitations related to this feature:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Limitations</keyword>
+        <keyword>current</keyword>
+        <keyword>release</keyword>
+        <keyword>following</keyword>
+        <keyword>limitations</keyword>
+        <keyword>related</keyword>
+        <indexterm>Limitations</indexterm>
+        <indexterm>current</indexterm>
+        <indexterm>release</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>The current release has the following limitations related to this feature:</p>
+      <p>l Floating loopback interfaces are not supported.</p>
+      <p>l IPv6 interfaces are not supported.</p>
+   </conbody>
+</concept>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-deleting_the_configuration_and_template_using_sy" xml:lang="en-us">
+   <title>Deleting the Configuration and Template using Syslog Over TLS</title>
+   <shortdesc>To delete the configuration of logging using syslog over TLS, use the following command: ACOS(config)#</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>syslog</keyword>
+        <keyword>using</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>config</keyword>
+        <keyword>template</keyword>
+        <keyword>Deleting</keyword>
+        <indexterm>syslog</indexterm>
+        <indexterm>using</indexterm>
+        <indexterm>ACOS</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>To delete the configuration of logging using syslog over TLS, use the following command:</cmd>
+            <info>
+               <codeblock>ACOS(config)# no logging host &lt;host-ip&gt; use-mgmt-port port &lt;port-no&gt; 
+tcp over-tls</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>To delete the syslog over TLS template, use one of the following commands:</cmd>
+            <info>
+               <codeblock>ACOS(config)# no template syslog-over-tls
+ACOS(config-syslog-over-tls template)# no ca-cert &lt;CA certificate name&gt;</codeblock>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-booting_from_different_storage_area" xml:lang="en-us">
+   <title>Booting from Different Storage Area</title>
+   <shortdesc>The ACOS device allows you to change the boot device from the primary image to</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>device</keyword>
+        <keyword>image</keyword>
+        <keyword>storage</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>change</keyword>
+        <keyword>primary</keyword>
+        <indexterm>device</indexterm>
+        <indexterm>image</indexterm>
+        <indexterm>storage</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>The ACOS device allows you to change the boot device from the primary image to the secondary image on a single storage device, either the SSD, hard disk, or the CF. You can use the CLI or the GUI to make the change from the primary image to the secondary image or vice versa. However, if you are choosing to change the boot device from the SSD (hard disk) to the CF (Compact Flash) you have to interrupt the boot sequence to do so. Both boot devices, SSD (hard disk) and CF, contain their own primary and secondary boot locations.</p><ul>
+         <li>
+            <p>To reboot from a different image within the same storage device (SSD or CF), do one of the following:</p>
+         </li>
+         <li>
+            <p>l Interrupt the boot sequence and use the bootloader menu to temporarily select the other storage area.</p>
+         </li>
+         <li>
+            <p>l Configure the ACOS device to use the other storage area for all future reboots, then reboot.</p>
+         </li>
+         <li>
+            <p>The following topics are covered:</p>
+         </li>
+         <li>
+            <p>
+               <xref href="temporarily_boot_from_secondary_image_on_acos_de.dita" scope="local">Temporarily Boot from Secondary Image on ACOS Device</xref>
+               <xref href="temporarily_boot_from_secondary_image_on_acos_de.dita" scope="local">122</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="permanently_change_storage_area_for_future_reboo.dita" scope="local">Permanently Change Storage Area for Future Reboots</xref>
+               <xref href="permanently_change_storage_area_for_future_reboo.dita" scope="local">124</xref>
+            </p>
+         </li>
+      </ul>
+  </context></taskbody>
+</task>

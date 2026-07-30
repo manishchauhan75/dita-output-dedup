@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-port_monitoring_and_mirroring_for_avcs_devices" xml:lang="en-us">
+   <title>Port Monitoring and Mirroring for aVCS Devices</title>
+   <shortdesc>Port mirroring and monitoring is supported in an aVCS setup. For example:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>device</keyword>
+        <keyword>Port</keyword>
+        <keyword>monitoring</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>Monitoring</keyword>
+        <keyword>Mirroring</keyword>
+        <indexterm>device</indexterm>
+        <indexterm>Port</indexterm>
+        <indexterm>monitoring</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>Port mirroring and monitoring is supported in an aVCS setup. For example:</p>
+<codeblock>ACOS-11-Active-vMaster[1/1](config)# mirror-port 2 ethernet 13 ?
+  device  Device
+  input   Mirror incoming packets to this port
+  output  Mirror outgoing packets to this port</codeblock>
+<p>The only distinction from the base command is that in an aVCS scenario, you must specify the device ID.</p>
+<p>In the monitoring mode, you can specify the device to which the Ethernet belongs:</p>
+<codeblock>ACOS-11-Active-vMaster[1/1][p1]# show mirror ?
+  active-vrid  VRRP-A vrid
+  device       Device
+  |            Output modifiers</codeblock>
+<p>The following output displays that Ethernet 2 resides on device 1:</p>
+<codeblock>interface ethernet 1/2
+ cpu-process
+ monitor both 1 vlan 3</codeblock>
+<note type="note">For more information about configuring aVCS, see <i>Configuring ACOS </i>
+            <i>Virtual Chassis Systems</i>.</note></conbody>
+</concept>

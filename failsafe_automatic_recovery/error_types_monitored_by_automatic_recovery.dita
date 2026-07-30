@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA 2.x Topic//EN" "topic.dtd">
+<topic id="id-error_types_monitored_by_automatic_recovery" xml:lang="en-us">
+   <title>Error Types Monitored by Automatic Recovery</title>
+   <shortdesc>Fail-safe automatic recovery monitors and recovers from the following types of system error conditions:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Recovery</keyword>
+        <keyword>Error</keyword>
+        <keyword>Types</keyword>
+        <keyword>Monitored</keyword>
+        <keyword>Automatic</keyword>
+        <keyword>Fail</keyword>
+        <indexterm>Recovery</indexterm>
+        <indexterm>Error</indexterm>
+        <indexterm>Types</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <body>
+      <ul>
+         <li>
+            <p>Fail-safe automatic recovery monitors and recovers from the following types of system error conditions:</p>
+         </li>
+         <li>
+            <p> l<xref href="hardware_errors.dita" scope="local"> Hardware Errors</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="software_errors.dita" scope="local"> Software Errors</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="recovery_timeout.dita" scope="local"> Recovery Timeout</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="total_memory_decrease.dita" scope="local"> Total Memory Decrease</xref>
+            </p>
+         </li>
+      </ul>
+   </body>
+</topic>

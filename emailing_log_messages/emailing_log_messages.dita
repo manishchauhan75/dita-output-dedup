@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-emailing_log_messages" xml:lang="en-us">
+   <title>Emailing Log Messages</title>
+   <shortdesc>You can configure the ACOS device to email log messages, using email log filters. By</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>messages</keyword>
+        <keyword>email</keyword>
+        <keyword>expression</keyword>
+        <keyword>emailed</keyword>
+        <keyword>regular</keyword>
+        <keyword>specify</keyword>
+        <indexterm>messages</indexterm>
+        <indexterm>email</indexterm>
+        <indexterm>expression</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>You can configure the ACOS device to email log messages, using email log filters. By default, emailing of log messages is disabled.</p>
+      <ul>
+         <li>
+            <p>Log email filters consist of the following parameters:</p>
+         </li>
+         <li>
+            <p>l Filter ID – Filter number, 1-8.</p>
+         </li>
+         <li>
+            <p>l Conditions – One or more of the following:</p>
+         </li>
+      </ul>
+      <ul>
+         <li>Severity – Severity levels of messages to send in email. If you do not specify a message level, messages of any severity level match the filter and can be emailed.</li>
+         <li>Software Module – Software modules for which to email messages. Messages are emailed only if they come from one of the specified software modules. If you do not specify a software module, messages from all modules match the filter and can be emailed.</li>
+         <li>Regular Expression (Patterns and Operators) – Message text to match on. Standard regular expression syntax is supported. Only messages that meet the criteria of the regular expression can be emailed. The regular expression can be a simple text string or a more complex expression using standard regular expression logic. If you do not specify a regular expression, messages with any text match the filter and can be emailed.</li>
+      </ul>
+      <ul>
+         <li>
+            <p>
+               <xref href="boolean_operators.dita" scope="local">The operators (AND, OR, NOT) specify how the conditions must be compared. (See Boolean Operators.)</xref>
+            </p>
+         </li>
+         <li>
+            <p>l Trigger option – Specifies to send the matching messages immediately.</p>
+         </li>
+         <li>
+            <p>The following topics are covered:</p>
+         </li>
+         <li>
+            <p>
+               <xref href="boolean_operators.dita" scope="local">Boolean Operators</xref>
+               <xref href="boolean_operators.dita" scope="local">168</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="configure_email_log_settings.dita" scope="local">Configure Email Log Settings</xref>
+               <xref href="configure_email_log_settings.dita" scope="local">168</xref>
+            </p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

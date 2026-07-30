@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-key_considerations" xml:lang="en-us">
+   <title>Key Considerations</title>
+   <shortdesc>The following are the key considerations:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>passphrase</keyword>
+        <keyword>system</keyword>
+        <keyword>Considerations</keyword>
+        <keyword>following</keyword>
+        <keyword>considerations</keyword>
+        <keyword>cannot</keyword>
+        <indexterm>passphrase</indexterm>
+        <indexterm>system</indexterm>
+        <indexterm>Considerations</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <ul>
+         <li>
+            <p>The following are the key considerations:</p>
+         </li>
+         <li>
+            <p>l If the passphrase is lost, it cannot be recovered. A system reset is required to downgrade the system.</p>
+            <p>l The VCS must be disabled on each device in the cluster to update the system passphrase; it can be enabled after the passphrase is set on all devices.</p>
+         </li>
+         <li>
+            <p>l The L3V support allows configuration synchronization within partitions.</p>
+         </li>
+         <li>
+            <p>l The passphrase is supported in Multi-PU platforms.</p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

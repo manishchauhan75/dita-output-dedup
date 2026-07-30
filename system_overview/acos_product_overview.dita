@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-acos_product_overview" xml:lang="en-us">
+   <title>ACOS Product Overview</title>
+   <shortdesc>ACOS is available in multiple form factors to support a wide range of deployment environments,</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>ACOS</keyword>
+        <keyword>Product</keyword>
+        <keyword>Overview</keyword>
+        <keyword>available</keyword>
+        <keyword>multiple</keyword>
+        <keyword>factors</keyword>
+        <indexterm>ACOS</indexterm>
+        <indexterm>Product</indexterm>
+        <indexterm>Overview</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>ACOS is available in multiple form factors to support a wide range of deployment environments, from physical appliances to cloud and containerized solutions. Each form factor offers the same ACOS capabilities, tailored for different infrastructures.</p>
+   </conbody>
+</concept>

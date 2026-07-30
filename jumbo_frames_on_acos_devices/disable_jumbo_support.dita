@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-disable_jumbo_support" xml:lang="en-us">
+   <title>Disable Jumbo Support</title>
+   <shortdesc>To disable jumbo frame support:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>configuration</keyword>
+        <keyword>disable</keyword>
+        <keyword>select</keyword>
+        <keyword>Click</keyword>
+        <keyword>jumbo</keyword>
+        <keyword>frame</keyword>
+        <indexterm>configuration</indexterm>
+        <indexterm>disable</indexterm>
+        <indexterm>select</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>To disable jumbo frame support:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>1. Hover over <b>Network</b> in the navigation bar, and select <b>Interfaces</b>.</cmd>
+         </step>
+         <step>
+            <cmd>Check the menu bar to confirm you’re on the LAN page.</cmd>
+         </step>
+         <step>
+            <cmd>3. Click <b>Edit</b> in the Action column for the interface number. The configuration page for the interface appears. </cmd>
+         </step>
+         <step>
+            <cmd>Edit the value in the MTU field to be 1500 (or less).</cmd>
+         </step>
+         <step>
+            <cmd>5. Click <b>Update</b>.</cmd>
+         </step>
+         <step>
+            <cmd>Repeat for each interface on which the MTU is greater than 1500 bytes.</cmd>
+         </step>
+         <step>
+            <cmd>On non-FTA platforms, you must also save your configuration and reboot the device:</cmd>
+         </step>
+         <step>
+            <cmd>a. Hover over <b>System</b> in the navigation bar, and select <b>Settings</b>.</cmd>
+         </step>
+         <step>
+            <cmd>b. Click <b>Actions</b> on the menu bar.</cmd>
+         </step>
+         <step>
+            <cmd>c. In the Action field, select <b>Reboot</b> from the drop-down list.</cmd>
+         </step>
+         <step>
+            <cmd>d. In the Save configuration field, select <b>Yes</b> from the drop-down list.</cmd>
+         </step>
+         <step>
+            <cmd>e. Click <b>OK</b>.</cmd>
+            <info>
+               <note type="caution">On non-FTA models, you must save the configuration and reboot after changing the MTU settings to disable jumbo frame support. If you reload or reboot without first saving the configuration, the feature cannot be re-enabled until you first repeat the procedure above to disable it. Then, you can re-enable the feature.</note>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

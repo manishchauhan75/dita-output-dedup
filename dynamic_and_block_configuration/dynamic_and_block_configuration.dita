@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-dynamic_and_block_configuration" xml:lang="en-us">
+   <title>Dynamic and Block Configuration</title>
+   <shortdesc>In the classical (default) mode of the CLI, configuration commands take effect as they are</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Block</keyword>
+        <keyword>Configuration</keyword>
+        <keyword>configuration</keyword>
+        <keyword>server</keyword>
+        <keyword>Dynamic</keyword>
+        <keyword>classical</keyword>
+        <indexterm>Block</indexterm>
+        <indexterm>Configuration</indexterm>
+        <indexterm>configuration</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>In the classical (default) mode of the CLI, configuration commands take effect as they are entered. For example, <b>slb server s1 10.10.10.1</b> creates an SLB server “s1” with an IP address of 10.10.10.1 without having to take any further action.</p>
+      <p>Using the CLI or aXAPI, block configuration modes allow you to update portions of your configuration without having to take your ACOS device off-line or disrupting live traffic.</p>
+      <ul>
+         <li>
+            <p>The following topics are covered:</p>
+         </li>
+         <li>
+            <p>
+               <xref href="overview_of_dynamic_and_block_configuration.dita" scope="local">Overview of Dynamic and Block Configuration</xref>
+               <xref href="overview_of_dynamic_and_block_configuration.dita" scope="local">111</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="block_configuration_modes_for_cmdb.dita" scope="local">Block Configuration Modes for CMDB</xref>
+               <xref href="block_configuration_modes_for_cmdb.dita" scope="local">111</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="block_configuration_modes_for_aflex.dita" scope="local">Block Configuration Modes for aFleX</xref>
+               <xref href="block_configuration_modes_for_aflex.dita" scope="local">115</xref>
+            </p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

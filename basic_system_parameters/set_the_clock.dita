@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-set_the_clock" xml:lang="en-us">
+   <title>Set the Clock</title>
+   <shortdesc>The time and date are not set at the factory. Therefore, you must manually set</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Clock</keyword>
+        <keyword>factory</keyword>
+        <keyword>Therefore</keyword>
+        <keyword>manually</keyword>
+        <keyword>configure</keyword>
+        <keyword>Setting</keyword>
+        <indexterm>Clock</indexterm>
+        <indexterm>factory</indexterm>
+        <indexterm>Therefore</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>
+            <xref href="setting_the_ntp_server.dita" scope="local">The time and date are not set at the factory. Therefore, you must manually set them or configure NTP (see Setting the NTP Server).</xref>
+         </p>
+         <p>The following topics are covered:</p>
+         <p>
+            <xref href="configure_using_gui-2.dita" scope="local">Configure Using GUI</xref>
+            <xref href="configure_using_gui-2.dita" scope="local">39</xref>
+         </p>
+         <p>
+            <xref href="configure_using_cli-2.dita" scope="local">Configure Using CLI</xref>
+            <xref href="configure_using_cli-2.dita" scope="local">40</xref>
+         </p>
+      </context>
+   </taskbody>
+</task>

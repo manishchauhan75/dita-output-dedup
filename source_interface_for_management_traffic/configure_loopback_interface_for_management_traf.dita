@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_loopback_interface_for_management_traf" xml:lang="en-us">
+   <title>Configure Loopback Interface for Management Traffic</title>
+   <shortdesc>The following commands configure an IP address on loopback interface 2 in the shared partition:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>loopback</keyword>
+        <keyword>interface</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>config</keyword>
+        <keyword>following</keyword>
+        <keyword>address</keyword>
+        <indexterm>loopback</indexterm>
+        <indexterm>interface</indexterm>
+        <indexterm>ACOS</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>The following commands configure an IP address on loopback interface 2 in the shared partition:</p><codeblock>ACOS(config)# interface loopback 2
+ACOS(config-if:loopback:2)# ip address 10.10.10.66 /24
+ACOS(config-if:loopback:2)# exit</codeblock><p>The following command configures the device to use loopback interface 2 as the source interface for management traffic of all types:</p><codeblock>ACOS(config)# ip mgmt-traffic all source-interface loopback 2</codeblock>
+  </context></taskbody>
+</task>

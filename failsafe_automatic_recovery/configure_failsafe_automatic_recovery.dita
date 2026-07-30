@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-configure_failsafe_automatic_recovery" xml:lang="en-us">
+   <title>Configure Fail-Safe Automatic Recovery</title>
+   <shortdesc>The following CLI commands configure some fail-safe settings and verify the changes.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>FPGA</keyword>
+        <keyword>Total</keyword>
+        <keyword>buffers</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>Memory</keyword>
+        <keyword>device</keyword>
+        <indexterm>FPGA</indexterm>
+        <indexterm>Total</indexterm>
+        <indexterm>buffers</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><ul>
+            <li>
+               <p>The following CLI commands configure some fail-safe settings and verify the changes.</p>
+               <p>Trigger the fail-safe recovery if the amount of free memory on your system remains below 30% long enough for the recovery timeout to occur:</p>
+            </li>
+         </ul>
+<codeblock xml:space="preserve">ACOS(config)# fail-safe session-memory-recovery-threshold 30</codeblock>
+<p>Trigger the fail-safe recovery if the number of free (available) FPGA buffers drops below 2 long enough for the recovery timeout to occur:</p>
+<codeblock xml:space="preserve">ACOS(config)# fail-safe fpga-buff-recovery-threshold 2</codeblock>
+<p>Trigger the fail-safe recovery if a software error remains in effect for longer than 3 minutes:</p>
+<codeblock xml:space="preserve">ACOS(config)# fail-safe sw-error-recovery-timeout 3</codeblock>
+<p>Verify the configuration:</p>
+<codeblock xml:space="preserve">ACOS(config)# show fail-safe config
+fail-safe session-memory-recovery-threshold 30
+fail-safe fpga-buff-recovery-threshold 2
+fail-safe sw-error-recovery-timeout 3</codeblock>
+<p>The <b>show fail-safe</b> command output differs between models that use FPGAs in hardware and models that do not. The following command shows fail-safe settings and statistics on an ACOS device model that uses FPGAs in hardware: </p>
+<codeblock xml:space="preserve">ACOS(config)# show fail-safe information
+Total Session Memory (2M blocks):                  1012
+Free Session Memory (2M blocks):                   1010
+Session Memory Recovery Threshold (2M blocks):     809
+Total Configured FPGA Buffers (# of buffers):      4194304 
+Free FPGA Buffers in Domain 1 (# of buffers):      507787 
+Free FPGA Buffers in Domain 2 (# of buffers):      508078 
+Total Free FPGA Buffers (# of buffers):            1015865 
+FPGA Buffer Recovery Threshold (# of buffers):     256
+Total System Memory (Bytes):                       2020413440</codeblock>
+<p>
+            <xref href="configure_failsafe_automatic_recovery.dita" scope="local">The Table 5 describes the fields in the command output. </xref>
+         </p>
+<table><tgroup cols="2"><thead><row><entry>Field</entry><entry>Description</entry></row></thead><tbody><row><entry>Total Session Memory</entry><entry>Total amount of the ACOS device’s memory that is allocated for session processing.</entry></row><row><entry>Free Session Memory</entry><entry>Amount of the ACOS device’s session memory that is free for new sessions.</entry></row><row><entry>Session Memory Recovery Threshold</entry><entry>Minimum percentage of session memory that must be free before fail-safe occurs.</entry></row><row><entry>Total Configured FPGA Buffers</entry><entry>Total number of configured FPGA buffers the ACOS device has. These buffers are allocated when the ACOS device is booted. This number does not change during system operation. The FPGA device is logically divided into 2 domains, which each have their own buffers. The next two counters are for these logical FPGA domains.</entry></row><row><entry>Free FPGA Buffers in Domain 1</entry><entry>Number of FPGA buffers in Domain 1 that are currently free for new data.</entry></row><row><entry>Free FPGA Buffers in Domain 2</entry><entry>Number of FPGA buffers in Domain 2 that are currently free for new data.</entry></row><row><entry>Total Free FPGA Buffers</entry><entry>Total number of free FPGA buffers in both FPGA domains.</entry></row><row><entry>FPGA Buffer Recovery Threshold</entry><entry>Minimum number of packet buffers that must be free before fail-safe occurs.</entry></row></tbody></tgroup></table>
+<table><tgroup cols="2"><thead><row><entry>Field</entry><entry>Description</entry></row></thead><tbody><row><entry>Total System Memory</entry><entry>Total size the ACOS device’s system memory.</entry></row></tbody></tgroup></table>
+<p>The following command shows fail-safe settings and statistics on an ACOS device model that does not use FPGAs in hardware. (The FPGA buffer is an I/O buffer instead.)</p>
+<codeblock xml:space="preserve">ACOS(config)# show fail-safe information
+Total Session Memory (2M blocks):                  1018
+Free Session Memory (2M blocks):                   1017
+Session Memory Recovery Threshold (2M blocks):     305
+Total Configured FPGA Buffers (# of buffers):      2097152 
+Free FPGA Buffers (# of buffers):                  2008322 
+FPGA Buffer Recovery Threshold (# of buffers):     1280
+Total System Memory (Bytes):                       4205674496</codeblock>
+<p>
+            <xref href="configure_failsafe_automatic_recovery.dita" scope="local">The Table 6 describes the fields in the command output. </xref>
+         </p>
+<table><tgroup cols="2"><thead><row><entry>Field</entry><entry>Description</entry></row></thead><tbody><row><entry>Total Session Memory</entry><entry>Total amount of the ACOS device’s memory that is allocated for session processing.</entry></row><row><entry>Free Session Memory</entry><entry>Amount of the ACOS device’s session memory that is free for new sessions.</entry></row><row><entry>Session Memory Recovery Threshold</entry><entry>Minimum percentage of session memory that must be free before fail-safe occurs.</entry></row><row><entry>Total Configured FPGA Buffers</entry><entry>Total number of configured FPGA buffers the ACOS device has. These buffers are allocated when the ACOS device is booted. This number does not change during system operation.</entry></row><row><entry>Free FPGA Buffers</entry><entry>Number of FPGA that are free for new data.</entry></row><row><entry>FPGA Buffer Recovery Threshold</entry><entry>Minimum number of packet buffers that must be free before fail-safe occurs.</entry></row><row><entry>Total System Memory</entry><entry>Total size the ACOS device’s system memory.</entry></row></tbody></tgroup></table></conbody>
+</concept>

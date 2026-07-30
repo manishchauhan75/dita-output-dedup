@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-navigate_to_system_settings_dns" xml:lang="en-us">
+   <title>Navigate to System &gt; Settings &gt; DNS .</title>
+   <shortdesc>l Host name (required)</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Navigate</keyword>
+        <keyword>System</keyword>
+        <keyword>Settings</keyword>
+        <keyword>Host</keyword>
+        <keyword>required</keyword>
+        <keyword>Configure</keyword>
+        <indexterm>Navigate</indexterm>
+        <indexterm>System</indexterm>
+        <indexterm>Settings</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>On the Configure DNS screen, you can specify:</cmd>
+            <info>
+               <p>l Host name (required)</p>
+               <p>l Domain suffix (domain name to which the host belongs)</p>
+               <p>l Primary IP</p>
+               <p>l Secondary IP</p>
+            </info>
+         </step>
+         <step>
+            <cmd>3. Click <b>Update DNS</b> to store your changes. </cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

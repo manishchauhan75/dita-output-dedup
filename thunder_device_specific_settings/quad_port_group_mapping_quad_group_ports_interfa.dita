@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-quad_port_group_mapping_quad_group_ports_interfa" xml:lang="en-us">
+   <title>Quad Port Group Mapping Quad Group Ports Interface Range</title>
+   <shortdesc>To set the speed for a specific group of four Ethernet ports, use the system</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Quad</keyword>
+        <keyword>Ports</keyword>
+        <keyword>speed</keyword>
+        <keyword>Group</keyword>
+        <keyword>group</keyword>
+        <keyword>Interface</keyword>
+        <indexterm>Quad</indexterm>
+        <indexterm>Ports</indexterm>
+        <indexterm>speed</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <table id="tbl-32b916b6-004">
+         <tgroup cols="3">
+            <colspec colname="c1"/>
+            <colspec colname="c2"/>
+            <colspec colname="c3"/>
+            <thead>
+               <row>
+                  <entry>Quad Group</entry>
+                  <entry>Ports</entry>
+                  <entry>Interface Range</entry>
+               </row>
+            </thead>
+            <tbody>
+               <row>
+                  <entry>Quad 1</entry>
+                  <entry>Ports 1–4</entry>
+                  <entry>eth01_to_eth04</entry>
+               </row>
+               <row>
+                  <entry>Quad 2</entry>
+                  <entry>Ports 5–8</entry>
+                  <entry>eth05_to_eth08</entry>
+               </row>
+               <row>
+                  <entry>Quad 3</entry>
+                  <entry>Ports 9–12</entry>
+                  <entry>eth09_to_eth12</entry>
+               </row>
+               <row>
+                  <entry>Quad 4</entry>
+                  <entry>Ports 13–16</entry>
+                  <entry>eth13_to_eth16</entry>
+               </row>
+               <row>
+                  <entry>Quad 5</entry>
+                  <entry>Ports 17–20</entry>
+                  <entry>eth17_to_eth20</entry>
+               </row>
+               <row>
+                  <entry>Quad 6</entry>
+                  <entry>Ports 21–24</entry>
+                  <entry>eth21_to_eth24</entry>
+               </row>
+            </tbody>
+         </tgroup>
+      </table><p>To set the speed for a specific group of four Ethernet ports, use the <b>system forced-</b>
+            <b>group-speed</b> command with the port range &lt;<b>ethXX_to_ethYY</b>&gt; and desired speed <b>&lt;1g </b>
+            <b>| 10g | 25g&gt;</b>. </p><note type="note">This command is only supported for TH7460S and TH7460S-MAX platforms.</note>
+  </context></taskbody>
+</task>

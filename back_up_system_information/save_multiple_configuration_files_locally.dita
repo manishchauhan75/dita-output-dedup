@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-save_multiple_configuration_files_locally" xml:lang="en-us">
+   <title>Save Multiple Configuration Files Locally</title>
+   <shortdesc>The ACOS device has CLI commands that enable you to store and manage multiple configurations</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Using</keyword>
+        <keyword>Configuration</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>device</keyword>
+        <keyword>commands</keyword>
+        <keyword>Configurations</keyword>
+        <indexterm>Using</indexterm>
+        <indexterm>Configuration</indexterm>
+        <indexterm>ACOS</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>The ACOS device has CLI commands that enable you to store and manage multiple configurations on the ACOS device.</p>
+         <note type="note">Unless you plan to locally store multiple configurations, you do not need to use any of the advanced commands or options described in this section. You can enter the <b>write memory</b> command in the CLI to save configuration changes. These simple options replace the commands in the startup-config stored in the image area the ACOS device booted from with the commands in the running-config. </note>
+         <p>The following topics are covered:</p>
+         <p>
+            <xref href="understanding_configuration_profiles.dita" scope="local">Understanding Configuration Profiles</xref>
+            <xref href="understanding_configuration_profiles.dita" scope="local">95</xref>
+         </p>
+         <p>
+            <xref href="save_configurations_using_cli.dita" scope="local">Save Configurations Using CLI</xref>
+            <xref href="save_configurations_using_cli.dita" scope="local">96</xref>
+         </p>
+         <p>
+            <xref href="view_configurations_using_cli.dita" scope="local">View Configurations Using CLI</xref>
+            <xref href="view_configurations_using_cli.dita" scope="local">96</xref>
+         </p>
+         <p>
+            <xref href="copy_configurations_using_cli.dita" scope="local">Copy Configurations Using CLI</xref>
+            <xref href="copy_configurations_using_cli.dita" scope="local">97</xref>
+         </p>
+         <p>
+            <xref href="compare_configurations_using_cli.dita" scope="local">Compare Configurations Using CLI</xref>
+            <xref href="compare_configurations_using_cli.dita" scope="local">98</xref>
+         </p>
+         <p>
+            <xref href="link_configuration_profiles_using_cli.dita" scope="local">Link Configuration Profiles Using CLI</xref>
+            <xref href="link_configuration_profiles_using_cli.dita" scope="local">98</xref>
+         </p>
+         <p>
+            <xref href="delete_profile_using_cli.dita" scope="local">Delete Profile Using CLI</xref>
+            <xref href="delete_profile_using_cli.dita" scope="local">99</xref>
+         </p>
+         <p>
+            <xref href="cli_example_of_configuration_profile_management.dita" scope="local">CLI Example of Configuration Profile Management</xref>
+            <xref href="cli_example_of_configuration_profile_management.dita" scope="local">100</xref>
+         </p>
+      </context>
+   </taskbody>
+</task>

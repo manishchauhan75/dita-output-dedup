@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-overview" xml:lang="en-us">
+   <title>Overview</title>
+   <shortdesc>The third generation Thunder xx30 series and the fourth generation Thunder series, such as TH4440</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Thunder</keyword>
+        <keyword>generation</keyword>
+        <keyword>series</keyword>
+        <keyword>Overview</keyword>
+        <keyword>third</keyword>
+        <keyword>fourth</keyword>
+        <indexterm>Thunder</indexterm>
+        <indexterm>generation</indexterm>
+        <indexterm>series</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>The third generation <b>Thunder xx30</b> series and the fourth generation Thunder series, such as <i>TH4440</i>, <i>TH5440</i>, and <i>TH5840</i>, supports the breaking out 40G interfaces into 4x10G using the command “system-4x10g-mode”.</p>
+         <p>The dynamic port breakout was first extended to the port-level configuration on the <b>Thunder 5x50</b> platform, and now this feature is also supported on the <b>Thunder 7x50</b>platform.</p>
+         <p>The following topics are covered:</p></conbody>
+</concept>

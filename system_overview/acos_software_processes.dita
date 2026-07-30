@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-acos_software_processes" xml:lang="en-us">
+   <title>ACOS Software Processes</title>
+   <shortdesc>The ACOS software performs its many tasks using the following processes:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>ACOS</keyword>
+        <keyword>process</keyword>
+        <keyword>processes</keyword>
+        <keyword>device</keyword>
+        <keyword>tasks</keyword>
+        <keyword>system</keyword>
+        <indexterm>ACOS</indexterm>
+        <indexterm>process</indexterm>
+        <indexterm>processes</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <ul>
+         <li>
+            <p>The ACOS software performs its many tasks using the following processes:</p>
+            <p>l a10mon – Parent process of the ACOS device. This process is executed when the system comes up. The a10mon process does the following:</p>
+         </li>
+      </ul>
+      <ul>
+         <li>Brings user-space processes up and down.</li>
+         <li>Monitors all its child processes and restarts a process and all dependent processes if any of them die.</li>
+      </ul>
+      <ul>
+         <li>
+            <p>l syslogd – System logger daemon that logs kernel and system events.</p>
+         </li>
+         <li>
+            <p>l a10logd – Fetches all the logs from the ACOS Log database.</p>
+         </li>
+         <li>
+            <p>l a10timer – Schedules and executes scheduled tasks.</p>
+            <p>l a10stat – Monitors the status of all the main processes of the ACOS device, such as a10switch and a10lb. Also probes every thread within these processes to ensure that they are responsive. If a thread is deemed unhealthy, a10stat kills the process, after which a10mon restarts the process and other processes associated with it.</p>
+            <p>l a10switch – Contains libraries and APIs to program the Switching ASIC to perform Layer 2 and Layer 3 switching at wire speed.</p>
+            <p>l a10hm – Performs health-checks for real servers and services. This process sends pre-configured requests to external servers at pre-defined intervals. If a server or individual service does not respond, it is marked down. Once the server or service starts responding again, it is marked up.</p>
+         </li>
+         <li>
+            <p>l a10rt – Routing daemon, which maintains the routing table with routes injected from OSPF, as well as static routes.</p>
+         </li>
+         <li>
+            <p>l a10rip – Implements RIPv1 and v2 routing protocols.</p>
+         </li>
+         <li>
+            <p>l a10ospf – Implements the OSPFv2 routing protocol.</p>
+         </li>
+         <li>
+            <p>l a10snmpd – SNMPv2c and v3 agent, which services MIB requests.</p>
+            <p>l a10wa – Embedded Web Server residing on the ACOS device. This process serves the Web-based management Graphical User Interface (GUI).</p>
+         </li>
+         <li>
+            <p>l a10gmpd – Global SLB (GSLB) daemon.</p>
+         </li>
+         <li>
+            <p>l a10snpm_trapd – Handles SNMP traps initiated by a10lb.</p>
+         </li>
+         <li>
+            <p>l a10lb – The heart of the ACOS device. This process contains all the intelligence to perform Application Delivery Control.</p>
+            <p>l rimacli – This process is automatically invoked when an admin logs into the ACOS device through an interface address. The admin is presented a Command Line Interface (CLI) that can issue and save commands to configure the system.</p>
+            <p>l a10syscfgd - Performs system configuration tasks such as backup, restore, software upgrades, importing/exporting configurations, and other management operations on the device.</p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

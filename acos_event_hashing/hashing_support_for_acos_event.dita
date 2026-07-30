@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-hashing_support_for_acos_event" xml:lang="en-us">
+   <title>Hashing Support for ACOS Event</title>
+   <shortdesc>When multiple external log servers are configured under a collector group, each log is forwarded</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Hashing</keyword>
+        <keyword>servers</keyword>
+        <keyword>following</keyword>
+        <keyword>Support</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>Event</keyword>
+        <indexterm>Hashing</indexterm>
+        <indexterm>servers</indexterm>
+        <indexterm>following</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>When multiple external log servers are configured under a collector group, each log is forwarded to only one of the log servers. You can select the log server from the following methods:</p>
+      <ul>
+         <li>
+            <p>l Round-Robin (Default)</p>
+         </li>
+         <li>
+            <p>l Hashing</p>
+         </li>
+         <li>
+            <p>The following topics are covered:</p>
+         </li>
+         <li>
+            <p>
+               <xref href="log_distribution_by_roundrobin_method.dita" scope="local">Log Distribution by Round-Robin Method</xref>
+               <xref href="log_distribution_by_roundrobin_method.dita" scope="local">163</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="log_distribution_by_hashing_method.dita" scope="local">Log Distribution by Hashing Method</xref>
+               <xref href="log_distribution_by_hashing_method.dita" scope="local">164</xref>
+            </p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

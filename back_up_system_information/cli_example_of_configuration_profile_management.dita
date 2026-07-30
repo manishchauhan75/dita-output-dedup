@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-cli_example_of_configuration_profile_management" xml:lang="en-us">
+   <title>CLI Example of Configuration Profile Management</title>
+   <shortdesc>The following command saves the running-config to a configuration profile named “ slbconfig2 ”:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>config</keyword>
+        <keyword>configuration</keyword>
+        <keyword>profile</keyword>
+        <keyword>startup</keyword>
+        <keyword>slbconfig</keyword>
+        <keyword>ACOS</keyword>
+        <indexterm>config</indexterm>
+        <indexterm>configuration</indexterm>
+        <indexterm>profile</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>The following command saves the running-config to a configuration profile named “<b>slbconfig2</b>”:</p>
+<codeblock xml:space="preserve">ACOS(config)# write memory slbconfig2</codeblock>
+<p>The following command shows a list of the configuration profiles locally saved on the ACOS device. The first line of output lists the configuration profile that is currently linked to “startup-config”. If the profile name is “default”, then “startup-config” is linked to the configuration profile stored in the image area from which the ACOS device most recently rebooted.</p>
+<codeblock xml:space="preserve">ACOS(config)# show startup-config all
+Current Startup-config Profile: slb-v6
+Profile-Name                           Size    Time
+------------------------------------------------------------
+1210test                               1957    Jan 28  18:39
+ipnat                                  1221    Jan 25  10:43
+ipnat-l3                               1305    Jan 24  18:22
+ipnat-phy                              1072    Jan 25  19:39
+ipv6                                   2722    Jan 22  15:05
+local-bwlist-123                       3277    Jan 23  14:41
+mgmt                                   1318    Jan 28  10:51
+slb                                    1354    Jan 23  18:12
+slb-v4                                12944    Jan 23  19:32
+slb-v6                                13414    Jan 23  19:19</codeblock>
+<p>The following command copies the configuration profile currently linked to “startup- config” to a profile named “slbconfig3”:</p>
+<codeblock xml:space="preserve">ACOS(config)# copy startup-config slbconfig3</codeblock>
+<p>The following command compares the configuration profile currently linked to “startup-config” with configuration profile “testcfg1”. This example is abbreviated for clarity. The differences between the profiles are shown in this example in bold type.</p>
+<codeblock xml:space="preserve">ACOS(config)# diff startup-config testcfg1
+!Current configuration: 13378 bytes                           (
+!Configuration last updated at 19:18:57 PST Wed Jan 23 2008   (
+!Configuration last saved at 19:19:37 PST Wed Jan 23 2008     (
+!version 1.2.1                                                (
+!                                                             (
+hostname ACOS (
+!                                                             (
+clock timezone America/Tijuana                                (
+!                                                             (
+ntp server 10.1.11.100 1440                                   (
+!                                                             (
+...
+!                                                             (
+interface ve 30                                               (
+ ip address 30.30.31.1 255.255.255.0                          |  ip 
+address 10.10.20.1 255.255.255.0
+ ipv6 address 2001:144:121:3::5/64                            |  ipv6 
+address fc00:300::5/64
+!                                                             (
+!                                                             (
+&gt; ip nat range-list v6-1 fc00:300::300/64 2001:144:121:1::900/6
+!                                                             (
+ipv6 nat pool p1 2001:144:121:3::996 2001:144:121:3::999 netm &lt;
+!                                                             &lt;
+slb server ss100 2001:144:121:1::100                          &lt;
+   port 22  tcp                                               &lt;
+--MORE--</codeblock>
+<p>The following command links configuration profile “<b>slbconfig3</b>” with “<b>startup-</b>
+            <b>config</b>”:</p>
+<codeblock xml:space="preserve">ACOS(config)# link startup-config slbconfig3</codeblock>
+<p>The following command deletes configuration profile “<b>slbconfig2</b>”:</p>
+<codeblock xml:space="preserve">ACOS(config)# delete startup-config slbconfig2</codeblock></conbody>
+</concept>

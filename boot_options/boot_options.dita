@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-boot_options" xml:lang="en-us">
+   <title>Boot Options</title>
+   <shortdesc>This chapter describes how to display or change the storage area from which the ACOS</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>chapter</keyword>
+        <keyword>which</keyword>
+        <keyword>upgrade</keyword>
+        <keyword>Boot</keyword>
+        <keyword>Options</keyword>
+        <keyword>describes</keyword>
+        <indexterm>chapter</indexterm>
+        <indexterm>which</indexterm>
+        <indexterm>upgrade</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>This chapter describes how to display or change the storage area from which the ACOS device boots.</p>
+      <p>The following topics are covered:</p>
+      <p>
+         <xref href="storage_areas.dita" scope="local">Storage Areas</xref>
+         <xref href="storage_areas.dita" scope="local">118</xref>
+      </p>
+      <p>
+         <xref href="booting_from_different_storage_area.dita" scope="local">Booting from Different Storage Area</xref>
+         <xref href="booting_from_different_storage_area.dita" scope="local">122</xref>
+      </p>
+      <note type="note">This chapter does not describe how to upgrade the system image. For upgrade instructions, see the “<i>Release Notes</i>” for the release to which you plan to upgrade. </note>
+   </conbody>
+</concept>

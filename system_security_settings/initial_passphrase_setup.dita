@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-initial_passphrase_setup" xml:lang="en-us">
+   <title>Initial Passphrase Setup</title>
+   <shortdesc>The passphrase enhances system security. After setting the system upgrade- passphrase and running the write</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>passphrase</keyword>
+        <keyword>config</keyword>
+        <keyword>system</keyword>
+        <keyword>command</keyword>
+        <keyword>encrypted</keyword>
+        <keyword>running</keyword>
+        <indexterm>passphrase</indexterm>
+        <indexterm>config</indexterm>
+        <indexterm>system</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>The passphrase enhances system security. After setting the <b>system upgrade-</b>
+            <b>passphrase</b> and running the write memory command, the password or secret key will be encrypted using the new passphrase. The command <b>show running config</b>displays the encrypted password.</p>
+         <p>For example, to set up the passphrase for the first time on the configured TACACS+ server to enable authentication:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>1. Enter the system update-passphrase command. If you want to continue setting a new passphrase, type <b>yes</b>. Else, type <b>no</b> to discard the process.</cmd>
+            <info>
+               <codeblock>ACOS(config)# system update-passphrase
+Note: After changing to a new passphrase, you cannot downgrade to the 
+previous release. Do you want to continue with updating to new 
+passphrase? [yes/no]: yes</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>Enter the passphrase.</cmd>
+            <info>
+               <codeblock>Please enter your new passphrase (minimum 8 characters): passwords</codeblock>
+               <note type="note">A passphrase can have a minimum of 8 and a maximum of 64 characters.</note>
+            </info>
+         </step>
+         <step>
+            <cmd>Once the passphrase is set, use the following command to save the passphrase:</cmd>
+            <info>
+               <codeblock>ACOS(config)#write memory all-partitions</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>Run the show running config command. The shared secret will be encrypted, and the encrypted string will be longer and change with each update.</cmd>
+            <info>
+               <codeblock>ACOS(config)# show running config
+Current configuration: 384 bytes
+!
+multi-config enable
+!
+!
+!
+tacacs-server host 192.000 secret encrypted 
+fftthMgh/ruk5RlnvqT3rRI92/mrt9yjR4lk0Phz
+!
+interface management
+ ip address 10.23.21.76 255.255.254.0
+ ip default-gateway 10.23.20.1
+!
+!
+!</codeblock>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-log_distribution_by_hashing_method" xml:lang="en-us">
+   <title>Log Distribution by Hashing Method</title>
+   <shortdesc>The log messages can also be forwarded to the external log servers based on hashing.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>server</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>config</keyword>
+        <keyword>hashing</keyword>
+        <keyword>collector</keyword>
+        <keyword>group</keyword>
+        <indexterm>server</indexterm>
+        <indexterm>ACOS</indexterm>
+        <indexterm>config</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>The log messages can also be forwarded to the external log servers based on hashing. It provides a consistent hashing framework where some logs that are to be sent to the same log server (For example, Session creation and session deletion for the same session or all logs from the same session or connection) are sent to the same external log server rather than randomly selecting the server through Round-Robin.</p>
+         <p>Use the following command to configure the hashing method in the collector group for distributing the logs:</p>
+         <codeblock xml:space="preserve">ACOS(config-collector-group:c1)#log-distribution hashing</codeblock>
+         <p>Though hashing is enabled, it is considered only when the generated log is in context within a connection. If not, it will fall back to the Round-Robin method because the hash is calculated based on the destination IP address on the connection. All the logs</p>
+         <p>generated from the connections with the same destination IP address are sent to the same external log servers.</p>
+         <p>The log’s hash, which is based on the destination IP address, matches the configured log servers and one server out of multiple configured servers is selected. If many log servers are contending for the same hash, then the source IP of the connection is used to break the discrepancy.</p>
+         <p>When there are any changes to the configured log servers (such as servers going down, coming up, adding, or deleting servers), the mapping of logs to the log servers is preserved on a best effort basis. For example, if the log L1 is sent to the log server s1 based on hashing, while the log server s1 goes down, the log L1 is sent to another log server s2. When the log server s1 is up, the log L1 and the similar logs (with hash L1) must be sent to s1 again.</p>
+         <p>When the logs servers are down or not usable or due for maintenance, you can perform one of the following:</p>
+         <p>l Remove the log server from the configuration without replacing the log server – logs are distributed among other log servers.</p>
+         <p>l Replace a log server with a new log server with the same IP address – logs sent to the old log server are sent to the new log server (Refer to the configuration below).</p>
+         <p>l Replace a log server with a new log server with the same name – logs sent to the old log server are sent to the new log server (Refer to the configuration below).</p>
+         <p>l Replace a log server with a new log server with a different name and IP address – Consistency is not maintained (logs sent to the old log server might not be sent to the new log server).</p>
+         <p>To provide consistent hashing with changes, use the following commands to configure the hashing method as either Name or IP tuple in the collector group:</p>
+         <p>l Name – Set the hashing method as Name when you always replace the server that is down with the same name but a different IP.</p>
+         <p>Use the following command to configure the hashing method as Name in the collector group for distributing the logs:</p>
+         <codeblock xml:space="preserve">ACOS(config-collector-group:c1)#server-distribution-hash name</codeblock>
+         <p>l IP tuple – Set the hashing method as an IP tuple if you want the log distribution to be consistent based on the log-server IP.</p>
+         <p>Use the following command to configure the hashing method as an IP tuple in the collector group for distributing the logs:</p>
+         <codeblock xml:space="preserve">ACOS(config-collector-group:c1)#server-distribution-hash ip-tuple</codeblock>
+         <note type="note">For an active template, you cannot change:</note>
+         <p>l log-distribution method from round-robin to hash or vice-versa.</p>
+         <p>l server-distribution-hash from name to IP-tuple or vice versa.</p>
+         <p>In the following example, hashing method is configured for distributing the logs:</p>
+         <codeblock xml:space="preserve">ACOS(config)#acos-events message-selector m1
+ACOS(config-msg-selector:m1)#rule 1
+ACOS(config-msg-selector:m1-rule:1)#message-id slb all
+ACOS(config-msg-selector:m1-rule:1)#exit
+ACOS(config-msg-selector:m1)#exit
+ACOS(config)#acos-events log-server l1 11.11.11.5
+ACOS(config)#port 514 udp
+ACOS(config)#acos-events collector-group c1 udp
+ACOS(config-collector-group:c1)#log-distribution hashing
+ACOS(config-collector-group:c1)#log-server l1 514
+ACOS(config-collector-group:c1)#exit
+ACOS(config)#acos-events collector-group c2 udp
+ACOS(config-collector-group:c2)#log-distribution hashing
+ACOS(config-collector-group:c2)#log-server l1 514
+ACOS(config-collector-group:c2)#exit
+ACOS(config)#acos-events template t1
+ACOS(config-template:t1)#message-selector m1
+ACOS(config-template:t1-selector:m1)#collector-group c1
+ACOS(config-template:t1-selector:m1-colle...)#collector-group c2
+ACOS(config-template:t1-selector:m1-colle...)#exit
+ACOS(config-template:t1-selector:m1)#exit
+ACOS(config-template:t1)#exit</codeblock></conbody>
+</concept>

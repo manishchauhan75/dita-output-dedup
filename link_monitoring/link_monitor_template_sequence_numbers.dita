@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-link_monitor_template_sequence_numbers" xml:lang="en-us">
+   <title>Link Monitor Template Sequence Numbers</title>
+   <shortdesc>Each monitor template can contain the following types of entries:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>entries</keyword>
+        <keyword>sequence</keyword>
+        <keyword>monitor</keyword>
+        <keyword>action</keyword>
+        <keyword>number</keyword>
+        <keyword>performed</keyword>
+        <indexterm>entries</indexterm>
+        <indexterm>sequence</indexterm>
+        <indexterm>monitor</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>Each monitor template can contain the following types of entries:</p>
+         <p>l Monitoring entries – A monitoring entry monitors for a specific event type (link up or link down) on a specific Ethernet data interface.</p>
+         <p>l Action entries – An action entry specifies the action to take when monitored events are detected.</p>
+         <p>When you configure an entry of either type, you must specify a sequence number, 1-</p>
+    <ol>
+    <li><p>The sequence numbers assigned to monitoring entries specify the order in which to check the monitored ports for the specified event type.</p>
+      <p>Likewise, the sequence number assigned to action entries specify the order in which to apply the actions.</p>
+               <p>The sequence number can be important in cases such as the following:</p>
+               <p>l The order in which link state changes take place can affect whether traffic loops occur.</p>
+               <p>l The template contains action entries that clear sessions and that disable or enable links. In this case, the sequence number controls whether the sessions are cleared before or after the link states are changed. Normally, it is recommended to clear the sessions first, before changing the link states.</p>
+               <p>The monitor with the lowest sequence number is performed first, then the monitor with the next lowest sequence number is performed, and so on. For example, monitor 1 is performed first, monitor 2 is performed second, and so on. Likewise, if the monitored events are detected, action 1 is performed first, then action 2, and so on.</p></li>
+    </ol></conbody>
+</concept>

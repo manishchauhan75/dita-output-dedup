@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-link_monitoring_actions" xml:lang="en-us">
+   <title>Link Monitoring Actions</title>
+   <shortdesc>You can configure the ACOS device to take one of the following actions when the</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>sessions</keyword>
+        <keyword>configure</keyword>
+        <keyword>clear</keyword>
+        <keyword>Link</keyword>
+        <keyword>Monitoring</keyword>
+        <keyword>Actions</keyword>
+        <indexterm>sessions</indexterm>
+        <indexterm>configure</indexterm>
+        <indexterm>clear</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>You can configure the ACOS device to take one of the following actions when the specified event type (link up or link down) is detected on a monitored Ethernet data interface:</p><ul>
+         <li>
+            <p>l Clear sessions</p>
+         </li>
+         <li>
+            <p>l Disable the link on one or more other interfaces</p>
+         </li>
+         <li>
+            <p>l Enable the link on one or more other interfaces</p>
+            <p>The clear session option removes sessions from the session table. You can configure the feature either to clear data sessions only, or to clear sessions of all types.</p>
+         </li>
+      </ul>
+  </context></taskbody>
+</task>

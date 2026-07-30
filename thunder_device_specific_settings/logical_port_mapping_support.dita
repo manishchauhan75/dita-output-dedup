@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-logical_port_mapping_support" xml:lang="en-us">
+   <title>Logical Port Mapping Support</title>
+   <shortdesc>The logical port mapping helps in redirecting the various communication request from multiple sources.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>logical</keyword>
+        <keyword>Logical</keyword>
+        <keyword>Port</keyword>
+        <keyword>Mapping</keyword>
+        <keyword>Support</keyword>
+        <keyword>mapping</keyword>
+        <indexterm>logical</indexterm>
+        <indexterm>Logical</indexterm>
+        <indexterm>Port</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>The logical port mapping helps in redirecting the various communication request from multiple sources.</p>
+      <p>For the reference, Broadcom SDK uses a configuration text file for logical ports management.</p>
+      <p>The following is a synopsis of its Syntax:</p>
+      <codeblock>portmap_logical_port.unit=physical_port:speed</codeblock>
+   </conbody>
+</concept>

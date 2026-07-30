@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-send_log_messages_by_email" xml:lang="en-us">
+   <title>Send Log Messages by Email</title>
+   <shortdesc>To configure the ACOS device to send log messages by email, use the following commands</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>email</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>server</keyword>
+        <keyword>messages</keyword>
+        <keyword>Send</keyword>
+        <keyword>Messages</keyword>
+        <indexterm>email</indexterm>
+        <indexterm>ACOS</indexterm>
+        <indexterm>server</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>To configure the ACOS device to send log messages by email, use the following commands to specify the email server and the email addresses:</p><codeblock>ACOS(config)# smtp 10.10.10.5
+ACOS(config)# logging syslog@myexamplecompany.com</codeblock><p>The smtp command specifies the mail server. By default, it uses port 25 to send email. You can customize this with the optional port parameter.</p><p>To send event messages to an external SNMP server, see <i>SNMP MIB Reference Guide</i>.</p>
+  </context></taskbody>
+</task>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-example" xml:lang="en-us">
+   <title>Example</title>
+   <shortdesc>The following command sets the ethernet ports 05 to 08 to their maximum speed of</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>speed</keyword>
+        <keyword>command</keyword>
+        <keyword>configuration</keyword>
+        <keyword>ports</keyword>
+        <keyword>Example</keyword>
+        <keyword>following</keyword>
+        <indexterm>speed</indexterm>
+        <indexterm>command</indexterm>
+        <indexterm>configuration</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>The following command sets the ethernet ports 05 to 08 to their maximum speed of 25Gbps.</p><codeblock>ACOS(config)#system forced-group-speed eth05_to_08 25G
+Please save your configuration and reload/reboot for the configuration to 
+take effect</codeblock><p>After executing this command, use <b>write memory</b> to save the configuration and and <b>reload</b> to apply the group speed configuration.</p><p>After restarting the system, you can use the <b>show interfaces brief</b> command to verify the speed of the configured ports.</p>
+  </context></taskbody>
+</task>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-link_monitor_template_logical_operators" xml:lang="en-us">
+   <title>Link Monitor Template Logical Operators</title>
+   <shortdesc>Each monitor template uses one of the following logical operators:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>logical</keyword>
+        <keyword>entries</keyword>
+        <keyword>monitor</keyword>
+        <keyword>template</keyword>
+        <keyword>actions</keyword>
+        <keyword>monitored</keyword>
+        <indexterm>logical</indexterm>
+        <indexterm>entries</indexterm>
+        <indexterm>monitor</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <ul>
+         <li>
+            <p>Each monitor template uses one of the following logical operators:</p>
+         </li>
+         <li>
+            <p>l<b>AND</b> – The actions are performed only if all the monitored events are detected. (This is the default).</p>
+         </li>
+         <li>
+            <p>l<b>OR</b> – The actions are performed if any of the monitored events is detected.</p>
+            <p>The logical operator applies only to monitor entries, not to action entries. For example, if the logical operator is OR, and at least one of the monitored events occurs, all the actions configured in the template are applied.</p>
+            <p>You can configure the entries in any order. In the configuration, the entries of each type are ordered based on sequence number.</p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

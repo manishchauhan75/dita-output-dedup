@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-simple_network_management_protocol_snmp" xml:lang="en-us">
+   <title>Simple Network Management Protocol (SNMP)</title>
+   <shortdesc>Simple Network Management Protocol or SNMP, is a commonly used protocol for managing and monitoring</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>SNMP</keyword>
+        <keyword>network</keyword>
+        <keyword>Simple</keyword>
+        <keyword>Network</keyword>
+        <keyword>Management</keyword>
+        <keyword>Protocol</keyword>
+        <indexterm>SNMP</indexterm>
+        <indexterm>network</indexterm>
+        <indexterm>Simple</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>Simple Network Management Protocol or SNMP, is a commonly used protocol for managing and monitoring network devices. It provides a standard way to collect network information, set configurations, and receive alerts about network devices. Thus, SNMP helps maintain network reliability and performance.</p><p>
+         <xref href="https://documentation.a10networks.com/ACOS/702x/ACOS_7.0.2/html/mib_Responsive_HTML5/Default.htm" scope="external" format="html">For more information on Simple Network Management Protocol, see SNMP MIB </xref>
+         <xref href="https://documentation.a10networks.com/ACOS/702x/ACOS_7.0.2/html/mib_Responsive_HTML5/Default.htm" scope="external" format="html">Reference.</xref>
+      </p>
+  </context></taskbody>
+</task>

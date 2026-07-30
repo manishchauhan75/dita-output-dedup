@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-log_into_cli" xml:lang="en-us">
+   <title>Log Into CLI</title>
+   <shortdesc>To log into the CLI using SSH:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>password</keyword>
+        <keyword>prompt</keyword>
+        <keyword>enter</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>device</keyword>
+        <keyword>default</keyword>
+        <indexterm>password</indexterm>
+        <indexterm>prompt</indexterm>
+        <indexterm>enter</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <note type="note">ACOS devices provide advanced features for securing management access to the device. This section assumes that only the basic security settings are in place.</note>
+         <p>To log into the CLI using SSH:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>On a PC connected to a network that can access the ACOS device’s management interface, open an SSH connection to the IP address of the management interface.</cmd>
+         </step>
+         <step>
+            <cmd>If it is the first time the SSH client has accessed the ACOS device, the SSH client displays a security warning. Read the warning carefully, then acknowledge the warning to complete the connection. (Press Enter.)</cmd>
+         </step>
+         <step>
+            <cmd>At the login as: prompt, enter the admin username.</cmd>
+         </step>
+         <step>
+            <cmd>At the Password: prompt, enter the admin password. A message is displayed to change the default password.</cmd>
+            <info>
+               <note type="note">The password is hidden for security.</note>
+            </info>
+         </step>
+         <step>
+            <cmd>At the Please enter your password: prompt, enter the new password.</cmd>
+         </step>
+         <step>
+            <cmd>At the Please re-enter your password: prompt, re-enter the new password for verification.</cmd>
+            <info>
+               <note type="note">You will only be prompted to change the default password when you log in for the first time on a new device or if the device is reset using the system-reset command. Starting with ACOS 6.0.0, any release that supports enforcing default password change will not prompt you to change the password again.The default password must not be set back as an admin password.</note>
+               <p>If the default password is changed successfully, the command prompt for the User EXEC level of the CLI appears:</p>
+               <codeblock>ACOS&gt;</codeblock>
+               <p>The User EXEC level allows you to enter a few basic commands, including some <b>show</b> commands as well as <b>ping</b> and <b>traceroute</b>. </p>
+               <note type="note">The “ACOS” in the CLI prompt represents the host name configured on the device; “ACOS” is the default host name used in all technical publications. The host name on your device may be different. The default host name on a system represents the system type; for example, on an A10 Thunder Series 5435 device, the default prompt is: TH5435&gt;.</note>
+            </info>
+         </step>
+         <step>
+            <cmd>7. To access the Privileged EXEC level of the CLI and allow access to all configuration levels, enter the <b>enable</b> command. </cmd>
+            <info>
+               <p>At the Password: prompt, enter the enable password. (This is not the same as the admin password, although it is possible to configure the same value for both passwords.</p>
+               <p>For more information on System Password Policy Complexity, see the <i>Management Access and Security Guide</i>.</p>
+               <p>If the enable password is correct, the command prompt for the Privileged EXEC level of the CLI appears:</p>
+               <codeblock>ACOS#</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>8. To access the global configuration level, enter the <b>configure</b> command. The following command prompt appears:</cmd>
+            <info>
+               <codeblock>ACOS(config)#</codeblock>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

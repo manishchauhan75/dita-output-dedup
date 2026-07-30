@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="power_on_auto_provisioning">
+  <title>Power On Auto Provisioning</title>
+  <topicref href="power_on_auto_provisioning/power_on_auto_provisioning.dita">
+    <topicref href="power_on_auto_provisioning/provisioning_process.dita">
+      <topicref href="power_on_auto_provisioning/feature_description.dita"/>
+    </topicref>
+    <topicref href="power_on_auto_provisioning/configure_poap.dita">
+      <topicref href="power_on_auto_provisioning/system_logs_and_error_messages.dita"/>
+    </topicref>
+  </topicref>
+</map>

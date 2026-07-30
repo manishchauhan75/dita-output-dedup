@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-route_mode_deployment_example" xml:lang="en-us">
+   <title>Route Mode Deployment Example</title>
+   <shortdesc>The following Figure 2 shows an example of an ACOS device deployed in route mode.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>ACOS</keyword>
+        <keyword>example</keyword>
+        <keyword>device</keyword>
+        <keyword>devices</keyword>
+        <keyword>gateway</keyword>
+        <keyword>default</keyword>
+        <indexterm>ACOS</indexterm>
+        <indexterm>example</indexterm>
+        <indexterm>device</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>
+         <xref href="route_mode_deployment_example.dita" scope="local">The following Figure 2 shows an example of an ACOS device deployed in route mode. </xref>
+      </p>
+      <note type="note">Route mode is also called “<b>gateway</b>” mode.</note>
+      <fig id="img-40e45195-005">
+         <title>Img P0018 004</title>
+         <image href="../assets/img_p0018_004.png" placement="break" width="442" height="134">
+            <alt>placeholder</alt>
+         </image>
+      </fig>
+      <p>In this example, the ACOS device has separate IP interfaces in different subnets on each of the interfaces connected to the network. The ACOS device can be configured with static IP routes and can be enabled to run OSPF and IS-IS. In this example, a static route is configured to be used as the default route through 10.10.10.1.</p>
+      <p>Although this example illustrates single physical links, you could use trunks as physical links. You also could use multiple VLANs. In this case, the IP addresses would be configured on Virtual Ethernet (VE) interfaces, one per VLAN, instead of being configured on individual Ethernet ports.</p>
+      <p>Since the ACOS device is a router in this deployment, downstream devices can use the ACOS device as their default gateway. For example, devices connected to Ethernet port 2 would use 192.168.3.100 as their default gateway, devices connected to port 3 would use 192.168.1.111 as their default gateway, and so on.</p>
+      <p>If multiple ACOS devices in a VRRP-A high availability configuration is used, the downstream devices will use a floating IP address shared by the two ACOS devices as their default gateway.</p>
+      <note type="note">For more information, see the <i>Configuring VRRP-A High Availability</i>guide.</note>
+   </conbody>
+</concept>

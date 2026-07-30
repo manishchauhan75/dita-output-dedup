@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-log_into_gui" xml:lang="en-us">
+   <title>Log Into GUI</title>
+   <shortdesc>Web access to the ACOS device is supported on the Web browsers listed in the</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>ACOS</keyword>
+        <keyword>device</keyword>
+        <keyword>Supported</keyword>
+        <keyword>placeholder</keyword>
+        <keyword>password</keyword>
+        <keyword>access</keyword>
+        <indexterm>ACOS</indexterm>
+        <indexterm>device</indexterm>
+        <indexterm>Supported</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>
+            <xref href="log_into_gui.dita" scope="local">Web access to the ACOS device is supported on the Web browsers listed in the Table </xref>
+            <xref href="log_into_gui.dita" scope="local">1. </xref>
+         </p>
+         <table id="tbl-30e72e05-002">
+            <tgroup cols="4">
+               <colspec colname="c1"/>
+               <colspec colname="c2"/>
+               <colspec colname="c3"/>
+               <colspec colname="c4"/>
+               <thead>
+                  <row>
+                     <entry>Browser</entry>
+                     <entry>Windows</entry>
+                     <entry>Linux</entry>
+                     <entry>MAC</entry>
+                  </row>
+               </thead>
+               <tbody>
+                  <row>
+                     <entry>Firefox 40.0.3 and higher</entry>
+                     <entry>Supported</entry>
+                     <entry>Supported</entry>
+                     <entry>N/A</entry>
+                  </row>
+               </tbody>
+            </tgroup>
+         </table>
+         <table id="tbl-c0ad97e1-003">
+            <tgroup cols="4">
+               <colspec colname="c1"/>
+               <colspec colname="c2"/>
+               <colspec colname="c3"/>
+               <colspec colname="c4"/>
+               <thead>
+                  <row>
+                     <entry>Browser</entry>
+                     <entry>Windows</entry>
+                     <entry>Linux</entry>
+                     <entry>MAC</entry>
+                  </row>
+               </thead>
+               <tbody>
+                  <row>
+                     <entry>Safari 3.0 and higher</entry>
+                     <entry>Not Supported</entry>
+                     <entry>N/A</entry>
+                     <entry>Supported</entry>
+                  </row>
+                  <row>
+                     <entry>Chrome 45.0.2454.93 and higher</entry>
+                     <entry>Supported</entry>
+                     <entry>Supported</entry>
+                     <entry>Supported</entry>
+                  </row>
+                  <row>
+                     <entry>Microsoft Edge 44.18362.387.0 and higher</entry>
+                     <entry>Supported</entry>
+                     <entry>N/A</entry>
+                     <entry>N/A</entry>
+                  </row>
+               </tbody>
+            </tgroup>
+         </table>
+         <p>A screen resolution of at least 1024x768 is recommended.</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Open a supported Web browser.</cmd>
+         </step>
+         <step>
+            <cmd>In the URL field, enter the IP address of the ACOS device’s management interface.</cmd>
+         </step>
+         <step>
+            <cmd>If the browser displays a certificate warning, select the option to continue to the server (the ACOS device).</cmd>
+            <info>
+               <note type="note">To prevent the certificate warning from appearing in the future, you <xref href="../basic_system_parameters/replace_web_certificate.dita" scope="local">can install a certificate signed by a Certificate Authority. For more information, see Replace Web Certificate.</xref>
+               </note>
+               <p>
+                  <xref href="log_into_gui.dita" scope="local">A log in page is displayed in the Figure 3. The name and appearance of the dialog </xref>depends on the browser you are using and the specific device which you are trying to access.</p>
+               <fig id="img-568dc576-007">
+                  <title>Img P0026 004</title>
+                  <image href="../assets/img_p0026_004.png" placement="break" width="819" height="314">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>4. Enter your admin username and password and click <b>Login</b>. </cmd>
+         </step>
+         <step>
+            <cmd>
+               <xref href="log_into_gui.dita" scope="local">The Change the Default Password page is displayed as shown in Figure 4.</xref>
+            </cmd>
+            <info>
+               <fig id="img-e725c805-008">
+                  <title>Img P0027 004</title>
+                  <image href="../assets/img_p0027_004.png" placement="break" width="575" height="335">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>
+               <xref href="default_passwordpolicy_complexity_criteria.dita" scope="local">Enter the new password as per the Default Password-Policy Complexity Criteria, </xref>re-enter the new password for verification, and click <b>OK</b>. </cmd>
+            <info>
+               <note type="note">You will only be prompted to change the default password when you log in for the first time on a new device or if the device is reset using the system-reset command. Starting with ACOS 6.0.0, any ACOS release that supports enforcing default password change will not prompt you to change the password again.The default password must not be set back as an admin password.</note>
+               <p>
+                  <xref href="log_into_gui.dita" scope="local">The Dashboard (As in the Figure 5) appears, showing at-a-glance information for </xref>your ACOS device.</p>
+               <p>You can access this page again at any time while using the GUI by selecting <b>Dashboard</b>.</p>
+               <note type="note">For a detailed information about this option and all other GUI screens, see the latest version of the <b>GUI Online Help</b>.</note>
+               <fig id="img-5291b42f-009">
+                  <title>Img P0028 004</title>
+                  <image href="../assets/img_p0028_004.png" placement="break" width="1887" height="653">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+               <note type="note">GUI management sessions are not automatically terminated when you close the browser window. The session remains in effect until it times out. To immediately terminate a GUI session, click the Sign Out icon in the menu bar.</note>
+            </info>
+         </step>
+         <step>
+            <cmd>
+               <xref href="log_into_gui.dita" scope="local">If the ACOS is a CPE device, the user will redirect to the CPE web page instead of the ACOS Dashboard (Figure 5).</xref>For more information about the CPE web page, see the latest version of the <b>GUI Online Help (System &gt; APP Template)</b>.</cmd>
+            <info>
+               <fig id="img-7d9be950-010">
+                  <title>Img P0029 004</title>
+                  <image href="../assets/img_p0029_004.png" placement="break" width="968" height="680">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

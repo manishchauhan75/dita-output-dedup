@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA 2.x Topic//EN" "topic.dtd">
+<topic id="id-perform_configuration_synchronization" xml:lang="en-us">
+   <title>Perform Configuration Synchronization</title>
+   <shortdesc>To synchronize the ACOS device configurations, use the steps described below.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Perform</keyword>
+        <keyword>Configuration</keyword>
+        <keyword>Synchronization</keyword>
+        <keyword>synchronize</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>device</keyword>
+        <indexterm>Perform</indexterm>
+        <indexterm>Configuration</indexterm>
+        <indexterm>Synchronization</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <body>
+      <p>To synchronize the ACOS device configurations, use the steps described below.</p>
+   </body>
+</topic>

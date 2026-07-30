@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-packet_sampling_rate" xml:lang="en-us">
+   <title>Packet Sampling Rate</title>
+   <shortdesc>This is a sampling method that is based on the number of incoming packets. This</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>packets</keyword>
+        <keyword>sampling</keyword>
+        <keyword>packet</keyword>
+        <keyword>sampled</keyword>
+        <keyword>interface</keyword>
+        <keyword>value</keyword>
+        <indexterm>packets</indexterm>
+        <indexterm>sampling</indexterm>
+        <indexterm>packet</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>This is a sampling method that is based on the number of incoming packets. This sampling rate value essentially means that one packet is sampled out of every N packets. When expressed as a ratio, the packet sampling rate looks like 1/N. You can enter a value for N (the denominator) ranging from 10–1000000 packets. By default, N is equal to 1000, meaning that one packet is sampled out of every 1000 packets arriving at that interface. This global configuration will apply to all interfaces where sFlow data is collected, unless a more granular value has been configured at the interface level.</p>
+      <p>Unlike the other time-based sampling method, which gathers counter statistics for an interface, this packet-volume sampling approach gathers data about specific packets arriving at an interface. Information is extracted from the first 128 bytes in the header of the sampled packet, beginning with the MAC header. Once ACOS has</p>
+      <p>sampled packets from a specified target interface, the information is collected and sent in an sFlow datagram to one or more sFlow collectors.</p>
+   </conbody>
+</concept>

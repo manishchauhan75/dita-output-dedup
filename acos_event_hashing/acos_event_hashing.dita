@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-acos_event_hashing" xml:lang="en-us">
+   <title>ACOS Event - Hashing</title>
+   <shortdesc>The following topic is covered:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>ACOS</keyword>
+        <keyword>Event</keyword>
+        <keyword>Hashing</keyword>
+        <keyword>following</keyword>
+        <keyword>topic</keyword>
+        <keyword>covered</keyword>
+        <indexterm>ACOS</indexterm>
+        <indexterm>Event</indexterm>
+        <indexterm>Hashing</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>The following topic is covered:</p>
+      <p>
+         <xref href="hashing_support_for_acos_event.dita" scope="local">Hashing Support for ACOS Event</xref>
+         <xref href="hashing_support_for_acos_event.dita" scope="local">163</xref>
+      </p>
+   </conbody>
+</concept>

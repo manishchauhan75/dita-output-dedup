@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-thunder_container_cthunder" xml:lang="en-us">
+   <title>Thunder Container (cThunder)</title>
+   <shortdesc>cThunder is a containerized ACOS image designed to be deployed using docker or Openshift on</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Thunder</keyword>
+        <keyword>Container</keyword>
+        <keyword>containerized</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>image</keyword>
+        <keyword>designed</keyword>
+        <indexterm>Thunder</indexterm>
+        <indexterm>Container</indexterm>
+        <indexterm>containerized</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>
+         <xref href="https://documentation.a10networks.com/docs/Install/Software/thunder-container-installation/" scope="external" format="html">cThunder is a containerized ACOS image designed to be deployed using docker or Openshift on a host operating system. For more information, see cThunder </xref>
+         <xref href="https://documentation.a10networks.com/docs/Install/Software/thunder-container-installation/" scope="external" format="html">Documentation.</xref>
+      </p>
+   </conbody>
+</concept>

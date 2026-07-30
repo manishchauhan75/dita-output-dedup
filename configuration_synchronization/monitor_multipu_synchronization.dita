@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-monitor_multipu_synchronization" xml:lang="en-us">
+   <title>Monitor Multi-PU Synchronization</title>
+   <shortdesc>In a multi-PU environment, Processing Unit 1 (PU1) acts as the primary PU and Processing</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>configuration</keyword>
+        <keyword>Processing</keyword>
+        <keyword>Unit</keyword>
+        <keyword>command</keyword>
+        <keyword>multi</keyword>
+        <keyword>Monitor</keyword>
+        <indexterm>configuration</indexterm>
+        <indexterm>Processing</indexterm>
+        <indexterm>Unit</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>In a multi-PU environment, Processing Unit 1 (PU1) acts as the primary PU and Processing Unit 2 (PU2) as the secondary PU. Any configuration changes on PU1 are automatically propagated to PU2.</p>
+      <p>To monitor the synchronization status of PU2 with PU1 periodically, you can use the system config-mgmt pu-sync-detection command. This command allows you to enable, disable, or set the interval for detecting the status of configuration synchronization between PU1 and PU2.</p>
+      <p>You can also view inconsistency in the configuration and associated warning message using the show log command.</p>
+      <note type="note">lThis command applies only to the multi-PU platform.</note>
+      <p>l By default, the detection is disabled. If enabled, it may affect the control place performance and CPU usage, especially if a large configuration is applied or too many partitions are configured.</p>
+   </conbody>
+</concept>

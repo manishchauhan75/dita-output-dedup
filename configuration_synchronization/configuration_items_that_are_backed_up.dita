@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-configuration_items_that_are_backed_up" xml:lang="en-us">
+   <title>Configuration Items that are Backed Up</title>
+   <shortdesc>Admin accounts and settings l AAA settings l ACLs l CGN l DDoS protection settings</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>settings</keyword>
+        <keyword>files</keyword>
+        <keyword>Configuration</keyword>
+        <keyword>Items</keyword>
+        <keyword>Backed</keyword>
+        <keyword>limiting</keyword>
+        <indexterm>settings</indexterm>
+        <indexterm>files</indexterm>
+        <indexterm>Configuration</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><table id="tbl-c85b7c97-011">
+         <tgroup cols="2">
+            <colspec colname="c1"/>
+            <colspec colname="c2"/>
+            <tbody>
+               <row>
+                  <entry>Admin accounts and settings l AAA settings l ACLs l CGN l DDoS protection settings l Floating IP addresses l FW l Health Monitors l IPsec l ICMP rate limiting l IP NAT configuration, including LSN and l DS-Lite IP limiting settings l PBSLB settings l</entry>
+                  <entry>SLB l RAM caching l DNS security and caching l FWLB l GSLB l Data Files: l o aFleX files o External health check files o SSL certificates, private-key files, and CRLs o Class-list files o Black/white-list files</entry>
+               </row>
+            </tbody>
+         </tgroup>
+      </table>
+<note type="note">The order of Firewall rule-set is not synced during the configuration synchronization. If you want to sync the order of Firewall rule-set, you must use the aVCS as an alternative.</note></conbody>
+</concept>

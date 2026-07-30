@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-view_storage_location_for_future_reboots_using_c" xml:lang="en-us">
+   <title>View Storage Location for Future Reboots Using CLI</title>
+   <shortdesc>Use the show bootimage command to view the storage location for future reboots.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>bootimage</keyword>
+        <keyword>storage</keyword>
+        <keyword>View</keyword>
+        <keyword>Storage</keyword>
+        <keyword>Location</keyword>
+        <keyword>Future</keyword>
+        <indexterm>bootimage</indexterm>
+        <indexterm>storage</indexterm>
+        <indexterm>View</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>Use the <b>show bootimage</b> command to view the storage location for future reboots.</p>
+         <p>In the following example, the ACOS device is configured to boot from the primary storage area on the SSD or disk:</p>
+         <codeblock>ACOS# show bootimage
+(* = Default)
+                          Version
+-----------------------------------------------
+Hard Disk primary         6.0.7.78 (*)
+Hard Disk secondary       5.2.1-p5.114</codeblock></conbody>
+</concept>

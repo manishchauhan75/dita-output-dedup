@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-create_and_apply_tcpproxy_template_to_vip" xml:lang="en-us">
+   <title>Create and Apply TCP-proxy Template to VIP</title>
+   <shortdesc>To create a TCP-proxy template and apply it to a VIP, use the following commands:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>proxy</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>config</keyword>
+        <keyword>template</keyword>
+        <keyword>Create</keyword>
+        <keyword>Apply</keyword>
+        <indexterm>proxy</indexterm>
+        <indexterm>ACOS</indexterm>
+        <indexterm>config</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>To create a TCP-proxy template and apply it to a VIP, use the following commands:</p><codeblock>ACOS(config)# slb template tcp-proxy mss-size
+ACOS(config-tcp proxy)# mss 1460
+ACOS(config)# slb virtual-server vs1
+ACOS(config-slb vserver)# port 80 tcp
+ACOS(config-slb vserver-vport)# template tcp-proxy mss-size</codeblock>
+  </context></taskbody>
+</task>

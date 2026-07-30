@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="basic_system_parameters">
+  <title>Basic System Parameters</title>
+  <topicref href="basic_system_parameters/basic_system_parameters.dita">
+    <topicref href="basic_system_parameters/set_system_time_and_date.dita">
+      <topicref href="basic_system_parameters/set_the_clock.dita">
+        <topicref href="basic_system_parameters/configure_using_gui-2.dita"/>
+        <topicref href="basic_system_parameters/navigate_to_system_settings_time.dita"/>
+        <topicref href="basic_system_parameters/configure_using_cli-2.dita"/>
+      </topicref>
+      <topicref href="basic_system_parameters/setting_the_ntp_interface.dita"/>
+      <topicref href="basic_system_parameters/setting_the_ntp_server.dita">
+        <topicref href="basic_system_parameters/configure_using_gui-3.dita"/>
+        <topicref href="basic_system_parameters/navigate_to_system_settings_time-1.dita"/>
+        <topicref href="basic_system_parameters/configure_using_cli-3.dita"/>
+      </topicref>
+      <topicref href="basic_system_parameters/setting_the_ntp_server_authentication.dita">
+        <topicref href="basic_system_parameters/configure_ntp_server_authentication.dita"/>
+        <topicref href="basic_system_parameters/configure_using_gui-4.dita"/>
+        <topicref href="basic_system_parameters/navigate_to_system_settings_time-2.dita"/>
+        <topicref href="basic_system_parameters/configure_using_cli-4.dita"/>
+      </topicref>
+    </topicref>
+    <topicref href="basic_system_parameters/set_hostname_and_dns_parameters.dita">
+      <topicref href="basic_system_parameters/configure_using_gui-5.dita">
+        <topicref href="basic_system_parameters/navigate_to_system_settings_dns.dita"/>
+      </topicref>
+      <topicref href="basic_system_parameters/configure_using_cli-5.dita"/>
+    </topicref>
+    <topicref href="basic_system_parameters/set_up_cli_banners.dita">
+      <topicref href="basic_system_parameters/configure_using_gui-6.dita">
+        <topicref href="basic_system_parameters/navigate_to_system_settings_terminal.dita"/>
+      </topicref>
+      <topicref href="basic_system_parameters/configure_using_cli-6.dita"/>
+    </topicref>
+    <topicref href="basic_system_parameters/replace_web_certificate.dita">
+      <topicref href="basic_system_parameters/configure_using_gui-7.dita">
+        <topicref href="basic_system_parameters/select_config_mode_system_settings_web_certifica.dita"/>
+      </topicref>
+      <topicref href="basic_system_parameters/configure_using_cli-7.dita"/>
+    </topicref>
+    <topicref href="basic_system_parameters/increased_io_buffer_support.dita"/>
+    <topicref href="basic_system_parameters/single_management_interface.dita">
+      <topicref href="basic_system_parameters/configure_using_cli-8.dita"/>
+      <topicref href="basic_system_parameters/configure_using_gui-8.dita">
+        <topicref href="basic_system_parameters/navigate_to_network_interfaces_management.dita"/>
+      </topicref>
+    </topicref>
+    <topicref href="basic_system_parameters/disable_deletion_of_referenced_objects_using_cli.dita">
+      <topicref href="basic_system_parameters/disable_deletion_using_cli.dita"/>
+    </topicref>
+  </topicref>
+</map>

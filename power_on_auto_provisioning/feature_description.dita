@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-feature_description" xml:lang="en-us">
+   <title>Feature Description</title>
+   <shortdesc>POAP features and the use cases are as follows:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>POAP</keyword>
+        <keyword>devices</keyword>
+        <keyword>customer</keyword>
+        <keyword>DHCP</keyword>
+        <keyword>server</keyword>
+        <keyword>power</keyword>
+        <indexterm>POAP</indexterm>
+        <indexterm>devices</indexterm>
+        <indexterm>customer</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>POAP features and the use cases are as follows:</p>
+      <ol>
+         <li>POAP is enabled at power on by default</li>
+      </ol>
+      <p>The customer orders 10 new devices and wants to install them in remote facilities. The customer doesn't have staff at the facility and is relying on the “smart-hands” service. Configuring POAP and power on enables the customer to have the smart-hands rack and connect the box.</p>
+      <ol>
+         <li>Capability for referencing configuration and image files by name</li>
+      </ol>
+      <p>Customer has a pair of FTA devices and a pair of FTA3 devices. Each device requires a new “poap_startup” script and at least one upgrade image “swap”. On the other hand, if devices can POAP and request specific startup scripts and upgrade images based on a unique device ID (such as a serial number), then all files can be prepared (built or linked) in advance allowing all devices to POAP simultaneously.</p>
+      <ol>
+         <li>Verbose console logging</li>
+      </ol>
+      <p>Dropbox is changing their workflow to use significantly more automatic provisioning. Part of the auto-provisioning is automated inspection of the onlining of new devices to determine success or failure of provisioning. Dropbox is currently using a monitoring process that inspects mirrored console output</p>
+      <ul>
+         <li>
+            <p>and determines success status. The console output is used as a success or a failure flag.</p>
+         </li>
+      </ul>
+      <ol>
+         <li>DHCP client functionality from all interfaces at power on</li>
+      </ol>
+      <p>The customer does not want to pay for design with a separate management network. The customer also wants to use POAP which requires DHCP. Customer may not know the ports that gets connected to the network in advance. Therefore, POAP can act as a DHCP client on all the interfaces.</p>
+      <ol>
+         <li>Multiple file transfer protocol support</li>
+      </ol>
+      <p>Devices in several remote Data Centers need to be POAP provisioned from a server located at a central location (i.e. HQ) potentially traversing firewalls. TFTP would be non-trivial to make work in this setting.</p>
+      <p>Use of this feature requires a DHCP server and a TFTP server that has been pre- configured with the proper ACOS software image and config file. The ACOS device must have access to the management port on a DHCP server and access to the TFTP server.</p>
+   </conbody>
+</concept>

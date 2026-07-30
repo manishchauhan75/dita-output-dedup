@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-set_control_plane_security" xml:lang="en-us">
+   <title>Set Control Plane Security</title>
+   <shortdesc>ACOS supports the system-level configurations to improve the control plane security. These are applied to</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>ICMP</keyword>
+        <keyword>control</keyword>
+        <keyword>plane</keyword>
+        <keyword>Control</keyword>
+        <keyword>supports</keyword>
+        <keyword>security</keyword>
+        <indexterm>ICMP</indexterm>
+        <indexterm>control</indexterm>
+        <indexterm>plane</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>ACOS supports the system-level configurations to improve the control plane security. These are applied to all control plane packets, and it is not partition specific.</p>
+      <ul>
+         <li>
+            <p>The following security features are supported:</p>
+         </li>
+         <li>
+            <p>l<b>Broadcast Ping Protection</b> - Prevents replies to ICMP echo requests sent to broadcast addresses.</p>
+         </li>
+         <li>
+            <p>l<b>ICMP Redirect Control</b> - Disables sending ICMP redirects messages to prevent traffic hijacking.</p>
+            <p>l<b>Reverse Path Filtering (RPF)</b> - Enables verifying that the source IP address of an incoming packet is reachable through the same interface on which the packet was received. This supports both IPv4 and IPv6, helping to prevent IP spoofing. The drop counters are maintained for both IPv4 and IPv6.</p>
+         </li>
+         <li>
+            <p>l<b>ICMP Unreachable Filtering</b> - Drops ICMP unreachable messages.</p>
+         </li>
+         <li>
+            <p>l<b>ACL Filter Support</b> - Extends ACL support for filtering specific ICMP types on management interfaces.</p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-navigate_to_system_settings_time" xml:lang="en-us">
+   <title>Navigate to System &gt; Settings &gt; Time .</title>
+   <shortdesc>l Set the date and time. Click in the Date/Time field to select the date</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Time</keyword>
+        <keyword>Click</keyword>
+        <keyword>select</keyword>
+        <keyword>timezone</keyword>
+        <keyword>daylight</keyword>
+        <keyword>savings</keyword>
+        <indexterm>Time</indexterm>
+        <indexterm>Click</indexterm>
+        <indexterm>select</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>In the Clock section, you can:</cmd>
+            <info>
+               <p>l Set the date and time. Click in the Date/Time field to select the date from the pop-up calendar.</p>
+               <p>l Set the timezone.</p>
+               <p>l Select whether or not you want to enable or disable daylight savings time.</p>
+               <note type="note">When you change the ACOS timezone, the statistical database is cleared. This database contains general system statistics (performance, CPU, memory, and disk utilization) and SLB statistics.</note>
+               <p>By default, daylight savings is enabled on the ACOS device. The ACOS device automatically adjusts the time for Daylight Savings Time based on the timezone you select. The UTC time standard does not observe daylight savings time.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>3. Click <b>OK</b> to save your changes. </cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

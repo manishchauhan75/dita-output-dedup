@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="back_up_system_information">
+  <title>Back Up System Information</title>
+  <topicref href="back_up_system_information/back_up_system_information.dita">
+    <topicref href="back_up_system_information/overview_of_system_backup.dita">
+      <topicref href="back_up_system_information/back_up_using_gui.dita">
+        <topicref href="back_up_system_information/navigate_to_system_maintenance.dita"/>
+      </topicref>
+      <topicref href="back_up_system_information/back_up_using_cli.dita"/>
+      <topicref href="back_up_system_information/restore_from_backup.dita">
+        <topicref href="back_up_system_information/system_memory.dita"/>
+        <topicref href="back_up_system_information/fta_versus_nonfta.dita"/>
+        <topicref href="back_up_system_information/l3v_partitions.dita"/>
+        <topicref href="back_up_system_information/port_splitting.dita"/>
+        <topicref href="back_up_system_information/port_mapping.dita"/>
+      </topicref>
+    </topicref>
+    <topicref href="back_up_system_information/save_multiple_configuration_files_locally.dita">
+      <topicref href="back_up_system_information/understanding_configuration_profiles.dita"/>
+      <topicref href="back_up_system_information/save_configurations_using_cli.dita"/>
+      <topicref href="back_up_system_information/view_configurations_using_cli.dita"/>
+      <topicref href="back_up_system_information/copy_configurations_using_cli.dita"/>
+      <topicref href="back_up_system_information/compare_configurations_using_cli.dita"/>
+      <topicref href="back_up_system_information/link_configuration_profiles_using_cli.dita"/>
+      <topicref href="back_up_system_information/delete_profile_using_cli.dita"/>
+      <topicref href="back_up_system_information/cli_example_of_configuration_profile_management.dita"/>
+    </topicref>
+  </topicref>
+</map>

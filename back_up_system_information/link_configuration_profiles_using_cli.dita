@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-link_configuration_profiles_using_cli" xml:lang="en-us">
+   <title>Link Configuration Profiles Using CLI</title>
+   <shortdesc>Use the link command to link configuration profiles. By default, “startup-config” is linked to “default”,</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>profile</keyword>
+        <keyword>configuration</keyword>
+        <keyword>config</keyword>
+        <keyword>startup</keyword>
+        <keyword>stored</keyword>
+        <keyword>image</keyword>
+        <indexterm>profile</indexterm>
+        <indexterm>configuration</indexterm>
+        <indexterm>config</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>Use the <b>link</b> command to link configuration profiles. By default, “startup-config” is linked to “default”, which means the configuration profile stored in the image area from which the ACOS device most recently rebooted.</p>
+<p>This command enables you to easily test new configurations without replacing the configuration stored in the image area. For example, the following command links the startup-config to a new profile called as the <b>test_profile</b>:</p>
+<codeblock xml:space="preserve">ACOS(config)# link startup-config test-profile primary</codeblock>
+<p>You can specify the <b>primary</b> or <b>secondary</b> option to indicate an image area; if you omit this option, the image area last used to boot is selected.</p>
+<p>The profile you link to must be stored on the boot device you select. For example, if you use the default boot device selection (hard disk), the profile you link to must be stored on the hard disk. (To display the profiles stored on the boot devices, use the <b>show startup-config all</b> command.)</p>
+<p>After you link “startup-config” to a different configuration profile, configuration management commands that affect “startup-config” affect the linked profile instead of affecting the configuration stored in the image area. For example, if you enter the <b>write memory</b> command without specifying a profile name, the command saves the running-config to the linked profile instead of saving it to the configuration stored in the image area.</p>
+<p>Likewise, the next time the ACOS device is rebooted, the linked configuration profile is loaded instead of the configuration that is in the image area.</p>
+<ul>
+            <li>
+               <p>To relink “startup-config” to the configuration profile stored in the image area, use the default option:</p>
+            </li>
+         </ul>
+<codeblock xml:space="preserve">ACOS(config)# link startup-config default</codeblock></conbody>
+</concept>

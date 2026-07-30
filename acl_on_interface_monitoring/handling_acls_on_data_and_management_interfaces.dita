@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-handling_acls_on_data_and_management_interfaces" xml:lang="en-us">
+   <title>Handling ACLs on Data and Management Interfaces</title>
+   <shortdesc>ACLs applied on data and management interfaces support logging and hit count. The logs can</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>ACLs</keyword>
+        <keyword>count</keyword>
+        <keyword>viewed</keyword>
+        <keyword>using</keyword>
+        <keyword>command</keyword>
+        <keyword>Handling</keyword>
+        <indexterm>ACLs</indexterm>
+        <indexterm>count</indexterm>
+        <indexterm>viewed</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>ACLs applied on data and management interfaces support logging and hit count. The logs can be viewed using the show log command and the hit count can be viewed using the show access-list command. For more information, see <i>Command Line </i>
+         <i>Interface Reference</i>.</p>
+   </conbody>
+</concept>

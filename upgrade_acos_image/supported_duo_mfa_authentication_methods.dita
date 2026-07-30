@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-supported_duo_mfa_authentication_methods" xml:lang="en-us">
+   <title>Supported Duo MFA Authentication Methods</title>
+   <shortdesc>Duo MFA provides three authentication methods for SCP-based ACOS upgrades:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>authentication</keyword>
+        <keyword>methods</keyword>
+        <keyword>Supported</keyword>
+        <keyword>Authentication</keyword>
+        <keyword>Methods</keyword>
+        <keyword>provides</keyword>
+        <indexterm>authentication</indexterm>
+        <indexterm>methods</indexterm>
+        <indexterm>Supported</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>Duo MFA provides three authentication methods for SCP-based ACOS upgrades:</p>
+      <p>l Direct Passcode: A 6-digit passcode is generated in the Duo mobile app.</p>
+      <p>l Duo Push Notification: A push notification is sent to the Duo mobile app for approval.</p>
+      <p>l SMS Passcode: A passcode is sent to the registered phone number via SMS.</p>
+      <note type="note">Some authentication methods may not be available depending on the Duo configuration of the remote server.</note>
+   </conbody>
+</concept>

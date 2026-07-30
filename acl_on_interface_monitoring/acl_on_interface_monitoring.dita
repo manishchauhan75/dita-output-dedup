@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-acl_on_interface_monitoring" xml:lang="en-us">
+   <title>ACL on Interface Monitoring</title>
+   <shortdesc>Access Control Lists (ACLs) are used to permit or deny incoming traffic on interfaces. They</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>management</keyword>
+        <keyword>interfaces</keyword>
+        <keyword>permit</keyword>
+        <keyword>Interface</keyword>
+        <keyword>Monitoring</keyword>
+        <keyword>Access</keyword>
+        <indexterm>management</indexterm>
+        <indexterm>interfaces</indexterm>
+        <indexterm>permit</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>Access Control Lists (ACLs) are used to permit or deny incoming traffic on interfaces. They can be applied to both data and management interfaces. ACL provides visibility through the following capabilities:</p>
+      <ul>
+         <li>
+            <p>l Logging – Logs are generated whenever an ACL is hit.</p>
+         </li>
+         <li>
+            <p>l Hit count – Tracks the number of times an ACL rule (permit or deny) is hit.</p>
+         </li>
+         <li>
+            <p>The management hit count is displayed only when:</p>
+         </li>
+         <li>
+            <p>l The ACL is bound to the management interface.</p>
+         </li>
+         <li>
+            <p>l The enable-management command is used to bind the ACL to the management interface.</p>
+         </li>
+      </ul>
+      <note type="note">lEthernet information is only retrieved from the enable-managementservice and not from the access-list.</note>
+      <p>l For access-list configurations, only the eq operator is supported for IP ports. Currently, operators such as lt or gt are not supported and will be ignored.</p>
+   </conbody>
+</concept>

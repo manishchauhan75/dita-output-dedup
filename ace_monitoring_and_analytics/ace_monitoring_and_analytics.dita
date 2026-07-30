@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA 2.x Reference//EN" "reference.dtd">
+<reference id="id-ace_monitoring_and_analytics" xml:lang="en-us">
+   <title>ACE Monitoring and Analytics</title>
+   <shortdesc>The ACE (Analytics Computing Engine) implements visibility and analytics as a base ACOS function. ACE</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Monitoring</keyword>
+        <keyword>Analytics</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>Visibility</keyword>
+        <keyword>traffic</keyword>
+        <keyword>Computing</keyword>
+        <indexterm>Monitoring</indexterm>
+        <indexterm>Analytics</indexterm>
+        <indexterm>ACOS</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <refbody>    <section>
+      <p>The ACE (Analytics Computing Engine) implements visibility and analytics as a base ACOS function. ACE collects data from counter library metrics per connection for statistical analysis.</p>
+      <p>Visibility of anomalies like traffic spikes and traffic failures, provides some guidance on seasonality of traffic to help the user with resource assignment.</p>
+      <ul>
+         <li>
+            <p>The following topics are covered:</p>
+         </li>
+         <li>
+            <p>
+               <xref href="ace_monitoring_and_show_command_options.dita" scope="local">ACE Monitoring and Show Command Options</xref>
+               <xref href="ace_monitoring_and_show_command_options.dita" scope="local">177</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="notification_templates.dita" scope="local">Notification Templates</xref>
+               <xref href="notification_templates.dita" scope="local">179</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="configure_visibility_on_acos.dita" scope="local">Configure Visibility on ACOS</xref>
+               <xref href="configure_visibility_on_acos.dita" scope="local">183</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="visibility_and_analytics_monitoring.dita" scope="local">Visibility and Analytics Monitoring</xref>
+               <xref href="visibility_and_analytics_monitoring.dita" scope="local">184</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="secondary_monitoring_on_acos.dita" scope="local">Secondary Monitoring on ACOS</xref>
+               <xref href="secondary_monitoring_on_acos.dita" scope="local">186</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="session_indexing.dita" scope="local">Session Indexing</xref>
+               <xref href="session_indexing.dita" scope="local">187</xref>
+            </p>
+         </li>
+      </ul>
+    </section></refbody>
+</reference>

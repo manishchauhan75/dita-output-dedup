@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-fta_versus_nonfta" xml:lang="en-us">
+   <title>FTA versus Non-FTA</title>
+   <shortdesc>If you are restoring from an FTA device to a non-FTA device, for example, some</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>device</keyword>
+        <keyword>restore</keyword>
+        <keyword>versus</keyword>
+        <keyword>restoring</keyword>
+        <keyword>example</keyword>
+        <keyword>commands</keyword>
+        <indexterm>device</indexterm>
+        <indexterm>restore</indexterm>
+        <indexterm>versus</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>If you are restoring from an FTA device to a non-FTA device, for example, some commands may not be available after the restore operation. This command is lost and cannot be restored.</p>
+   </conbody>
+</concept>

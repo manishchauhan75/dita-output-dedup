@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-limitations" xml:lang="en-us">
+   <title>Limitations</title>
+   <shortdesc>l An upgrade or downgrade is supported only when all of the following conditions are</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>ACOS</keyword>
+        <keyword>upgrade</keyword>
+        <keyword>downgrade</keyword>
+        <keyword>supported</keyword>
+        <keyword>Limitations</keyword>
+        <keyword>following</keyword>
+        <indexterm>ACOS</indexterm>
+        <indexterm>upgrade</indexterm>
+        <indexterm>downgrade</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>l An upgrade or downgrade is supported only when all of the following conditions are met:</p>
+      <ul>
+         <li>The target ACOS version supports the Disk Encryption feature.</li>
+         <li>Both the primary and secondary ACOS boot images support Disk Encryption.</li>
+      </ul>
+      <p>l When disk encryption is enabled, upgrade and downgrade operations are supported only between ACOS 6.0.x and ACOS 7.0.x releases.</p>
+   </conbody>
+</concept>

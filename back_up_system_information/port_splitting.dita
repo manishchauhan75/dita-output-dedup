@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-port_splitting" xml:lang="en-us">
+   <title>Port Splitting</title>
+   <shortdesc>If you are restoring between devices with various 40 GB port splitting configurations, see the</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Port</keyword>
+        <keyword>splitting</keyword>
+        <keyword>perform</keyword>
+        <keyword>enabled</keyword>
+        <keyword>Device</keyword>
+        <keyword>disabled</keyword>
+        <indexterm>Port</indexterm>
+        <indexterm>splitting</indexterm>
+        <indexterm>perform</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>
+            <xref href="port_splitting.dita" scope="local">If you are restoring between devices with various 40 GB port splitting configurations, see the following Table 3 for more information. </xref>
+         </p><table id="tbl-21589d4d-014">
+         <tgroup cols="3">
+            <colspec colname="c1"/>
+            <colspec colname="c2"/>
+            <colspec colname="c3"/>
+            <tbody>
+               <row>
+                  <entry>Backup Device</entry>
+                  <entry>Current Device</entry>
+                  <entry>Behavior During the Restore Operation</entry>
+               </row>
+               <row>
+                  <entry>Port splitting disabled.</entry>
+                  <entry>Port splitting disabled.</entry>
+                  <entry>Allow user to perform port mapping (See Port Mapping.)</entry>
+               </row>
+               <row>
+                  <entry>Port splitting enabled.</entry>
+                  <entry>Port splitting enabled.</entry>
+                  <entry>Allow user to perform port mapping (See Port Mapping.)</entry>
+               </row>
+               <row>
+                  <entry>Port splitting enabled.</entry>
+                  <entry>Port splitting disabled.</entry>
+                  <entry>Ask the user if they want to perform port</entry>
+               </row>
+            </tbody>
+         </tgroup>
+      </table><table id="tbl-3bfe7d48-015">
+         <tgroup cols="3">
+            <colspec colname="c1"/>
+            <colspec colname="c2"/>
+            <colspec colname="c3"/>
+            <tbody>
+               <row>
+                  <entry>Backup Device</entry>
+                  <entry>Current Device</entry>
+                  <entry>Behavior During the Restore Operation</entry>
+               </row>
+               <row>
+                  <entry/>
+                  <entry/>
+                  <entry>mapping. If yes, enable port splitting, reboot the device, then perform the restore operation again, where port mapping will be enabled.</entry>
+               </row>
+               <row>
+                  <entry>Port splitting disabled.</entry>
+                  <entry>Port splitting enabled.</entry>
+                  <entry>Exit the restore operation. The user will have to perform a system-reset or disable port splitting, reboot the system, and then perform the restore operation again.</entry>
+               </row>
+            </tbody>
+         </tgroup>
+      </table>
+  </context></taskbody>
+</task>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_sflow_data_collection" xml:lang="en-us">
+   <title>Configure sFlow Data Collection</title>
+   <shortdesc>The following list summarizes the high-level steps involved in configuring the sFlow data collection feature</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Flow</keyword>
+        <keyword>Configure</keyword>
+        <keyword>Data</keyword>
+        <keyword>Collection</keyword>
+        <keyword>following</keyword>
+        <keyword>summarizes</keyword>
+        <indexterm>Flow</indexterm>
+        <indexterm>Configure</indexterm>
+        <indexterm>Data</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>The following list summarizes the high-level steps involved in configuring the sFlow data collection feature on an ACOS device:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Specify the sFlow collector where data will be exported.</cmd>
+         </step>
+         <step>
+            <cmd>(Optional) Enable use of the management interface’s IP as the source address for outbound sFlow packets. This may be beneficial for filtering at the collector or to maintain consistency in the source address of the sFlow packets.</cmd>
+         </step>
+         <step>
+            <cmd>Specify the individual Ethernet data interfaces that will be sampled.</cmd>
+         </step>
+         <step>
+            <cmd>(Optional) Change the default data sampling rate or polling interval.</cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="system_configuration_and_administration">
+  <title>System_Configuration_and_Administration</title>
+  <topicref href="system_overview.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>System Overview</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="common_setup_tasks.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Common Setup Tasks</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="log_in.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Log In</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="upgrade_acos_image.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Upgrade ACOS Image</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="basic_system_parameters.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Basic System Parameters</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="system_security_settings.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>System Security Settings</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="thunder_device_specific_settings.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Thunder Device Specific Settings</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="configuration_management.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Configuration Management</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="configuration_synchronization.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Configuration Synchronization</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="back_up_system_information.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Back Up System Information</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="source_interface_for_management_traffic.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Source Interface for Management Traffic</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="dynamic_and_block_configuration.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Dynamic and Block Configuration</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="boot_options.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Boot Options</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="power_on_auto_provisioning.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Power On Auto Provisioning</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="failsafe_automatic_recovery.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Fail-Safe Automatic Recovery</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="jumbo_frames_on_acos_devices.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Jumbo Frames on ACOS Devices</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="monitoring_and_reporting_tools.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Monitoring and Reporting Tools</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="system_log_messages.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>System Log Messages</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="acos_event_hashing.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>ACOS Event - Hashing</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="emailing_log_messages.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Emailing Log Messages</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="link_monitoring.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Link Monitoring</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="ace_monitoring_and_analytics.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>ACE Monitoring and Analytics</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="multiple_portmonitoring_mirror_ports.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Multiple Port-Monitoring Mirror Ports</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="sflow.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>sFlow</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="call_home.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Call Home</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="simple_network_management_protocol_snmp.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Simple Network Management Protocol (SNMP)</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="acl_on_interface_monitoring.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>ACL on Interface Monitoring</navtitle>
+    </topicmeta>
+  </topicref>
+  <topicref href="glossary.ditamap" format="ditamap">
+    <topicmeta>
+      <navtitle>Glossary</navtitle>
+    </topicmeta>
+  </topicref>
+</map>

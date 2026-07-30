@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-option_2_authenticate_using_sms_passcode" xml:lang="en-us">
+   <title>Option 2: Authenticate Using SMS Passcode</title>
+   <shortdesc>A one-time passcode via SMS is sent on your registered mobile number.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Passcode</keyword>
+        <keyword>passcode</keyword>
+        <keyword>option</keyword>
+        <keyword>Option</keyword>
+        <keyword>Authenticate</keyword>
+        <keyword>Using</keyword>
+        <indexterm>Passcode</indexterm>
+        <indexterm>passcode</indexterm>
+        <indexterm>option</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>Select option 2.</cmd>
+            <info>
+               <codeblock> Passcode or option (1-2): 2</codeblock>
+               <p>A one-time passcode via SMS is sent on your registered mobile number.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Enter the received passcode when prompted again.</cmd>
+            <info>
+               <codeblock>Duo two-factor login for root
+ Enter a passcode or select one of the following options:
+ 1. Duo Push to iOS
+ 2. SMS passcodes to XXX-XXX-6097 (next code starts with: 1)
+ Passcode or option (1-2): 656155</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>Once the authentication is successful, ACOS proceeds with the upgrade.</cmd>
+            <info>
+               <codeblock>Authentication successful!
+.................
+Done (0 minutes 27 seconds)
+Decrypting upgrade package...</codeblock>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

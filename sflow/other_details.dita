@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-other_details" xml:lang="en-us">
+   <title>Other Details</title>
+   <shortdesc>l These sFlow snippets are configured on a per-partition basis. If they are not already</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>partition</keyword>
+        <keyword>configured</keyword>
+        <keyword>Flow</keyword>
+        <keyword>snippets</keyword>
+        <keyword>automatically</keyword>
+        <keyword>Other</keyword>
+        <indexterm>partition</indexterm>
+        <indexterm>configured</indexterm>
+        <indexterm>Flow</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>l These sFlow snippets are configured on a per-partition basis. If they are not already present, they will be automatically configured each time a user logs into the GUI and switches to that partition.</p>
+      <p>l If these sFlow config snippets are manually removed, they will be automatically added the next time a user logs into the GUI.</p>
+      <p>l The reason that the shared partition has one more command than the L3V is that the additional command “sflow setting local-collection” is only supported in the shared partition by design.</p>
+   </conbody>
+</concept>

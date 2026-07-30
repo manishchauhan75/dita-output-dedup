@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-navigate_to_system_settings_terminal" xml:lang="en-us">
+   <title>Navigate to System &gt; Settings &gt; Terminal .</title>
+   <shortdesc>lConfigure the Login banner.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Terminal</keyword>
+        <keyword>Configure</keyword>
+        <keyword>banner</keyword>
+        <keyword>Navigate</keyword>
+        <keyword>System</keyword>
+        <keyword>Settings</keyword>
+        <indexterm>Terminal</indexterm>
+        <indexterm>Configure</indexterm>
+        <indexterm>banner</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>On the Terminal page:</cmd>
+            <info>
+               <p>lConfigure the <b>Login</b> banner.</p>
+               <p>lConfigure the <b>EXEC</b> banner.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>3. Click <b>OK</b> to save your changes. </cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

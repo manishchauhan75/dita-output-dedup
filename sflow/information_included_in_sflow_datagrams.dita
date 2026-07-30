@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-information_included_in_sflow_datagrams" xml:lang="en-us">
+   <title>Information Included in sFlow Datagrams</title>
+   <shortdesc>The following information is included in sFlow datagrams:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Flow</keyword>
+        <keyword>information</keyword>
+        <keyword>Information</keyword>
+        <keyword>included</keyword>
+        <keyword>following</keyword>
+        <keyword>datagrams</keyword>
+        <indexterm>Flow</indexterm>
+        <indexterm>information</indexterm>
+        <indexterm>Information</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <ul>
+         <li>
+            <p>The following information is included in sFlow datagrams:</p>
+         </li>
+         <li>
+            <p>l Discarded packets</p>
+         </li>
+         <li>
+            <p>Information about the discarded packets is included in the sFlow datagrams.</p>
+            <p>For a list of Destination Unreachable codes associated with discarded packets, see <xref href="http://sflow.org/sflow_version_5.txt" scope="external" format="html">section “</xref>
+               <xref href="http://sflow.org/sflow_version_5.txt" scope="external" format="html">Input/Output Port Information</xref>” in the following RFC: <xref href="http://sflow.org/sflow_version_5.txt" scope="external" format="html">http://sflow.org/sflow_version_5.txt.</xref>
+            </p>
+         </li>
+         <li>
+            <p>l Export CPU and Memory information</p>
+         </li>
+         <li>
+            <p>CPU and memory information are included in the “Processor information” section of the exported sFlow datagram.</p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

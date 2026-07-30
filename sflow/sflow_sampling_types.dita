@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-sflow_sampling_types" xml:lang="en-us">
+   <title>sFlow Sampling Types</title>
+   <shortdesc>sFlow supports two types of sampling. One type of sampling uses a time-based approach to</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Flow</keyword>
+        <keyword>sampling</keyword>
+        <keyword>types</keyword>
+        <keyword>approach</keyword>
+        <keyword>interface</keyword>
+        <keyword>Sampling</keyword>
+        <indexterm>Flow</indexterm>
+        <indexterm>sampling</indexterm>
+        <indexterm>types</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>sFlow supports two types of sampling. One type of sampling uses a time-based approach to retrieve statistics for a specific interface, while the other approach samples information from the packet header of every Nth packet.</p>
+      <p>l You can enable one or both sampling types on a single Ethernet data port – the sampling types are not mutually exclusive.</p>
+      <ul>
+         <li>
+            <p>l The sFlow datagram includes information about the incoming interface but not the outgoing interface where sampling occurred.</p>
+            <p>l sFlow data can be exported to up to 4 sFlow collectors. This offers the benefit of redundancy, as well as the ability to send sFlow datagrams to different destinations.</p>
+            <p>l By default, the sFlow datagrams use the management IP of ACOS as the source address, but you can modify the exported sFlow datagrams to the source address of your choice.</p>
+         </li>
+         <li>
+            <p>The following topics are covered:</p>
+         </li>
+         <li>
+            <p>
+               <xref href="counter_polling_interval.dita" scope="local">Counter Polling Interval</xref>
+               <xref href="counter_polling_interval.dita" scope="local">195</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="packet_sampling_rate.dita" scope="local">Packet Sampling Rate</xref>
+               <xref href="packet_sampling_rate.dita" scope="local">195</xref>
+            </p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-log_distribution_by_roundrobin_method" xml:lang="en-us">
+   <title>Log Distribution by Round-Robin Method</title>
+   <shortdesc>By default, the log messages are forwarded to the external log servers using the round-robin</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>ACOS</keyword>
+        <keyword>config</keyword>
+        <keyword>selector</keyword>
+        <keyword>round</keyword>
+        <keyword>robin</keyword>
+        <keyword>collector</keyword>
+        <indexterm>ACOS</indexterm>
+        <indexterm>config</indexterm>
+        <indexterm>selector</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>By default, the log messages are forwarded to the external log servers using the round-robin method. The round-robin method distributes the log messages evenly across all log servers. For example, if there are two log servers (LS1 and LS2) in the collector group, the log servers are selected in sequence and the logs are forwarded as follows:</p>
+         <p>l The first log is sent to LS1</p>
+         <p>l The second log is sent to LS2</p>
+         <p>l The third log is sent to LS1</p>
+         <p>l The fourth log is sent to LS2, and so on</p>
+         <p>Use the following command to configure the round-robin method in the collector group for distributing the logs (Round-Robin is configured by default):</p>
+         <codeblock xml:space="preserve">ACOS(config-collector-group:c1)#log-distribution round-robin</codeblock>
+         <p>In the following example, as the log-distribution is not configured, the logs are distributed using the round-robin method by default:</p>
+         <codeblock xml:space="preserve">ACOS(config)#acos-events message-selector m1
+ACOS(config-msg-selector:m1)#rule 1
+ACOS(config-msg-selector:m1-rule:1)#message-id slb all
+ACOS(config-msg-selector:m1-rule:1)#exit
+ACOS(config-msg-selector:m1)#exit
+ACOS(config)#acos-events log-server 11 11.11.11.5
+ACOS(config-log-server)#port 514 udp
+ACOS(config-log-server-logging port)#exit
+ACOS(config-log-server)#exit
+ACOS(config)#acos-events collector-group c1 udp
+ACOS(config-collector-group:c1)#log-server 11 514
+ACOS(config-collector-group:c1)#exit
+ACOS(config)#acos-events template t1
+ACOS(config-template:t1)#message-selector m1
+ACOS(config-template:t1-selector:m1)#collector-group c1
+ACOS(config-template:t1-selector:m1-colle...)#exit
+ACOS(config-template:t1-selector:m1)#exit
+ACOS(config-template:t1)#exit
+ACOS(config)(NOLICENSE)#</codeblock></conbody>
+</concept>

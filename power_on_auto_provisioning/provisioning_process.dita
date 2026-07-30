@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-provisioning_process" xml:lang="en-us">
+   <title>Provisioning Process</title>
+   <shortdesc>The following Figure 9 shows how the POAP process works.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>ACOS</keyword>
+        <keyword>device</keyword>
+        <keyword>server</keyword>
+        <keyword>address</keyword>
+        <keyword>following</keyword>
+        <keyword>request</keyword>
+        <indexterm>ACOS</indexterm>
+        <indexterm>device</indexterm>
+        <indexterm>server</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>
+            <xref href="provisioning_process.dita" scope="local">The following Figure 9 shows how the POAP process works.</xref>
+         </p>
+         <fig id="img-0171ed86-015">
+            <title>Img P0126 004</title>
+            <image href="../assets/img_p0126_004.png" placement="break" width="567" height="254">
+               <alt>placeholder</alt>
+            </image>
+         </fig>
+    <ol>
+    <li>The ACOS device boots and sends a broadcast request to the DHCP server.</li>
+    <li>The DHCP server sends a response that includes an IP address for the ACOS device, and an IP address where the TFTP server can be reached.</li>
+    <li>The ACOS device attempts to locate the TFTP server at the IP address it just received from the DHCP server by sending a request to that address.</li>
+    <li><p>4. The TFTP server responds to the request from the ACOS device by sending the upgrade file (ACOS_FTA_<i>version</i>.upg for FTA devices, or ACOS_non_FTA_<i>version</i>.upg for non-FTA devices).</p>
+      <p>Once the ACOS device receives the upgrade file, it performs the following operations:</p>
+               <p>l Extracts the upgrade image and configuration file.</p>
+               <p>l Upgrades its software using the new image.</p>
+               <p>l Links to the configuration file.</p>
+               <p>l Then, the ACOS device reboots.</p></li>
+    </ol></conbody>
+</concept>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-compare_configurations_using_cli" xml:lang="en-us">
+   <title>Compare Configurations Using CLI</title>
+   <shortdesc>To view a side-by-side comparison of configurations, use the diff command.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>profile</keyword>
+        <keyword>command</keyword>
+        <keyword>config</keyword>
+        <keyword>startup</keyword>
+        <keyword>configuration</keyword>
+        <keyword>commands</keyword>
+        <indexterm>profile</indexterm>
+        <indexterm>command</indexterm>
+        <indexterm>config</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><ul>
+            <li>
+               <p>To view a side-by-side comparison of configurations, use the <b>diff</b> command.</p>
+               <p>lThe <b>diff startup-config running-config</b> command compares the configuration profile that is currently linked to “startup-config” with the running-config. Similarly, the <b>diff startup-config </b>
+                  <i>profile-name</i>command compares the configuration profile that is currently linked to “startup-config” with the specified configuration profile.</p>
+            </li>
+            <li>
+               <p>l To compare any two configuration profiles, enter their profile names.</p>
+            </li>
+            <li>
+               <p>For example: <b>diff </b>
+                  <i>profile-name1 profile-name2</i>
+               </p>
+               <p>In the CLI output, the commands in the first profile name you specify are listed on the left side of the terminal screen. The commands in the other profile that differ <xref href="link_configuration_profiles_using_cli.dita" scope="local">from the commands in the first profile are listed on the right side of the screen, across from the commands they differ from. The following Table 4 describes the flags </xref>indicating how the two profiles differ: </p>
+            </li>
+         </ul>
+<table id="tbl-145a479b-016">
+         <tgroup cols="2">
+            <colspec colname="c1"/>
+            <colspec colname="c2"/>
+            <thead>
+               <row>
+                  <entry>Flag</entry>
+                  <entry>Description</entry>
+               </row>
+            </thead>
+            <tbody>
+               <row>
+                  <entry>|</entry>
+                  <entry>Indicates that the corresponding command has different settings in each profile.</entry>
+               </row>
+               <row>
+                  <entry>&gt;</entry>
+                  <entry>Indicates that the corresponding command is in the second profile, but not the first.</entry>
+               </row>
+               <row>
+                  <entry>&lt;</entry>
+                  <entry>Indicates that the corresponding command is in the first profile, but not the second.</entry>
+               </row>
+            </tbody>
+         </tgroup>
+      </table></conbody>
+</concept>

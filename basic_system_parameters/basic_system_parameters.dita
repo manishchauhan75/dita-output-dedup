@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-basic_system_parameters" xml:lang="en-us">
+   <title>Basic System Parameters</title>
+   <shortdesc>This chapter describes the basic system parameters and provides CLI and GUI steps for configuring</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>parameters</keyword>
+        <keyword>System</keyword>
+        <keyword>Parameters</keyword>
+        <keyword>chapter</keyword>
+        <keyword>basic</keyword>
+        <keyword>Basic</keyword>
+        <indexterm>parameters</indexterm>
+        <indexterm>System</indexterm>
+        <indexterm>Parameters</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <ul>
+         <li>
+            <p>This chapter describes the basic system parameters and provides CLI and GUI steps for configuring them.</p>
+         </li>
+         <li>
+            <p>The following topics are covered:</p>
+         </li>
+         <li>
+            <p>
+               <xref href="set_system_time_and_date.dita" scope="local">Set System Time and Date</xref>
+               <xref href="set_system_time_and_date.dita" scope="local">39</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="set_hostname_and_dns_parameters.dita" scope="local">Set Hostname and DNS Parameters</xref>
+               <xref href="set_hostname_and_dns_parameters.dita" scope="local">44</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="set_up_cli_banners.dita" scope="local">Set Up CLI Banners</xref>
+               <xref href="set_up_cli_banners.dita" scope="local">46</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="replace_web_certificate.dita" scope="local">Replace Web Certificate</xref>
+               <xref href="replace_web_certificate.dita" scope="local">48</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="increased_io_buffer_support.dita" scope="local">Increased I/O Buffer Support</xref>
+               <xref href="increased_io_buffer_support.dita" scope="local">49</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="single_management_interface.dita" scope="local">Single Management Interface</xref>
+               <xref href="single_management_interface.dita" scope="local">51</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="disable_deletion_of_referenced_objects_using_cli.dita" scope="local">Disable Deletion of Referenced Objects Using CLI</xref>
+               <xref href="disable_deletion_of_referenced_objects_using_cli.dita" scope="local">53</xref>
+            </p>
+         </li>
+      </ul><note type="note">lThe only basic parameters that you are required to configure are date/time settings. Configuring the other parameters is optional.</note><p>l This chapter does not describe how to access the serial console interface. For that information, see the installation guide for your specific ACOC device.</p>
+  </context></taskbody>
+</task>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-change_storage_area_for_reboots_using_cli" xml:lang="en-us">
+   <title>Change Storage Area for Reboots Using CLI</title>
+   <shortdesc>In this example, the ACOS device was booted from the primary storage area, and will</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>secondary</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>config</keyword>
+        <keyword>booted</keyword>
+        <keyword>primary</keyword>
+        <keyword>storage</keyword>
+        <indexterm>secondary</indexterm>
+        <indexterm>ACOS</indexterm>
+        <indexterm>config</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>In this example, the ACOS device was booted from the primary storage area, and will be configured to use the secondary image area for future reboots.</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>1. Use <b>show bootimage</b> to view the current storage area being used for reboots:</cmd>
+            <info>
+               <codeblock>ACOS# show bootimage
+(* = Default)
+                          Version
+-----------------------------------------------
+Hard Disk primary            6.0.7.78 (*)
+Hard Disk secondary       5.2.1-p5.114</codeblock>
+               <p>The asterisk (*) indicates that when the system is booted from the hard disk, version 4.1.0.141 will be loaded.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>2. Use the <b>write memory</b> command to save the configuration, then use the <b>write </b>
+               <b>memory secondary</b> command to copy it to the secondary storage area:</cmd>
+            <info>
+               <codeblock>ACOS(config)# write memory
+Building configuration...
+Write configuration to primary default startup-config
+[OK]
+ACOS(config)# write memory secondary
+Building configuration...
+Write configuration to secondary default startup-config
+[OK]</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>3. Use <b>bootimage</b> to set the secondary storage area on the SSD or hard drive for future reboots, and verify the setting:</cmd>
+            <info>
+               <codeblock>ACOS(config)# bootimage hd sec
+Secondary image will be used if system is booted from hard disk
+ACOS(config)# show bootimage
+(* = Default)
+                          Version
+-----------------------------------------------
+Hard Disk primary         6.0.7.78 
+Hard Disk secondary          5.2.1-p5.114 (*)</codeblock>
+               <p>The asterisk (*) now indicates that the device will be booted from the secondary image on the hard disk.</p>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

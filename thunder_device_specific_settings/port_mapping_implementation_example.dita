@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-port_mapping_implementation_example" xml:lang="en-us">
+   <title>Port Mapping Implementation Example</title>
+   <shortdesc>The following is an example of a partial of port mapping scenario:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>portmap</keyword>
+        <keyword>Port</keyword>
+        <keyword>Mapping</keyword>
+        <keyword>Implementation</keyword>
+        <keyword>Example</keyword>
+        <keyword>following</keyword>
+        <indexterm>portmap</indexterm>
+        <indexterm>Port</indexterm>
+        <indexterm>Mapping</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>The following is an example of a partial of port mapping scenario:</p>
+<codeblock># port breakout begin
+portmap_5.1=5:25
+portmap_6.1=6:25
+portmap_7.1=7:25
+portmap_8.1=8:25
+portmap_13.1=13:100
+portmap_21.1=21:50
+portmap_23.1=23:50
+portmap_29.1=29:50
+portmap_31.1=31:50
+portmap_41.1=41:25
+portmap_42.1=42:25
+portmap_43.1=43:25
+portmap_44.1=44:25
+portmap_49.1=49:50
+portmap_51.1=51:50
+portmap_57.1=57:25
+portmap_58.1=58:25
+portmap_59.1=59:25
+portmap_60.1=60:25
+portmap_61.1=61:25
+portmap_62.1=62:25
+portmap_63.1=63:25
+portmap_64.1=64:25
+portmap_67.1=65:100
+portmap_71.1=69:100
+portmap_79.1=77:100
+portmap_87.1=85:100
+portmap_99.1=97:100
+portmap_107.1=105:100
+portmap_115.1=113:100
+portmap_123.1=121:100</codeblock></conbody>
+</concept>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-source_interface_for_management_traffic" xml:lang="en-us">
+   <title>Source Interface for Management Traffic</title>
+   <shortdesc>By default, the ACOS device uses data interfaces as the source for management traffic. This</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Management</keyword>
+        <keyword>interfaces</keyword>
+        <keyword>management</keyword>
+        <keyword>Source</keyword>
+        <keyword>Interface</keyword>
+        <keyword>Traffic</keyword>
+        <indexterm>Management</indexterm>
+        <indexterm>interfaces</indexterm>
+        <indexterm>management</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>By default, the ACOS device uses data interfaces as the source for management traffic. This chapter describes how you can configure the management interface and loopback interfaces to act as the source for management traffic instead of using data interfaces.</p><p>The following topics are covered:</p><p>
+         <xref href="management_interface_as_source_for_management_tr.dita" scope="local">Management Interface as Source for Management Traffic</xref>
+         <xref href="management_interface_as_source_for_management_tr.dita" scope="local">103</xref>
+      </p><p>
+         <xref href="loopback_or_virtual_ethernet_interface_as_source.dita" scope="local">Loopback or Virtual Ethernet Interface as Source for Management Traffic</xref>
+         <xref href="loopback_or_virtual_ethernet_interface_as_source.dita" scope="local">106</xref>
+      </p>
+  </context></taskbody>
+</task>

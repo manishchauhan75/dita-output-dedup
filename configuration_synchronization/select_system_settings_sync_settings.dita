@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-select_system_settings_sync_settings" xml:lang="en-us">
+   <title>Select System &gt; Settings &gt; Sync Settings.</title>
+   <shortdesc>Select System &gt; Settings &gt; Sync Settings.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Settings</keyword>
+        <keyword>Select</keyword>
+        <keyword>System</keyword>
+        <keyword>Sync</keyword>
+        <keyword>fields</keyword>
+        <keyword>User</keyword>
+        <indexterm>Settings</indexterm>
+        <indexterm>Select</indexterm>
+        <indexterm>System</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>In the User, Password, and Destination IP Address fields, enter the admin username, password credentials, and IP address of the peer device.</cmd>
+         </step>
+         <step>
+            <cmd>Configure the other fields on this page as desired; refer to the GUI online help for more information about each field.</cmd>
+         </step>
+         <step>
+            <cmd>4. Click <b>OK</b>.</cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

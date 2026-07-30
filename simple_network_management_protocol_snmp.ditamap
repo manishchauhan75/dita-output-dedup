@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="simple_network_management_protocol_snmp">
+  <title>Simple Network Management Protocol (SNMP)</title>
+  <topicref href="simple_network_management_protocol_snmp/simple_network_management_protocol_snmp.dita"/>
+</map>

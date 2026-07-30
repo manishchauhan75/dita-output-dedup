@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_using_cli-5" xml:lang="en-us">
+   <title>Configure Using CLI</title>
+   <shortdesc>This section provides an example of how to use the CLI to change the name</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>ACOS</keyword>
+        <keyword>config</keyword>
+        <keyword>command</keyword>
+        <keyword>example</keyword>
+        <keyword>hostname</keyword>
+        <keyword>suffix</keyword>
+        <indexterm>ACOS</indexterm>
+        <indexterm>config</indexterm>
+        <indexterm>command</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>This section provides an example of how to use the CLI to change the name and DNS parameters on your device. You must be in the global configuration mode:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>To begin using the CLI, make sure you are in the Global Configuration mode.</cmd>
+         </step>
+         <step>
+            <cmd>2. Use the <b>hostname</b> command to change the hostname to “ACOS-SLB2”:</cmd>
+            <info>
+               <codeblock>ACOS(config)# hostname ACOS-SLB2
+ACOS-SLB2(config)# </codeblock>
+               <p>After you enter this command, note that the command prompt is changed to reflect the new hostname.</p>
+               <note type="note">The “&gt;” or “#” character and characters in parentheses before “#” indicate the CLI level you are on and are not part of the hostname. </note>
+            </info>
+         </step>
+         <step>
+            <cmd>3. Use the <b>ip dns suffix</b> command to set the default domain name (DNS suffix) for </cmd>
+            <info>
+               <p>host names on the ACOS device. The suffix “a10networks.com” is used in this example:</p>
+               <codeblock>ACOS(config)# ip dns suffix a10networks.com</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>4. Use the <b>ip dns primary</b> command to set the primary DNS server (10.10.128.101 in this example) for resolving DNS requests:</cmd>
+            <info>
+               <codeblock>ACOS(config)# ip dns primary 10.10.128.101</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>5. Use the <b>ip dns secondary</b> command to set the secondary DNS server (10.10.128.102 in this example) for resolving DNS requests:</cmd>
+            <info>
+               <codeblock>ACOS(config)# ip dns secondary 10.10.128.102</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>6. Use the <b>show running-config</b> command to view your configuration:</cmd>
+            <info>
+               <codeblock>ACOS-SLB2(config)# show running-config | include dns
+ip dns primary 10.10.128.101
+ip dns secondary 10.10.128.102
+ip dns suffix a10networks.com
+ACOS-SLB2(config)#</codeblock>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

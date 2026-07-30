@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-counter_polling_interval" xml:lang="en-us">
+   <title>Counter Polling Interval</title>
+   <shortdesc>This is a counter sampling method that is based on time. Statistics for an interface</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Flow</keyword>
+        <keyword>interface</keyword>
+        <keyword>counter</keyword>
+        <keyword>gathered</keyword>
+        <keyword>interval</keyword>
+        <keyword>Counter</keyword>
+        <indexterm>Flow</indexterm>
+        <indexterm>interface</indexterm>
+        <indexterm>counter</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>This is a counter sampling method that is based on time. Statistics for an interface are gathered periodically and sent to the sFlow collector. You can specify the time interval (frequency) with which the counter interfaces statistics are gathered and sent. This global configuration will apply to all interfaces where sFlow is enabled unless a more granular value is configured at the interface level. You can enter a value ranging from 1–200 seconds. By default, this interval is set to 20 seconds.</p>
+      <p>Once ACOS has sampled statistics from a target interface, the information is collected and sent in an sFlow datagram to one or more sFlow collectors. The sFlow datagrams are listed in the Received and Transmitted counter fields in <b>show interface</b> CLI output, or on the <b>Network</b> &gt; <b>Interface</b> page of the GUI. </p>
+   </conbody>
+</concept>

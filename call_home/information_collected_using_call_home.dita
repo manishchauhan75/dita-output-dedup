@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA 2.x Reference//EN" "reference.dtd">
+<reference id="id-information_collected_using_call_home" xml:lang="en-us">
+   <title>Information Collected Using Call Home</title>
+   <shortdesc>The following Table 9 lists the diagnostic information collected using Call Home:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Number</keyword>
+        <keyword>device</keyword>
+        <keyword>configured</keyword>
+        <keyword>lists</keyword>
+        <keyword>Device</keyword>
+        <keyword>Call</keyword>
+        <indexterm>Number</indexterm>
+        <indexterm>device</indexterm>
+        <indexterm>configured</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <refbody>
+      <section id="sec_d737e9">
+         <p>
+            <xref href="information_collected_using_call_home.dita" scope="local">The following Table 9 lists the diagnostic information collected using Call Home:</xref>
+         </p>
+      </section>
+      <properties>
+         <prophead>
+            <proptypehd>Parameter</proptypehd>
+            <propvaluehd>Description</propvaluehd>
+         </prophead>
+         <property>
+            <proptype>Registration Data</proptype>
+            <propvalue/>
+         </property>
+         <property>
+            <proptype>Host Name</proptype>
+            <propvalue>Unique name configured on the device.</propvalue>
+         </property>
+         <property>
+            <proptype>UUID/Host-ID</proptype>
+            <propvalue>Unique number to identify the device.</propvalue>
+         </property>
+         <property>
+            <proptype>Hardware Platform</proptype>
+            <propvalue>Device hardware platform such as Thunder 3350S, Thunder 7655S, vThunder, Thunder Container, and so on.</propvalue>
+         </property>
+      </properties>
+      <properties>
+         <prophead>
+            <proptypehd>Parameter</proptypehd>
+            <propvaluehd>Description</propvaluehd>
+         </prophead>
+         <property>
+            <proptype>Product Model/Ser- ies-name</proptype>
+            <propvalue>Model or series name provided to the device.</propvalue>
+         </property>
+         <property>
+            <proptype>Platform Info</proptype>
+            <propvalue>Device form factor such as hardware, Virtual Machine (VM), Bare Metal, or Container.</propvalue>
+         </property>
+         <property>
+            <proptype>Virtualization Type</proptype>
+            <propvalue>Device VM hypervisor type such as KVM, VMware, and so on.</propvalue>
+         </property>
+         <property>
+            <proptype>Environmental Data</proptype>
+            <propvalue/>
+         </property>
+         <property>
+            <proptype>CPUs</proptype>
+            <propvalue>Number of physical cores.</propvalue>
+         </property>
+         <property>
+            <proptype>Data CPUs</proptype>
+            <propvalue>Number of data CPUs.</propvalue>
+         </property>
+         <property>
+            <proptype>CPU Utilization</proptype>
+            <propvalue>Each CPU average utilization. For example, {cpu1 – 50%, cpu2 – 60%, cpu3 – 40%}.</propvalue>
+         </property>
+         <property>
+            <proptype>Deployment Location</proptype>
+            <propvalue>Device deployment location such as on-prem, public, or private.</propvalue>
+         </property>
+         <property>
+            <proptype>Public Cloud Type</proptype>
+            <propvalue>Device deployed public cloud type such as AWS, Azure, OCI, and so on.</propvalue>
+         </property>
+         <property>
+            <proptype>Memory Usage</proptype>
+            <propvalue>Total memory utilization in the device.</propvalue>
+         </property>
+         <property>
+            <proptype>SSL Cards</proptype>
+            <propvalue>Number of SSL cards on the device.</propvalue>
+         </property>
+         <property>
+            <proptype>GLM License Module</proptype>
+            <propvalue>Information on the configured GLM license on the device such as SLB, GSLB, NGWAF, and so on.</propvalue>
+         </property>
+         <property>
+            <proptype>Configuration Data</proptype>
+            <propvalue/>
+         </property>
+         <property>
+            <proptype>Number of interfaces</proptype>
+            <propvalue>Number of interfaces in the device.</propvalue>
+         </property>
+         <property>
+            <proptype>Number of L3V par- titions</proptype>
+            <propvalue>Number of L3V partitions configured on the device.</propvalue>
+         </property>
+         <property>
+            <proptype>Number of VLANs</proptype>
+            <propvalue>Number of VLANs configured on the device.</propvalue>
+         </property>
+         <property>
+            <proptype>Number of trunks</proptype>
+            <propvalue>Number of trunks configured on the device.</propvalue>
+         </property>
+         <property>
+            <proptype>VRRP-A state</proptype>
+            <propvalue>VRRP-A state of the device.</propvalue>
+         </property>
+         <property>
+            <proptype>VCS state</proptype>
+            <propvalue>VCS state of the device.</propvalue>
+         </property>
+         <property>
+            <proptype>Number of GLIDs</proptype>
+            <propvalue>Number of GLIDs configured on the device.</propvalue>
+         </property>
+         <property>
+            <proptype>Harmony Controller</proptype>
+            <propvalue>Number of Harmony Controllers configured on the device.</propvalue>
+         </property>
+      </properties>
+      <properties>
+         <prophead>
+            <proptypehd>Parameter</proptypehd>
+            <propvaluehd>Description</propvaluehd>
+         </prophead>
+         <property>
+            <proptype>State</proptype>
+            <propvalue/>
+         </property>
+         <property>
+            <proptype>Number of class-lists</proptype>
+            <propvalue>Number of class-lists configured on the device.</propvalue>
+         </property>
+         <property>
+            <proptype>Number of access- lists</proptype>
+            <propvalue>Number of access-lists configured on the device.</propvalue>
+         </property>
+         <property>
+            <proptype>Number of routes</proptype>
+            <propvalue>Number. of IP routes configured on the device</propvalue>
+         </property>
+         <property>
+            <proptype>Number of LIFs</proptype>
+            <propvalue>Number of Logical Interfaces (LIFs) configured on the device.</propvalue>
+         </property>
+         <property>
+            <proptype>DNS Configured</proptype>
+            <propvalue>DNS configured on the device.</propvalue>
+         </property>
+         <property>
+            <proptype>Number of NTP server</proptype>
+            <propvalue>Number of NTP server configured on the device.</propvalue>
+         </property>
+         <property>
+            <proptype>Number of health monitors</proptype>
+            <propvalue>Number of health monitors configured on the device.</propvalue>
+         </property>
+         <property>
+            <proptype>Time zones</proptype>
+            <propvalue>Time zone information configured on the device.</propvalue>
+         </property>
+         <property>
+            <proptype>Number of IPv4 NAT pools</proptype>
+            <propvalue>Number of IPv4 NAT pools configured on the device.</propvalue>
+         </property>
+         <property>
+            <proptype>Number of IPv6 NAT pools</proptype>
+            <propvalue>Number of IPv6 NAT pools configured on the device.</propvalue>
+         </property>
+         <property>
+            <proptype>Number of real serv- ers</proptype>
+            <propvalue>Number of SLB real serves configured on the device.</propvalue>
+         </property>
+         <property>
+            <proptype>Number of virtual severs</proptype>
+            <propvalue>Number of SLB virtual serves configured on the device.</propvalue>
+         </property>
+         <property>
+            <proptype>Number of virtual ports</proptype>
+            <propvalue>Number of SLB virtual ports configured on the device.</propvalue>
+         </property>
+         <property>
+            <proptype>Number of templates</proptype>
+            <propvalue>Number of SLB templates configured on the device.</propvalue>
+         </property>
+      </properties>
+   </refbody>
+</reference>

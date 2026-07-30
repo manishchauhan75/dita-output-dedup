@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-additional_notes" xml:lang="en-us">
+   <title>Additional Notes</title>
+   <shortdesc>l After disk encryption configuration or reconfiguration, the initial boot time may be longer due</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>encryption</keyword>
+        <keyword>backup</keyword>
+        <keyword>Additional</keyword>
+        <keyword>Notes</keyword>
+        <keyword>After</keyword>
+        <keyword>configuration</keyword>
+        <indexterm>encryption</indexterm>
+        <indexterm>backup</indexterm>
+        <indexterm>Additional</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>l After disk encryption configuration or reconfiguration, the initial boot time may be longer due to restoration of the backup. Subsequent boot times remain unaffected.</p><p>l CPU usage may temporarily spike to 100% during disk encryption.</p><p>l The disk encryption process may take up to two hours or more, depending on disk usage.</p><p>l If the backup fails because the file size is larger than the available RAM, the system prompts the user to confirm a system-reset. This reset frees up space by deleting logs, core dumps, and debug files and then continues with encryption.</p>
+  </context></taskbody>
+</task>

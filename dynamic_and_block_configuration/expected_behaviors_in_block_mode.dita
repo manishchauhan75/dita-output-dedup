@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-expected_behaviors_in_block_mode" xml:lang="en-us">
+   <title>Expected Behaviors in Block Mode</title>
+   <shortdesc>ACOS parses the configurations entered in block mode before it commits those changes. Any invalid</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>block</keyword>
+        <keyword>configuration</keyword>
+        <keyword>command</keyword>
+        <keyword>running</keyword>
+        <keyword>configurations</keyword>
+        <keyword>entered</keyword>
+        <indexterm>block</indexterm>
+        <indexterm>configuration</indexterm>
+        <indexterm>command</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>ACOS parses the configurations entered in block mode before it commits those changes. Any invalid command that results in a configuration error will void all of the block-mode configurations, and none of those changes will be made. The configuration will revert to the original running configuration. All configurations done in a block mode must succeed or else none of the configurations take effect.</p>
+      <p>If an undesired command or an erroneous command is entered in block mode, most of those can be removed using the <b>no</b> form of the command. However, using the CLI only, syntax errors will be ignored when the “block-replace” mode configuration is committed. If you run into a syntax error but still enter the <b>block-replace-end</b>command, then all valid configurations made in “block-replace” mode, prior to the syntax error, will still be committed and entirely replace the old running configuration. Using the aXAPI, if there is an error in both syntax and configuration while using the cli.deploy method, then ACOS will rollback to the original configuration. If an error is detected and ACOS reverts to the old running configuration, the configuration entered in block mode will be cleared.</p>
+      <p>To avoid erasing the old running configuration with an erroneous configuration entered in block mode, exit block mode using the <b>block-abort</b> command. This will erase all configuration commands entered in block mode and retain the old running configuration.</p>
+      <p>In block mode, you can view the current running configuration with the <b>show config</b>command. This is the same as the <b>show running-config</b> command in the classical </p>
+      <p>mode of the CLI. The changes you are currently making in block mode are not visible in the output of this command.</p>
+      <ul>
+         <li>
+            <p>To view the configuration you are making in either “block-merge” or “block-replace” mode, enter the <b>show config-block</b> command.</p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

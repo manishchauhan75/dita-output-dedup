@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-change_storage_area_for_reboots_using_gui" xml:lang="en-us">
+   <title>Change Storage Area for Reboots Using GUI</title>
+   <shortdesc>To change the location that will be used for future reboots from the GUI:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>location</keyword>
+        <keyword>future</keyword>
+        <keyword>Change</keyword>
+        <keyword>Storage</keyword>
+        <keyword>Area</keyword>
+        <keyword>Reboots</keyword>
+        <indexterm>location</indexterm>
+        <indexterm>future</indexterm>
+        <indexterm>Change</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>To change the location that will be used for future reboots from the GUI:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>1. Hover over <b>System</b> in the menu bar, then select <b>Settings</b>.</cmd>
+         </step>
+         <step>
+            <cmd>2. Select the <b>Boot Image</b> tab.</cmd>
+         </step>
+         <step>
+            <cmd>On the Boot Image page, select the location from which the device will be rebooted in the future.</cmd>
+         </step>
+         <step>
+            <cmd>4. Click <b>OK</b>.</cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

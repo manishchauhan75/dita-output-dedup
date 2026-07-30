@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-display_configure_sync_state" xml:lang="en-us">
+   <title>Display Configure Sync State</title>
+   <shortdesc>Introduced in 4.x, the synchronization state for running and startup configurations can be viewed by</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>config</keyword>
+        <keyword>running</keyword>
+        <keyword>startup</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>shared</keyword>
+        <keyword>synced</keyword>
+        <indexterm>config</indexterm>
+        <indexterm>running</indexterm>
+        <indexterm>startup</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>Introduced in 4.x, the synchronization state for running and startup configurations can be viewed by using the CLI command <b>show config-sync</b>.</p>
+<ul>
+            <li>
+               <p>An example output is shown from the source device.</p>
+            </li>
+         </ul>
+<codeblock>ACOS-Active(config)# show config-sync
+Partition Name   Sync Status for running-config and startup-config
+----------------------------------------------------------
+shared           (running-config) sync to ip 192.168.105.127 at 20:04:04 
+IST Thu Jul 17 2008
+shared           (startup-config) sync to ip 192.168.105.127 at 20:04:04 
+IST Thu Jul 17 2008</codeblock>
+<p>An example output is shown from the destination device.</p>
+<codeblock>ACOS-standby# show config-sync
+Partition Name   Sync Status for running-config and startup-config
+----------------------------------------------------------
+shared           (running-config) is synced from ip 192.168.105.120 at 
+06:25:19 GMT Mon Nov 27 2017
+shared           (startup-config) is synced from ip 192.168.105.120 at 
+06:25:20 GMT Mon Nov 27 2017</codeblock>
+<ul>
+            <li>
+               <p>Performing a write operation, or modifying a configuration will change the sync status for the modified configuration.</p>
+            </li>
+            <li>
+               <p>For example, running the <b>write memory</b>command will change the start-up config state from “sync” to “not-synced”. </p>
+            </li>
+         </ul>
+<codeblock>ACOS-Active# write memory
+Building configuration...
+Write configuration to profile "conn_40"
+[OK]
+ACOS-Active#show con
+ACOS-Active#show config-s
+ACOS-Active# show config-sync
+Partition Name   Sync Status for running-config and startup-config
+----------------------------------------------------------
+shared           (running-config) sync to ip 192.168.105.127 at 20:04:04 
+IST Thu Jul 17 2008
+shared           (startup-config) not synced because write memory at 
+20:09:25 IST Thu Jul 17 2008</codeblock>
+<ul>
+            <li>
+               <p>If the running configuration is modified, the running-config state will change from “sync” to “not-synced”.</p>
+            </li>
+            <li>
+               <p>For example, the following configuration is added to the running configuration.</p>
+            </li>
+         </ul>
+<codeblock>ACOS-Active(config)# cgnv6 nat pool a 1.1.1.1 netmask /24</codeblock>
+<p>Now, running the <b>show config-sync</b>command, the running configuration is no longer synced. </p>
+<codeblock>ACOS-Active(config)# show config-sync
+Partition Name   Sync Status for running-config and startup-config
+----------------------------------------------------------
+shared           (running-config) not synced because it's changed at 
+07:02:33 GMT Mon Nov 27 2017
+shared           (startup-config) not synced because write memory at 
+06:30:24 GMT Mon Nov 27 2017</codeblock></conbody>
+</concept>

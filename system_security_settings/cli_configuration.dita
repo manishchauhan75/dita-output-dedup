@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-cli_configuration" xml:lang="en-us">
+   <title>CLI Configuration</title>
+   <shortdesc>This command applies at the system level and impacts all control plane packets on the</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>command</keyword>
+        <keyword>system</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>disable</keyword>
+        <keyword>following</keyword>
+        <keyword>config</keyword>
+        <indexterm>command</indexterm>
+        <indexterm>system</indexterm>
+        <indexterm>ACOS</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>This command applies at the system level and impacts all control plane packets on the ACOS device. It is not specific to any partition.</p><ul>
+            <li>
+               <p>l To disable the sending of IPv4 ICMP destination unreachable messages, use the following command:</p>
+            </li>
+         </ul><codeblock>ACOS(config)# system ip icmp-unreachable-disable</codeblock><p>l To disable the sending of IPv6 ICMP destination unreachable messages, use the following command:</p><codeblock>ACOS(config)# system ipv6 icmpv6-unreachable-disable</codeblock><p>l To disable the sending of IPv4 ICMP redirect messages, use the following command:</p><codeblock>ACOS(config)# system ip icmp-redirect-disable</codeblock><p>l To disable the sending of IPv6 ICMP redirect messages, use the following command:</p><codeblock>ACOS(config)# system ipv6 icmpv6-redirect-disable</codeblock><p>l To enable RPF in strict mode for IPv4 source address, use the following command:</p><codeblock>ACOS(config)# system ip rpf-check-enable</codeblock><p>l To enable RPF in strict mode for IPv6 source address, use the following command:</p><codeblock>ACOS(config)# system ipv6 rpf-check-enable</codeblock>
+  </context></taskbody>
+</task>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_using_cli-7" xml:lang="en-us">
+   <title>Configure Using CLI</title>
+   <shortdesc>Use the following command at the global configuration level of the CLI:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>ACOS</keyword>
+        <keyword>config</keyword>
+        <keyword>service</keyword>
+        <keyword>secure</keyword>
+        <keyword>Configure</keyword>
+        <keyword>Using</keyword>
+        <indexterm>ACOS</indexterm>
+        <indexterm>config</indexterm>
+        <indexterm>service</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>Use the following command at the global configuration level of the CLI:</p><codeblock>ACOS(config)# web-service secure wipe
+ACOS(config)# web-service secure certificate load [use-mgmt-port] 
+tftp/ftp/scp/sftp
+ACOS(config)# web-service secure private-key load [use-mgmt-port] 
+tftp/ftp/scp/sftp</codeblock>
+  </context></taskbody>
+</task>

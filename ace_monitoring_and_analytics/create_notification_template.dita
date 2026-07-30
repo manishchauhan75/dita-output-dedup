@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-create_notification_template" xml:lang="en-us">
+   <title>Create Notification Template</title>
+   <shortdesc>l Configure visibility reporting</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>visibility</keyword>
+        <keyword>reporting</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>config</keyword>
+        <keyword>Configure</keyword>
+        <keyword>notification</keyword>
+        <indexterm>visibility</indexterm>
+        <indexterm>reporting</indexterm>
+        <indexterm>ACOS</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>l Configure visibility reporting</p><codeblock>ACOS(config-visibility-reporting)# template notification user1</codeblock><p>l Configure the host with an IPv4 address</p><codeblock>ACOS(config-visibility-reporting-notifica...)#host ip 1.1.1.1
+!</codeblock><p>l Use the management port option for notifications</p><codeblock>ACOS(config-visibility-reporting-notifica...)# host ip 1.1.1.1 use-mgmt-
+port</codeblock><p>l To use IPv6 address as host</p><codeblock>ACOS(config-visibility-reporting)# template notification ipv6
+ACOS(config-visibility-reporting-notification)# host ip6 1::1 use-mgmt-
+port</codeblock>
+  </context></taskbody>
+</task>

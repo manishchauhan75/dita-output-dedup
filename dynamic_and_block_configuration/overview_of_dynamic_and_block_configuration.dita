@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-overview_of_dynamic_and_block_configuration" xml:lang="en-us">
+   <title>Overview of Dynamic and Block Configuration</title>
+   <shortdesc>The Configuration Management Database (CMDB) allows for dynamic changes to be made to the running</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>configuration</keyword>
+        <keyword>Configuration</keyword>
+        <keyword>using</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>CMDB</keyword>
+        <keyword>running</keyword>
+        <indexterm>configuration</indexterm>
+        <indexterm>Configuration</indexterm>
+        <indexterm>using</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>The Configuration Management Database (CMDB) allows for dynamic changes to be made to the running configuration using either the CLI or the aXAPI using the cli.deploy method. You enter a block configuration mode to create a new configuration file in the CMDB. ACOS compares the existing running configuration with this new file (your new configuration), which is considered the primary configuration. ACOS parses the commands in the new configuration file and rearranges them into an order in which the new commands will be applied so that live traffic is not disturbed.</p>
+      <p>For replicated configurations, the old configuration is left in place rather than removed and then re-entered.</p>
+      <p>During this process, some dependency checks may be disabled. After parsing the new configuration, ACOS will ensure that all dependency checks are passed and all configurations are complete and valid.</p>
+      <note type="note">This feature is not supported in the GUI. Multiple users cannot configure ACOS through the CLI. Concurrent aXAPI calls are possible although they will be queued.</note>
+   </conbody>
+</concept>

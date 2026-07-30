@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-interface_ethernet_port_group_speed_on_th7460" xml:lang="en-us">
+   <title>Interface Ethernet Port Group Speed on TH7460</title>
+   <shortdesc>This topic explains how to configure the ethernet port speed using the system forced-group-speed command</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>speed</keyword>
+        <keyword>Interface</keyword>
+        <keyword>Ethernet</keyword>
+        <keyword>Port</keyword>
+        <keyword>Group</keyword>
+        <keyword>Speed</keyword>
+        <indexterm>speed</indexterm>
+        <indexterm>Interface</indexterm>
+        <indexterm>Ethernet</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>This topic explains how to configure the ethernet port speed using the <b>system </b>
+         <b>forced-group-speed</b> command on TH7460S and TH7460S-MAX platforms.</p>
+  </context></taskbody>
+</task>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-transparent_mode_deployment_examples" xml:lang="en-us">
+   <title>Transparent Mode Deployment Examples</title>
+   <shortdesc>The following Figure 1 shows an example of a Thunder Series device deployed in transparent</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Transparent</keyword>
+        <keyword>Mode</keyword>
+        <keyword>Deployment</keyword>
+        <keyword>example</keyword>
+        <keyword>single</keyword>
+        <keyword>Examples</keyword>
+        <indexterm>Transparent</indexterm>
+        <indexterm>Mode</indexterm>
+        <indexterm>Deployment</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>
+         <xref href="transparent_mode_deployment_examples.dita" scope="local">The following Figure 1 shows an example of a Thunder Series device deployed in </xref>transparent mode. </p>
+      <fig id="img-f40b17de-004">
+         <title>Img P0016 004</title>
+         <image href="../assets/img_p0016_004.png" placement="break" width="330" height="153">
+            <alt>placeholder</alt>
+         </image>
+      </fig>
+      <note type="note">lFor simplicity, this example and the other examples in this chapter show the physical links on single Ethernet ports. Everywhere a single Ethernet connection is shown, you can use a trunk, which is a set of multiple ports configured as a single logical link.</note>
+      <p>l Transparent mode deployments are not valid for CGNv6 configurations. CGNv6 is only supported in Routed Mode Deployment Example .</p>
+   </conbody>
+</concept>

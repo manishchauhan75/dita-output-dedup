@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-system_log_settings" xml:lang="en-us">
+   <title>System Log Settings</title>
+   <shortdesc>The following Table 7 lists the configurable Syslog parameters.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Email</keyword>
+        <keyword>servers</keyword>
+        <keyword>Default</keyword>
+        <keyword>email</keyword>
+        <keyword>address</keyword>
+        <keyword>SMTP</keyword>
+        <indexterm>Email</indexterm>
+        <indexterm>servers</indexterm>
+        <indexterm>Default</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>
+            <xref href="system_log_settings.dita" scope="local">The following Table 7 lists the configurable Syslog parameters. </xref>
+         </p><table><tgroup cols="3"><thead><row><entry>Parameter</entry><entry>Description</entry><entry>Supported Values</entry></row></thead><tbody><row><entry>Disposition (message target)</entry><entry>Output options for each message level. For each message level, you can select which of the following output options to enable: Console – Messages are l displayed in Console sessions. Buffered – Messages are stored l in the system log buffer. Email – Messages are sent to the l email addresses in the Email To list. (See below.) SNMP – SNMP traps are l generated and sent to the SNMP receivers. Syslog – Messages are sent to l the external log servers specified in the Log Server fields. (See below.) Monitor – Messages are l displayed in Telnet and SSH sessions.</entry><entry>The following message levels can be individually selected for each output option: Emergency (0) l Alert (1) l Critical (2) l Error (3) l Warning (4) l Notification (5) l Information (6) l Debug (7) l Only Emergency, Alert, and Critical can be selected for SNMP. Only Emergency, Alert, Critical, and Notification can be selected for Email.</entry></row></tbody></tgroup></table><table><tgroup cols="3"><thead><row><entry>Parameter</entry><entry>Description</entry><entry>Supported Values</entry></row></thead><tbody><row><entry/><entry>{{NOTE_CELL:note}}NOTE: For information about emailing log messages, see Emailing Log Messages.</entry><entry/></row><row><entry>Logging Email Filter</entry><entry>Settings for sending log messages by email.</entry><entry>See Emailing Log Messages.</entry></row><row><entry>Logging Email Buffer Number</entry><entry/><entry/></row><row><entry>Logging Email Buffer Time</entry><entry/><entry/></row><row><entry>Facility</entry><entry>Standard Syslog facility to use.</entry><entry>Standard Syslog facilities listed in RFC 3164.</entry></row><row><entry>Log Buffer Entries</entry><entry>Maximum number of log entries the log buffer can store.</entry><entry>10000 to 50000 entries Default: 30000</entry></row><row><entry>Log Server/Host</entry><entry>IP addresses or fully-qualified domain names of external log servers. Only the message levels for which Syslog is selected in the Disposition list are sent to log servers.</entry><entry>Any valid IP address or fully-qualified domain name. Default: None configured</entry></row></tbody></tgroup></table><table><tgroup cols="3"><thead><row><entry>Parameter</entry><entry>Description</entry><entry>Supported Values</entry></row></thead><tbody><row><entry/><entry>{{NOTE_CELL:note}}NOTE: By default, the ACOS device can reach remote log servers only if they are reachable through the ACOS device’s data ports, not the management port. To enable the ACOS device to reach remote log servers through the management port, see Source Interface for Management Traffic.</entry><entry/></row><row><entry>Log Server Port</entry><entry>Protocol port to which log messages sent to external log servers are addressed.</entry><entry>Any valid protocol port number Default: 514</entry></row><row><entry>Email To</entry><entry>Email addresses to which to send log messages. Only the message levels for which Email is selected in the Disposition list are sent to log servers.</entry><entry>Valid email address. Click the down arrow next to the input field to add another address (up to 10). Each email address can be a maximum of 31 characters long.</entry></row><row><entry>SMTP Server</entry><entry>IP address or fully-qualified domain name of an email server using Simple Message Transfer Protocol.</entry><entry>Any valid IP address or fully-qualified domain name. Default: None configured</entry></row></tbody></tgroup></table><table><tgroup cols="3"><thead><row><entry>Parameter</entry><entry>Description</entry><entry>Supported Values</entry></row></thead><tbody><row><entry/><entry>{{NOTE_CELL:note}}NOTE: By default, the ACOS device can reach SMTP servers only if they are reachable through the ACOS device’s data ports, not the management port. To enable the ACOS device to reach SMTP servers through the management port, see Source Interface for Management Traffic.</entry><entry/></row><row><entry>SMTP Server Port</entry><entry>Protocol port to which email messages sent to the SMTP server are addressed.</entry><entry>Any valid protocol port number Default: 25</entry></row><row><entry>Mail From</entry><entry>Specifies the email From address.</entry><entry>Valid email address Default: Not set</entry></row><row><entry>Need Authentication</entry><entry>Specifies whether access to the SMTP server requires authentication.</entry><entry>Selected (enabled) or unselected (disabled) Default: disabled</entry></row><row><entry>Username</entry><entry>Username required for access to the SMTP server.</entry><entry>Valid username Default: Not set</entry></row><row><entry>Password</entry><entry>Password required for access to the SMTP server.</entry><entry>Valid password Default: Not set</entry></row></tbody></tgroup></table>
+  </context></taskbody>
+</task>

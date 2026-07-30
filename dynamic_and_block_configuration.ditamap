@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="dynamic_and_block_configuration">
+  <title>Dynamic and Block Configuration</title>
+  <topicref href="dynamic_and_block_configuration/dynamic_and_block_configuration.dita">
+    <topicref href="dynamic_and_block_configuration/overview_of_dynamic_and_block_configuration.dita"/>
+    <topicref href="dynamic_and_block_configuration/block_configuration_modes_for_cmdb.dita">
+      <topicref href="dynamic_and_block_configuration/blockmerge_mode.dita"/>
+      <topicref href="dynamic_and_block_configuration/blockreplace_mode.dita"/>
+      <topicref href="dynamic_and_block_configuration/expected_behaviors_in_block_mode.dita"/>
+    </topicref>
+    <topicref href="dynamic_and_block_configuration/block_configuration_modes_for_aflex.dita"/>
+  </topicref>
+</map>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-loopback_interface_management_traffic_types" xml:lang="en-us">
+   <title>Loopback Interface Management Traffic Types</title>
+   <shortdesc>You can enable use of a specific loopback interface as the source for one or</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>traffic</keyword>
+        <keyword>apply</keyword>
+        <keyword>Loopback</keyword>
+        <keyword>Interface</keyword>
+        <keyword>Management</keyword>
+        <keyword>Traffic</keyword>
+        <indexterm>traffic</indexterm>
+        <indexterm>apply</indexterm>
+        <indexterm>Loopback</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>You can enable use of a specific loopback interface as the source for one or more of the following management traffic types:</p><ul>
+         <li>
+            <p>l FTP</p>
+         </li>
+         <li>
+            <p>l NTP</p>
+         </li>
+         <li>
+            <p>l RCP</p>
+         </li>
+         <li>
+            <p>l SNMP</p>
+         </li>
+         <li>
+            <p>l SSH</p>
+         </li>
+         <li>
+            <p>l SYSLOG</p>
+         </li>
+         <li>
+            <p>l Telnet</p>
+         </li>
+         <li>
+            <p>l TFTP</p>
+         </li>
+         <li>
+            <p>l Web</p>
+         </li>
+         <li>
+            <p>FTP, RCP, and TFTP apply to file export and import, such as image upgrades and system backups.</p>
+            <p>Telnet and SSH apply to remote login from the ACOS device to another device. They also apply to RADIUS and TACACS+ traffic. SSH also applies to file import and export using SCP.</p>
+         </li>
+         <li>
+            <p>Web applies to GUI login.</p>
+         </li>
+      </ul>
+  </context></taskbody>
+</task>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-notification_events" xml:lang="en-us">
+   <title>Notification Events</title>
+   <shortdesc>Notifications are sent for the following events:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Notification</keyword>
+        <keyword>Events</keyword>
+        <keyword>Notifications</keyword>
+        <keyword>following</keyword>
+        <keyword>events</keyword>
+        <keyword>Monitoring</keyword>
+        <indexterm>Notification</indexterm>
+        <indexterm>Events</indexterm>
+        <indexterm>Notifications</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <ul>
+         <li>
+            <p>Notifications are sent for the following events:</p>
+         </li>
+         <li>
+            <p>l Monitoring entity creation</p>
+         </li>
+         <li>
+            <p>l Monitoring entity deletion</p>
+         </li>
+         <li>
+            <p>l Anomaly detection</p>
+         </li>
+         <li>
+            <p>l Anomaly clear</p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

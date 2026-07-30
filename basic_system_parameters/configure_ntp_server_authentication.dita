@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_ntp_server_authentication" xml:lang="en-us">
+   <title>Configure NTP Server Authentication</title>
+   <shortdesc>l Currently, aXAPI is not supported for SHA and SHA1 authentication of NTP servers.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>authentication</keyword>
+        <keyword>server</keyword>
+        <keyword>Configure</keyword>
+        <keyword>trusted</keyword>
+        <keyword>Server</keyword>
+        <keyword>Authentication</keyword>
+        <indexterm>authentication</indexterm>
+        <indexterm>server</indexterm>
+        <indexterm>Configure</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>Create a list of authentication keys, which are stored on the ACOS device.</cmd>
+         </step>
+         <step>
+            <cmd>Add the identification numbers of one or more authentication keys to the list of trusted keys. Only keys from the trusted key list are valid for NTP server authentication.</cmd>
+         </step>
+         <step>
+            <cmd>Configure an NTP server and apply a trusted authentication key.</cmd>
+            <info>
+               <note type="note">lThe NTP server and NTP client must reference the same authentication key ID number. If the NTP server and NTP client are configured with different authentication key ID numbers, NTP server authentication will always fail.</note>
+               <p>l Currently, aXAPI is not supported for SHA and SHA1 authentication of NTP servers.</p>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-delete_profile_using_cli" xml:lang="en-us">
+   <title>Delete Profile Using CLI</title>
+   <shortdesc>Use the delete startup-config command to remove a specific configuration profile.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>config</keyword>
+        <keyword>profile</keyword>
+        <keyword>startup</keyword>
+        <keyword>command</keyword>
+        <keyword>configuration</keyword>
+        <keyword>delete</keyword>
+        <indexterm>config</indexterm>
+        <indexterm>profile</indexterm>
+        <indexterm>startup</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>Use the <b>delete startup-config</b> command to remove a specific configuration profile. </p><p>For example:</p><codeblock>ACOS(config)# delete startup-config slb_profile1</codeblock><p>Although the command uses the <b>startup-config</b> option, the command only deletes the configuration profile linked to “startup-config” if you enter that profile’s name. The command deletes only the profile you specify.</p><p>If the configuration profile you specify is linked to “startup-config”, “startup-config” is automatically relinked to the default. (The default is the configuration profile stored in the image area from which the ACOS device most recently rebooted).</p>
+  </context></taskbody>
+</task>

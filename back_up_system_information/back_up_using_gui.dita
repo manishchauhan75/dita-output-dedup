@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-back_up_using_gui" xml:lang="en-us">
+   <title>Back Up Using GUI</title>
+   <shortdesc>To configure backup using the GUI:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Back</keyword>
+        <keyword>Using</keyword>
+        <keyword>configure</keyword>
+        <keyword>backup</keyword>
+        <keyword>using</keyword>
+        <indexterm>Back</indexterm>
+        <indexterm>Using</indexterm>
+        <indexterm>configure</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>To configure backup using the GUI:</p>
+      </context>
+   </taskbody>
+</task>

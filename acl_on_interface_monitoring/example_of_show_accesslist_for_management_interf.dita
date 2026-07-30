@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-example_of_show_accesslist_for_management_interf" xml:lang="en-us">
+   <title>Example of show access-list for management interface :</title>
+   <shortdesc>ACOS# show access-list ipv4 50 Management hit count: 175 access-list 50 permit 198.162.12.0 0.0.0.255 Data</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>access</keyword>
+        <keyword>Example</keyword>
+        <keyword>management</keyword>
+        <keyword>interface</keyword>
+        <keyword>Management</keyword>
+        <keyword>plane</keyword>
+        <indexterm>access</indexterm>
+        <indexterm>Example</indexterm>
+        <indexterm>management</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><codeblock>ACOS# show access-list ipv4 50
+Management hit count: 175
+access-list 50 permit 198.162.12.0 0.0.0.255 Data plane hits:
+0, Management plane hits: 175</codeblock></conbody>
+</concept>

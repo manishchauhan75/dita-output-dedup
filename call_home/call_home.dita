@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-call_home" xml:lang="en-us">
+   <title>Call Home</title>
+   <shortdesc>enables ACOS devices to send diagnostic information securely to the A10 Product Research team. The</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Call</keyword>
+        <keyword>Home</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>information</keyword>
+        <keyword>diagnostic</keyword>
+        <keyword>device</keyword>
+        <indexterm>Call</indexterm>
+        <indexterm>Home</indexterm>
+        <indexterm>ACOS</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>Call Home enables ACOS devices to send diagnostic information securely to the A10 Product Research team. The diagnostic information includes configuration and environmental data such as the ACOS device, it's form factor, deployment location, number of interfaces, L3V partitions, VLANs, and more. It also collects information on the ACOS licenses activated on the device. All the information collected is used to improve the quality of the product.</p><note type="note">Call Home is enabled by default from ACOS 5.2.1-P8 and 6.0.2 versions onwards. You can choose to manually disable the Call Home feature on your ACOS device.</note>
+  </context>
+  <steps id="steps_122138">
+    <step>
+      <cmd>For Call Home to work, the following conditions must be met:
+            l<b>Internet Connection</b> — The ACOS device must be able to reach the internet for Call Home to send diagnostic data to the A10 end-point. This feature does not work with proxy server configuration.
+            l<b>Port</b> — The Call Home data from your ACOS device is sent over TLS protocol using port 443 by default.</cmd>
+    </step>
+    <step>
+      <cmd>The following topics are covered:</cmd>
+    </step>
+    <step>
+      <cmd>
+               <xref href="enable_call_home.dita" scope="local">Enable Call Home</xref>
+               <xref href="enable_call_home.dita" scope="local">201</xref>
+            </cmd>
+    </step>
+    <step>
+      <cmd>
+               <xref href="disable_call_home.dita" scope="local">Disable Call Home</xref>
+               <xref href="disable_call_home.dita" scope="local">202</xref>
+            </cmd>
+    </step>
+    <step>
+      <cmd>
+               <xref href="verify_call_home_registration.dita" scope="local">Verify Call Home Registration</xref>
+               <xref href="verify_call_home_registration.dita" scope="local">202</xref>
+            </cmd>
+    </step>
+    <step>
+      <cmd>
+               <xref href="information_collected_using_call_home.dita" scope="local">Information Collected Using Call Home</xref>
+               <xref href="information_collected_using_call_home.dita" scope="local">202</xref>
+            </cmd>
+    </step>
+  </steps></taskbody>
+</task>

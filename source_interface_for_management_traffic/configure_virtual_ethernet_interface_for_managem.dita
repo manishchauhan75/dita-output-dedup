@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_virtual_ethernet_interface_for_managem" xml:lang="en-us">
+   <title>Configure Virtual Ethernet Interface for Management Traffic</title>
+   <shortdesc>The following commands configure virtual Ethernet interface 2 in the L3V partition called p1:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Ethernet</keyword>
+        <keyword>interface</keyword>
+        <keyword>virtual</keyword>
+        <keyword>partition</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>config</keyword>
+        <indexterm>Ethernet</indexterm>
+        <indexterm>interface</indexterm>
+        <indexterm>virtual</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>The following commands configure virtual Ethernet interface 2 in the L3V partition called p1:</p>
+         <codeblock>ACOS[p1](config)# vlan 2
+ACOS[p1](config-vlan:2)# router-interface ve 2
+ACOS[p1](config-if:ve2)# ip address 10.1.1.254 /24
+ACOS[p1](config-if:ve2)# exit</codeblock>
+         <p>The following command configures the device to use ve 2 as the source interface for management traffic in the p1 partition:</p>
+         <codeblock>ACOS[p1](config)# ip mgmt-traffic traffic-type source-interface ve 2</codeblock>
+         <note type="note">lIf the virtual Ethernet interface belongs to the shared vlan, then the shared virtual Ethernet interface IP address will be used. For example, if <b>vlan 2</b> above is also in the shared partition, the IP address <b>10.1.1.254 /24 </b>will not be used for management traffic, but the IP address as configured for the virtual Ethernet in the shared partition will be used.</note>
+         <p>lSee the <i>Configuring Application Delivery Partitions </i>guide for more information about partitions.</p>
+      </context>
+   </taskbody>
+</task>

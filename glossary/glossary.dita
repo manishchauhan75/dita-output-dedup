@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-glossary" xml:lang="en-us">
+   <title>Glossary</title>
+   <shortdesc>A secure, and ensure high availability of applications. A10 Thunder Series Physical Appliance AES</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Thunder</keyword>
+        <keyword>device</keyword>
+        <keyword>Application</keyword>
+        <keyword>Layer</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>interface</keyword>
+        <indexterm>Thunder</indexterm>
+        <indexterm>device</indexterm>
+        <indexterm>Application</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <ul>
+         <li>
+            <p>
+               <b>A</b>secure, and ensure high availability of applications.<b>A10 Thunder Series Physical </b>
+               <b>Appliance</b>
+               <b>AES</b>
+            </p>
+            <p>A10 Thunder Series is the The Advanced Encryption high-performance hardware Standard (AES) is the solutions for various A10 primary symmetric cipher Networks services. used by IPsec SAs with 128/192/256-bit keys. <b>AAAA</b>The IPv6 DNS record <b>ALG</b>returned by DNS64 syn-The Application Level Gate-thesis when accessing IPv4 way (ALG) enables the servers.device to perform applic-ation layer inspection and <b>ACL</b>translation to support pro-tocols that embed IP An Access Control List address and port inform-(ACL) restricts man-ation within the payload. It agement-plane access by ensures proper operation permitting only authorized of such protocols across source IP addresses.NAT or IPv4/IPv6 trans-lation environments.<b>ADC </b>
+            </p>
+            <p>Application Delivery Con-<b>ARP</b>troller (ADC) is the suite of Address Resolution Pro-Layer 4–7 load balancing tocol (ARP) used by ACOS and application delivery in scaleout deployments to technologies that optimize, resolve IP addresses to </p>
+            <p>MAC addresses. It <b>C</b>enables proper Layer 2 communication between <b>Command-Line Interface (CLI)</b>clustered devices and The text-based interface connected network ele-in which you type com-ments.mands on a command line. You can access the <b>aXAPI</b>CLI directly through the An XML Application Pro-serial console or over the gramming Interface network using Secure based on the Rep-protocol or Unsecure pro-resentational State Trans-tocol.fer (REST) architecture. The aXAPI enables you to <b>cThunder</b>use custom thirdparty cThunder is a con-applications to configure tainerized ACOS image and monitor Application designed to deploy using Delivery Controller (ADC) docker or Openshift on a parameters on the ACOS host operating system.device, and to monitor Ethernet interfaces.<b>Custom Event Templates</b>
+            </p>
+            <p>
+               <b>B</b>Custom Event Templates allow to define your own <b>BareMetal</b>formats for event log messages so that logs The Thunder Bare Metal can be exported in a product line offers high-structure compatible performance software to with external SIEM, log manage the high analytics tools, or demands of today’s organization-specific application networking requirements.and security workloads. </p>
+            <p>
+               <b>D</b>device. This process serves the Web-based <b>Data interface</b>management Graphical User Interface (GUI). A data interface is a phys-ical Ethernet port, a trunk group, or a Virtual <b>Event Logging System</b>Ethernet (VE) interface.The Event Logging Sys-tem is an internal frame-<b>Deployment Mode</b>work responsible for capturing, formatting, ACOS device can be storing, and exporting all deployed into your net-operational, con-work as a Layer 2 switch figuration, and (transparent mode) or a security-related events Layer 3 router (route that occur on the device.mode). </p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

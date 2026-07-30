@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-multiple_portmonitoring_mirror_ports" xml:lang="en-us">
+   <title>Multiple Port-Monitoring Mirror Ports</title>
+   <shortdesc>The following topics are covered:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Port</keyword>
+        <keyword>Mirror</keyword>
+        <keyword>Monitoring</keyword>
+        <keyword>Ports</keyword>
+        <keyword>Multiple</keyword>
+        <keyword>following</keyword>
+        <indexterm>Port</indexterm>
+        <indexterm>Mirror</indexterm>
+        <indexterm>Monitoring</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <ul>
+         <li>
+            <p>The following topics are covered:</p>
+         </li>
+         <li>
+            <p>
+               <xref href="overview_of_port_mirroring.dita" scope="local">Overview of Port Mirroring</xref>
+               <xref href="overview_of_port_mirroring.dita" scope="local">190</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="configure_mirror_ports.dita" scope="local">Configure Mirror Ports</xref>
+               <xref href="configure_mirror_ports.dita" scope="local">190</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="port_monitoring_and_mirroring_for_avcs_devices.dita" scope="local">Port Monitoring and Mirroring for aVCS Devices</xref>
+               <xref href="port_monitoring_and_mirroring_for_avcs_devices.dita" scope="local">192</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="remove_mirror_port_configuration.dita" scope="local">Remove Mirror Port Configuration</xref>
+               <xref href="remove_mirror_port_configuration.dita" scope="local">193</xref>
+            </p>
+         </li>
+      </ul>
+  </context></taskbody>
+</task>

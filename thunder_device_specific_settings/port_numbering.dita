@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA 2.x Topic//EN" "topic.dtd">
+<topic id="id-port_numbering" xml:lang="en-us">
+   <title>Port Numbering</title>
+   <shortdesc>1 2 3 4 5 6 7 8 9 10 11 12 13 14 15</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Port</keyword>
+        <keyword>Numbering</keyword>
+        <indexterm>Port</indexterm>
+        <indexterm>Numbering</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <body>
+      <table id="tbl-ea678929-005">
+         <tgroup cols="16">
+            <colspec colname="c1"/>
+            <colspec colname="c2"/>
+            <colspec colname="c3"/>
+            <colspec colname="c4"/>
+            <colspec colname="c5"/>
+            <colspec colname="c6"/>
+            <colspec colname="c7"/>
+            <colspec colname="c8"/>
+            <colspec colname="c9"/>
+            <colspec colname="c10"/>
+            <colspec colname="c11"/>
+            <colspec colname="c12"/>
+            <colspec colname="c13"/>
+            <colspec colname="c14"/>
+            <colspec colname="c15"/>
+            <colspec colname="c16"/>
+            <tbody>
+               <row>
+                  <entry>1</entry>
+                  <entry>2</entry>
+                  <entry>3</entry>
+                  <entry>4</entry>
+                  <entry>5</entry>
+                  <entry>6</entry>
+                  <entry>7</entry>
+                  <entry>8</entry>
+                  <entry>9</entry>
+                  <entry>10</entry>
+                  <entry>11</entry>
+                  <entry>12</entry>
+                  <entry>13</entry>
+                  <entry>14</entry>
+                  <entry>15</entry>
+                  <entry>16</entry>
+               </row>
+            </tbody>
+         </tgroup>
+      </table>
+   </body>
+</topic>

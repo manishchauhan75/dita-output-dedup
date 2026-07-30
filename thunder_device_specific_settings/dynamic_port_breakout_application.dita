@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-dynamic_port_breakout_application" xml:lang="en-us">
+   <title>Dynamic Port Breakout Application</title>
+   <shortdesc>The following topics are covered:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Port</keyword>
+        <keyword>Breakout</keyword>
+        <keyword>Feature</keyword>
+        <keyword>Dynamic</keyword>
+        <keyword>Application</keyword>
+        <keyword>following</keyword>
+        <indexterm>Port</indexterm>
+        <indexterm>Breakout</indexterm>
+        <indexterm>Feature</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <ul>
+         <li>
+            <p>The following topics are covered:</p>
+         </li>
+         <li>
+            <p>
+               <xref href="port_numbering.dita" scope="local">Port Numbering</xref>
+               <xref href="port_numbering.dita" scope="local">73</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="breakout_feature_important_points.dita" scope="local">Breakout Feature - Important Points</xref>
+               <xref href="breakout_feature_important_points.dita" scope="local">73</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="feature_implementation_example.dita" scope="local">Feature Implementation Example</xref>
+               <xref href="feature_implementation_example.dita" scope="local">74</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="feature_impact_details.dita" scope="local">Feature Impact Details</xref>
+               <xref href="feature_impact_details.dita" scope="local">78</xref>
+            </p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

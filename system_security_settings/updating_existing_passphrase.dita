@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-updating_existing_passphrase" xml:lang="en-us">
+   <title>Updating Existing Passphrase</title>
+   <shortdesc>To update the existing passphrase:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>passphrase</keyword>
+        <keyword>update</keyword>
+        <keyword>Updating</keyword>
+        <keyword>Existing</keyword>
+        <keyword>Passphrase</keyword>
+        <keyword>existing</keyword>
+        <indexterm>passphrase</indexterm>
+        <indexterm>update</indexterm>
+        <indexterm>Updating</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>To update the existing passphrase:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Enter the current passphrase.</cmd>
+            <info>
+               <codeblock>The passphrase has been configured. Do you want to continue to update a 
+new passphrase? [yes/no]: yes
+Please enter your old passphrase before change to new one:xxxxxxxxxx</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>Enter the new passphrase.</cmd>
+            <info>
+               <codeblock>Please enter your new passphrase (minimum 8 characters): yyyyyyyyyy</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>Once the passphrase is set, use the following command to save the passphrase:</cmd>
+            <info>
+               <codeblock>ACOS(config)#write memory all-partitions</codeblock>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

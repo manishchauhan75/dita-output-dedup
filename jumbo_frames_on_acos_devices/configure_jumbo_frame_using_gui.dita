@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_jumbo_frame_using_gui" xml:lang="en-us">
+   <title>Configure Jumbo Frame Using GUI</title>
+   <shortdesc>The following topics are covered:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Jumbo</keyword>
+        <keyword>Configure</keyword>
+        <keyword>Frame</keyword>
+        <keyword>Using</keyword>
+        <keyword>following</keyword>
+        <keyword>topics</keyword>
+        <indexterm>Jumbo</indexterm>
+        <indexterm>Configure</indexterm>
+        <indexterm>Frame</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>The following topics are covered:</p>
+         <p>
+            <xref href="change_mtu_on_interface.dita" scope="local">Change MTU on Interface</xref>
+            <xref href="change_mtu_on_interface.dita" scope="local">141</xref>
+         </p>
+         <p>
+            <xref href="disable_jumbo_support.dita" scope="local">Disable Jumbo Support</xref>
+            <xref href="disable_jumbo_support.dita" scope="local">141</xref>
+         </p>
+      </context>
+   </taskbody>
+</task>

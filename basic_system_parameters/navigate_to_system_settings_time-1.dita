@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-navigate_to_system_settings_time-1" xml:lang="en-us">
+   <title>Navigate to System &gt; Settings &gt; Time .</title>
+   <shortdesc>l Configure an NTP hos with either an IP or hostname.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>server</keyword>
+        <keyword>preferred</keyword>
+        <keyword>Navigate</keyword>
+        <keyword>System</keyword>
+        <keyword>Settings</keyword>
+        <keyword>Time</keyword>
+        <indexterm>server</indexterm>
+        <indexterm>preferred</indexterm>
+        <indexterm>Navigate</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>In the NTP Servers section:</cmd>
+            <info>
+               <p>l Configure an NTP hos with either an IP or hostname.</p>
+               <p>lSelect<b> Enable </b>in the status field to enable the server.</p>
+               <p>lTo designate this server as the preferred server, select the <b>Preferred</b> checkbox.</p>
+               <p>This option allows you to specify a preferred NTP server. You now direct ACOS to use the prioritized NTP server by default and rely on additional NTP servers as backups if the preferred NTP server becomes unavailable.</p>
+               <note type="note">It is recommended that you enable the <b>Preferred</b> option for a single NTP server only. If the preference is selected for more than one NTP server, the prioritized NTP server is determined by an internal calculation.</note>
+            </info>
+         </step>
+         <step>
+            <cmd>3. Click <b>OK</b> to save your changes. The new server is added to the NTP Server table below the configuration fields. </cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

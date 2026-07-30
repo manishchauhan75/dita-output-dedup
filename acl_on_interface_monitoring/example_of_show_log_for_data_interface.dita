@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-example_of_show_log_for_data_interface" xml:lang="en-us">
+   <title>Example of show log for data interface :</title>
+   <shortdesc>ACOS(config)#show log Sep 24 2024 11:30:13 Notice [ACOS]:[eth 2] ICMP type 3 code 3 66.66.66.105</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>ACOS</keyword>
+        <keyword>Example</keyword>
+        <keyword>interface</keyword>
+        <keyword>Notice</keyword>
+        <keyword>ICMP</keyword>
+        <keyword>permitted</keyword>
+        <indexterm>ACOS</indexterm>
+        <indexterm>Example</indexterm>
+        <indexterm>interface</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><codeblock>ACOS(config)#show log
+Sep 24 2024 11:30:13 Notice      [ACOS]:[eth 2] ICMP type 3 code 3 
+66.66.66.105 &gt; 66.66.66.96  ACL rule permitted this packet (ACL 5)
+Sep 24 2024 11:30:13 Notice      [ACOS]:[eth 2] ICMP type 8 code 0 
+66.66.66.105 &gt; 66.66.66.96  ACL rule permitted this packet (ACL 5)</codeblock></conbody>
+</concept>

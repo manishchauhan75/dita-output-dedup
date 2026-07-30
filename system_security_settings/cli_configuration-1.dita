@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-cli_configuration-1" xml:lang="en-us">
+   <title>CLI Configuration</title>
+   <shortdesc>The following commands enable dropping source-routed packets:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>source</keyword>
+        <keyword>following</keyword>
+        <keyword>enable</keyword>
+        <keyword>routed</keyword>
+        <keyword>packets</keyword>
+        <keyword>Configuration</keyword>
+        <indexterm>source</indexterm>
+        <indexterm>following</indexterm>
+        <indexterm>enable</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>The following commands enable dropping source-routed packets:</p><p>l To drop the IPv4 source-routed packets, use the following command:</p><codeblock>ACOS(config)# system ip source-route-pkt-drop-enable</codeblock><p>l To drop the IPv6 source-routed packets, use the following command:</p><codeblock>ACOS(config)# system ipv6 source-route-pkt-drop-enable</codeblock>
+  </context></taskbody>
+</task>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA 2.x Reference//EN" "reference.dtd">
+<reference id="id-configuration_example-1" xml:lang="en-us">
+   <title>Configuration Example</title>
+   <shortdesc>For example, to monitor a particular object or class of objects, add that object or</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Prometheus</keyword>
+        <keyword>metrics</keyword>
+        <keyword>object</keyword>
+        <keyword>class</keyword>
+        <keyword>objects</keyword>
+        <keyword>parameters</keyword>
+        <indexterm>Prometheus</indexterm>
+        <indexterm>metrics</indexterm>
+        <indexterm>object</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <refbody>
+      <section id="sec_d53e9">
+         <p>For example, to monitor a particular object or class of objects, add that object or class of objects to the parameters (params) in the Prometheus YAML file as follows.</p>
+         <p>Sample prometheus.yml Configuration Snippet</p>
+         <codeblock>global:
+  scrape_interval: 5s
+  evaluation_interval: 5s
+scrape_configs:
+  - job_name: 'prometheus_job_fetch_metrics'
+    scheme: 'https' 
+ tls_config:
+  insecure_skip_verify: true
+ static_configs:
+ - targets: ["10.65.22.161:443"]
+ metrics_path: ‘/metrics’
+ params:
+  username:[“username”]
+  password:[“password”]
+        api_endpoint: ["/slb/virtual-server/vs1/stats","/slb/service-
+group/stats", "/slb/virtual-server/vs1/rate"]</codeblock>
+         <p>The descriptions for the parameters are as follows:</p>
+      </section>
+      <properties>
+         <prophead>
+            <proptypehd>Parameter</proptypehd>
+            <propvaluehd>Description</propvaluehd>
+         </prophead>
+         <property>
+            <proptype>scrape_interval</proptype>
+            <propvalue>Time intervals for querying the statistics fields.</propvalue>
+         </property>
+         <property>
+            <proptype>target</proptype>
+            <propvalue>Hostname and port that the Exporter is running on and port must be the same as the port number of the webserver on ACOS Prometheus client.</propvalue>
+         </property>
+      </properties>
+      <properties>
+         <prophead>
+            <proptypehd>Parameter</proptypehd>
+            <propvaluehd>Description</propvaluehd>
+         </prophead>
+         <property>
+            <proptype>api_endpoint</proptype>
+            <propvalue>URI endpoint that the Exporter intercepts to invoke the appropriate aXAPI. (A comma-separated list of APIs can be provided here for a single host.)</propvalue>
+         </property>
+      </properties>
+      <section id="sec_d53e61">
+         <p>In this scenario, once the Prometheus server is up and running, it invokes the query every 15 seconds, as specified in the “scraping interval.api_endpoint”. The API names are passed to them as parameters. The ACOS Prometheus client creates the gauge metrics for each statistics field and exposes the metrics to the Prometheus server.</p>
+         <note type="note">
+            <xref href="https://github.com/a10networks/PrometheusExporter" scope="external" format="html">To enable the Prometheus support and learn about the endpoints that are supported, refer to ACOS Prometheus Exporter.</xref>
+         </note>
+      </section>
+   </refbody>
+</reference>

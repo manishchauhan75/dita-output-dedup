@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="boot_options">
+  <title>Boot Options</title>
+  <topicref href="boot_options/boot_options.dita">
+    <topicref href="boot_options/storage_areas.dita">
+      <topicref href="boot_options/current_storage_information.dita">
+        <topicref href="boot_options/view_storage_information_using_gui.dita"/>
+        <topicref href="boot_options/view_storage_information_using_cli.dita"/>
+      </topicref>
+      <topicref href="boot_options/storage_location_for_future_reboots.dita">
+        <topicref href="boot_options/view_storage_location_for_future_reboots_using_g.dita"/>
+        <topicref href="boot_options/view_storage_location_for_future_reboots_using_c.dita"/>
+      </topicref>
+    </topicref>
+    <topicref href="boot_options/booting_from_different_storage_area.dita">
+      <topicref href="boot_options/temporarily_boot_from_secondary_image_on_acos_de.dita"/>
+      <topicref href="boot_options/permanently_change_storage_area_for_future_reboo.dita">
+        <topicref href="boot_options/change_storage_area_for_reboots_using_gui.dita"/>
+        <topicref href="boot_options/change_storage_area_for_reboots_using_cli.dita"/>
+      </topicref>
+    </topicref>
+  </topicref>
+</map>

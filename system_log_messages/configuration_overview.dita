@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-configuration_overview" xml:lang="en-us">
+   <title>Configuration Overview</title>
+   <shortdesc>When the bandwidth exceeds the threshold, an event is triggered.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>bandwidth</keyword>
+        <keyword>threshold</keyword>
+        <keyword>event</keyword>
+        <keyword>Configuration</keyword>
+        <keyword>Overview</keyword>
+        <keyword>When</keyword>
+        <indexterm>bandwidth</indexterm>
+        <indexterm>threshold</indexterm>
+        <indexterm>event</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>    <ol>
+    <li><xref href="https://documentation.a10networks.com/ACOS/604x/ACOS_6.0.4/html/elog_Responsive_HTML5/Default.htm" scope="external" format="html">Setup event logging infrastructure. See Event Logging Guide.</xref></li>
+    <li><xref href="https://documentation.a10networks.com/ACOS/604x/ACOS_6.0.4/html/mib_Responsive_HTML5/Default.htm" scope="external" format="html">Enable and configure SNMP service, traps, and client. See SNMP MIB Reference.</xref></li>
+    <li><p><xref href="configuration_example.dita" scope="local">Modify the bandwidth threshold at the system-level, if required. </xref></p>
+      <p>When the bandwidth exceeds the threshold, an event is triggered.</p></li>
+    <li>4. Check the logs using the <b>show varlog </b>command.</li>
+    </ol></conbody>
+</concept>

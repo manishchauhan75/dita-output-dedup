@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-dynamic_port_breakout_support_features" xml:lang="en-us">
+   <title>Dynamic Port Breakout Support Features</title>
+   <shortdesc>This feature helps the user to perform and understand the following tasks:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Port</keyword>
+        <keyword>Support</keyword>
+        <keyword>Dynamic</keyword>
+        <keyword>Breakout</keyword>
+        <keyword>following</keyword>
+        <keyword>Supporting</keyword>
+        <indexterm>Port</indexterm>
+        <indexterm>Support</indexterm>
+        <indexterm>Dynamic</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>This feature helps the user to perform and understand the following tasks:</p>
+    <ol>
+    <li>1. Adding support of interface level CLI command “port-breakout” on the <b>Thunder </b>
+               <b>7x50</b> platform.</li>
+    <li>2. Supporting and generating the dynamic <b>plat_if </b>table, which defines the front ports to and/or from Broadcom chipset internal mapping along with the total number of interfaces.</li>
+    <li>Supporting dynamic generation of Broadcom chipset configuration, which defines total numbers of its internal ports along with per-port parameters, such as speed.</li>
+    <li><p>Supporting dynamic parse of ACOS startup configuration file to support the above-mentioned task items 2 and 3.</p>
+      <p>The following topics are covered:</p>
+               <p>
+                  <xref href="logical_port_mapping_support.dita" scope="local">Logical Port Mapping Support</xref>
+                  <xref href="logical_port_mapping_support.dita" scope="local">71</xref>
+               </p>
+               <p>
+                  <xref href="support_for_dynamic_port_breakout.dita" scope="local">Support for Dynamic Port Breakout</xref>
+                  <xref href="support_for_dynamic_port_breakout.dita" scope="local">72</xref>
+               </p>
+               <p>
+                  <xref href="port_mapping_implementation_example.dita" scope="local">Port Mapping Implementation Example</xref>
+                  <xref href="port_mapping_implementation_example.dita" scope="local">72</xref>
+               </p></li>
+    </ol></conbody>
+</concept>

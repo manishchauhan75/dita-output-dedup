@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-anomaly_detection" xml:lang="en-us">
+   <title>Anomaly Detection</title>
+   <shortdesc>Sensitivity settings help in anomaly detection. 3 consecutive spikes mean the monitored parameter is anomalous.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>settings</keyword>
+        <keyword>Anomaly</keyword>
+        <keyword>Detection</keyword>
+        <keyword>Sensitivity</keyword>
+        <keyword>anomaly</keyword>
+        <keyword>detection</keyword>
+        <indexterm>settings</indexterm>
+        <indexterm>Anomaly</indexterm>
+        <indexterm>Detection</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>Sensitivity settings help in anomaly detection. 3 consecutive spikes mean the monitored parameter is anomalous. There are two settings:</p>
+      <p>l<b>Low sensitivity</b>: This is what the system defaults to. In this case, any sample that is greater than 2 times the threshold is a spike.</p>
+      <p>l<b>High sensitivity</b>: Any sample that is greater than 2 times the standard deviation mean is a spike.</p>
+   </conbody>
+</concept>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-view_storage_location_for_future_reboots_using_g" xml:lang="en-us">
+   <title>View Storage Location for Future Reboots Using GUI</title>
+   <shortdesc>Hover over System in the navigation bar, and select Settings .</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>View</keyword>
+        <keyword>Storage</keyword>
+        <keyword>Location</keyword>
+        <keyword>Future</keyword>
+        <keyword>Reboots</keyword>
+        <keyword>Using</keyword>
+        <indexterm>View</indexterm>
+        <indexterm>Storage</indexterm>
+        <indexterm>Location</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>1. Hover over <b>System</b> in the navigation bar, and select <b>Settings</b>.</cmd>
+         </step>
+         <step>
+            <cmd>2. Click <b>Boot Image</b> on the menu bar. </cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

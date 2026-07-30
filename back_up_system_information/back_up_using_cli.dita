@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-back_up_using_cli" xml:lang="en-us">
+   <title>Back Up Using CLI</title>
+   <shortdesc>This section provides examples of how to back up your system using the CLI.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>system</keyword>
+        <keyword>using</keyword>
+        <keyword>backup</keyword>
+        <keyword>exampleuser</keyword>
+        <keyword>config</keyword>
+        <keyword>Back</keyword>
+        <indexterm>system</indexterm>
+        <indexterm>using</indexterm>
+        <indexterm>backup</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>This section provides examples of how to back up your system using the CLI.</p>
+      <p>The following example creates a backup of the system (startup-config file, aFleX scripts, and SSL certificates and keys) on a remote server using SCP.</p>
+      <codeblock>ACOS(config)# backup system 
+scp://exampleuser@192.168.3.3/home/users/exampleuser/backups/backupfile.ta
+r.gz</codeblock>
+      <p>The following example creates a daily backup of the log entries in the syslog buffer. The connection to the remote server will be established using SCP on the management interface (<b>use-mgmt-port</b>). </p>
+      <codeblock>ACOS(config)# backup log period 1 use-mgmt-port 
+scp://exampleuser@192.168.3.3/home/users/exampleuser/backups/backuplog.tar
+.gz</codeblock>
+   </conbody>
+</concept>

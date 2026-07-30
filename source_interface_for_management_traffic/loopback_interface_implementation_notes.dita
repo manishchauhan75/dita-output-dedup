@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-loopback_interface_implementation_notes" xml:lang="en-us">
+   <title>Loopback Interface Implementation Notes</title>
+   <shortdesc>Some notes to consider for loopback interfaces:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>interface</keyword>
+        <keyword>loopback</keyword>
+        <keyword>management</keyword>
+        <keyword>traffic</keyword>
+        <keyword>address</keyword>
+        <keyword>Loopback</keyword>
+        <indexterm>interface</indexterm>
+        <indexterm>loopback</indexterm>
+        <indexterm>management</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>Some notes to consider for loopback interfaces:</p>
+      <p>l Loopback interface IP address – The loopback interface you specify when configuring this feature must have an IP address configured on it. Otherwise, this feature does not take effect.</p>
+      <p>lManagement interface – If use of the management interface as the source for management traffic is also enabled, the loopback interface takes precedence over the management interface. The loopback interface’s IP address will be used instead of the management interface’s IP address as the source for the management traffic. In conjunction, the <b>use-mgmt-port</b> CLI option will have no effect.</p>
+      <p>lPing traffic – Configuration for use of a loopback interface as the source for management traffic does not apply to ping traffic. By default, ping packets are sourced from the best interface based on the ACOS route table. You can override the default interface selection by specifying a loopback or other type of interface as part of the <b>ping</b> command. (See the <i>Command Line Interface Reference</i> for syntax information.)</p>
+   </conbody>
+</concept>

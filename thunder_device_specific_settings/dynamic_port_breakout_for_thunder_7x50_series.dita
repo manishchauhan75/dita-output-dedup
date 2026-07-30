@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA 2.x Topic//EN" "topic.dtd">
+<topic id="id-dynamic_port_breakout_for_thunder_7x50_series" xml:lang="en-us">
+   <title>Dynamic Port Breakout for Thunder 7x50 Series</title>
+   <shortdesc>This feature helps in enhancing the dynamic port splitting/breakout support for the Thunder 7x50 series.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Thunder</keyword>
+        <keyword>Dynamic</keyword>
+        <keyword>Port</keyword>
+        <keyword>Breakout</keyword>
+        <keyword>Series</keyword>
+        <keyword>feature</keyword>
+        <indexterm>Thunder</indexterm>
+        <indexterm>Dynamic</indexterm>
+        <indexterm>Port</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <body>
+      <p>This feature helps in enhancing the dynamic port splitting/breakout support for the <b>Thunder 7x50</b> series.</p>
+   </body>
+</topic>

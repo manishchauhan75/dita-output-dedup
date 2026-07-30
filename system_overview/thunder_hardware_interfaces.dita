@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA 2.x Topic//EN" "topic.dtd">
+<topic id="id-thunder_hardware_interfaces" xml:lang="en-us">
+   <title>Thunder Hardware Interfaces</title>
+   <shortdesc>See the Installation Guide for your A10 Thunder Series model.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Thunder</keyword>
+        <keyword>Hardware</keyword>
+        <keyword>Interfaces</keyword>
+        <keyword>Installation</keyword>
+        <keyword>Guide</keyword>
+        <keyword>Series</keyword>
+        <indexterm>Thunder</indexterm>
+        <indexterm>Hardware</indexterm>
+        <indexterm>Interfaces</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <body>
+      <p>
+         <xref href="https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/" scope="external" format="html">See the Installation Guide for your A10 Thunder Series model.</xref>
+      </p>
+   </body>
+</topic>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-view_configurations_using_cli" xml:lang="en-us">
+   <title>View Configurations Using CLI</title>
+   <shortdesc>To view locally stored configuration information, use the show startup-config command.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>startup</keyword>
+        <keyword>config</keyword>
+        <keyword>command</keyword>
+        <keyword>configuration</keyword>
+        <keyword>partition</keyword>
+        <keyword>locally</keyword>
+        <indexterm>startup</indexterm>
+        <indexterm>config</indexterm>
+        <indexterm>command</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>To view locally stored configuration information, use the <b>show startup-config</b>command.</p>
+      <p>lTo display a list of the locally stored configuration profiles, use the <b>show startup-</b>
+         <b>config all</b> command.</p>
+      <p>lThe <b>show startup-config all-partitions</b> command shows all resources in all partitions. In this case, the resources in the shared partition are listed first, followed by the resources in each L3V partition. You can also specify a single partition instead of <b>all-partitions</b> to view the startup-config for the specified partition only.</p>
+      <p>lThe <b>show startup-config profile </b>
+         <i>profile-name</i> command displays the commands that are in the specified configuration profile. </p>
+      <note type="note">For CLI syntax information about show startup-config, see the <i>Command Line Interface Reference</i> Guide.</note>
+   </conbody>
+</concept>

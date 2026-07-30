@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-system_memory" xml:lang="en-us">
+   <title>System Memory</title>
+   <shortdesc>If your current device has less memory than the backup device (for example, 16 GB</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>device</keyword>
+        <keyword>current</keyword>
+        <keyword>System</keyword>
+        <keyword>Memory</keyword>
+        <keyword>memory</keyword>
+        <keyword>backup</keyword>
+        <indexterm>device</indexterm>
+        <indexterm>current</indexterm>
+        <indexterm>System</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>If your current device has less memory than the backup device (for example, 16 GB on the current device but 32 GB on the previous device), this can adversely affect system performance.</p>
+   </conbody>
+</concept>

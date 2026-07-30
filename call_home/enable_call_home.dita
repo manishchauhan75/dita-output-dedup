@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-enable_call_home" xml:lang="en-us">
+   <title>Enable Call Home</title>
+   <shortdesc>To enable Call Home, verify the internet connectivity and configure the call-home profile on the</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Call</keyword>
+        <keyword>Home</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>profile</keyword>
+        <keyword>device</keyword>
+        <keyword>Enable</keyword>
+        <indexterm>Call</indexterm>
+        <indexterm>Home</indexterm>
+        <indexterm>ACOS</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>To enable Call Home, verify the internet connectivity and configure the call-home profile on the ACOS device.</p><codeblock>ACOS(config)# call-home profile
+ACOS(config-profile)# register</codeblock><p>The register command enables the Call Home service. Once enabled, the Call Home data is collected from the ACOS device every 24 hours at midnight.</p>
+  </context></taskbody>
+</task>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="thunder_device_specific_settings">
+  <title>Thunder Device Specific Settings</title>
+  <topicref href="thunder_device_specific_settings/thunder_device_specific_settings.dita">
+    <topicref href="thunder_device_specific_settings/interface_ethernet_port_group_speed_on_th7460.dita">
+      <topicref href="thunder_device_specific_settings/interface_ethernet_ports.dita"/>
+      <topicref href="thunder_device_specific_settings/configure_group_speed_interface_ethernet_port_12.dita">
+        <topicref href="thunder_device_specific_settings/quad_port_group_mapping_quad_group_ports_interfa.dita"/>
+        <topicref href="thunder_device_specific_settings/example.dita"/>
+        <topicref href="thunder_device_specific_settings/example-1.dita"/>
+      </topicref>
+      <topicref href="thunder_device_specific_settings/limitations-2.dita"/>
+    </topicref>
+    <topicref href="thunder_device_specific_settings/dynamic_port_breakout_for_thunder_7x50_series.dita">
+      <topicref href="thunder_device_specific_settings/overview.dita"/>
+      <topicref href="thunder_device_specific_settings/dynamic_port_breakout_support_features.dita">
+        <topicref href="thunder_device_specific_settings/logical_port_mapping_support.dita"/>
+        <topicref href="thunder_device_specific_settings/support_for_dynamic_port_breakout.dita"/>
+        <topicref href="thunder_device_specific_settings/port_mapping_implementation_example.dita"/>
+      </topicref>
+      <topicref href="thunder_device_specific_settings/dynamic_port_breakout_application.dita">
+        <topicref href="thunder_device_specific_settings/port_numbering.dita"/>
+        <topicref href="thunder_device_specific_settings/breakout_feature_important_points.dita"/>
+        <topicref href="thunder_device_specific_settings/feature_implementation_example.dita"/>
+        <topicref href="thunder_device_specific_settings/feature_impact_details.dita"/>
+      </topicref>
+    </topicref>
+  </topicref>
+</map>

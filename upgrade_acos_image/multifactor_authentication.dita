@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-multifactor_authentication" xml:lang="en-us">
+   <title>Multi-Factor Authentication</title>
+   <shortdesc>ACOS supports Multi-Factor Authentication (MFA) mechanism for upgrading ACOS software image. This enhances security by</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>ACOS</keyword>
+        <keyword>Multi</keyword>
+        <keyword>Factor</keyword>
+        <keyword>Authentication</keyword>
+        <keyword>supports</keyword>
+        <keyword>mechanism</keyword>
+        <indexterm>ACOS</indexterm>
+        <indexterm>Multi</indexterm>
+        <indexterm>Factor</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>ACOS supports Multi-Factor Authentication (MFA) mechanism for upgrading ACOS software image. This enhances security by ensuring that only authorized users can perform upgrades.</p>
+         <p>If a multi-factor authentication is set up, then ACOS can automatically detect whether the authentication server enforces an additional verification step. This feature applies to all A10 products running ACOS.</p>
+      </context>
+   </taskbody>
+</task>

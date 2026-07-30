@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-discovery_monitoring" xml:lang="en-us">
+   <title>Discovery Monitoring</title>
+   <shortdesc>Monitoring samples are collected for every ACOS partition receiving and generating the samples, creating keys</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Monitoring</keyword>
+        <keyword>samples</keyword>
+        <keyword>partition</keyword>
+        <keyword>Discovery</keyword>
+        <keyword>collected</keyword>
+        <keyword>every</keyword>
+        <indexterm>Monitoring</indexterm>
+        <indexterm>samples</indexterm>
+        <indexterm>partition</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>Monitoring samples are collected for every ACOS partition receiving and generating the samples, creating keys as specified in the partition configuration.</p>
+   </conbody>
+</concept>

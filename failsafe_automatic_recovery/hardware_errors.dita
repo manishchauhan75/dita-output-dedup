@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-hardware_errors" xml:lang="en-us">
+   <title>Hardware Errors</title>
+   <shortdesc>When fail-safe monitoring is enabled for hardware errors, the following types of errors are detected:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>stops</keyword>
+        <keyword>errors</keyword>
+        <keyword>working</keyword>
+        <keyword>processor</keyword>
+        <keyword>Fail</keyword>
+        <keyword>triggered</keyword>
+        <indexterm>stops</indexterm>
+        <indexterm>errors</indexterm>
+        <indexterm>working</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <ul>
+         <li>
+            <p>When fail-safe monitoring is enabled for hardware errors, the following types of errors are detected:</p>
+         </li>
+         <li>
+            <p>l SSL processor stops working – Fail-safe is triggered if an SSL processor stops working.</p>
+         </li>
+         <li>
+            <p>l Compression processor stops working – Fail-safe is triggered if an HTTP compression processor stops.</p>
+         </li>
+         <li>
+            <p>l FPGA stops working – Fail-safe is triggered if either of these internal queues stops working.</p>
+         </li>
+         <li>
+            <p>If any of these types of errors occurs, the ACOS device captures diagnostic information, then reboots.</p>
+         </li>
+      </ul>
+      <note type="note">Fail-safe recovery also can be triggered by a “PCI not ready” condition. This fail-safe recovery option is enabled by default and can not be disabled. </note>
+   </conbody>
+</concept>

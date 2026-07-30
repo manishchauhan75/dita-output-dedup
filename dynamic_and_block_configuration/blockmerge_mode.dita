@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-blockmerge_mode" xml:lang="en-us">
+   <title>Block-Merge Mode</title>
+   <shortdesc>In block-merge mode, existing elements edited in block-merge mode are replaced with your new definitions</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>merge</keyword>
+        <keyword>block</keyword>
+        <keyword>configuration</keyword>
+        <keyword>config</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>server</keyword>
+        <indexterm>merge</indexterm>
+        <indexterm>block</indexterm>
+        <indexterm>configuration</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>In block-merge mode, existing elements edited in block-merge mode are replaced with your new definitions and then merged with the remaining configuration with <b>block-merge-end</b>.</p>
+         <p>If the running configuration is not committed before entering “block-merge” mode, then all changes made before and after “block-merge” mode are committed when you end “block-merge” mode.</p>
+         <note type="note">In this release, a setting to control the behavior of block-merge mode called merge mode is supported. In the merge mode, any child instances of the old configuration are retained if not present in the new configuration. The merge mode can be accessed using the merge-mode-add command from the Global configuration mode.</note>
+         <p>The following is an example showing how block-merge mode works. First, view the existing SLB configuration:</p>
+         <codeblock xml:space="preserve">ACOS(config)# show run | sec slb
+slb server s1 2.2.2.2
+  port 80 tcp
+    sampling-enable all
+slb virtual-server vip1 1.1.1.1
+  port 80 tcp
+    sampling-enable curr_conn
+    sampling-enable total_conn
+ACOS(config)#</codeblock>
+         <p>Next, edit the SLB server configuration to exclude the baselining configuration (<b>sampling-enable</b> command):</p>
+         <codeblock xml:space="preserve">ACOS(config)# block-merge-start
+Beginning merge mode. Enter configuration followed by 'block-merge-end' to 
+merge configuration into running.
+ACOS(config)# slb server s1 2.2.2.2
+ACOS(config-real server)# port 80 tcp
+ACOS(config-real server-node port)# exit
+ACOS(config-real server)# exit
+ACOS(config)# block-merge-end
+Configuration merged into running.
+ACOS(config)#</codeblock>
+         <p>View the running configuration again:</p>
+         <codeblock xml:space="preserve">ACOS(config)# show run | sec slb
+slb server s1 2.2.2.2
+  port 80 tcp
+slb virtual-server vip1 1.1.1.1
+  port 80 tcp
+    sampling-enable curr_conn
+    sampling-enable total_conn
+ACOS(config)#</codeblock>
+         <p>The changes are merged into the existing running-config so that “<b>sampling-enable </b>
+            <b>all</b>” is no longer part of the SLB real server configuration.</p></conbody>
+</concept>

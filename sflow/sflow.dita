@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-sflow" xml:lang="en-us">
+   <title>sFlow</title>
+   <shortdesc>ACOS can act as an sFlow agent by sampling random packets and sending statistics in</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Flow</keyword>
+        <keyword>sampling</keyword>
+        <keyword>supported</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>agent</keyword>
+        <keyword>interfaces</keyword>
+        <indexterm>Flow</indexterm>
+        <indexterm>sampling</indexterm>
+        <indexterm>supported</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>ACOS can act as an sFlow agent by sampling random packets and sending statistics in an sFlow datagram to an external sFlow collector for analysis.</p>
+      <ul>
+         <li>
+            <p>Some important implementation notes:</p>
+            <p>l sFlow data collection is supported only for individual Ethernet data ports and VE interfaces. Data collection cannot be performed on trunk interfaces, loopback interfaces, or on the management interface of ACOS.</p>
+         </li>
+         <li>
+            <p>l Host resource sampling is not supported:</p>
+         </li>
+         <li>
+            <p>l Application behavior sampling is not supported</p>
+         </li>
+         <li>
+            <p>l Configuration of sFlow agent behavior using SNMP is not supported</p>
+         </li>
+         <li>
+            <p>The following topics are covered:</p>
+         </li>
+         <li>
+            <p>
+               <xref href="sflow_sampling_types.dita" scope="local">sFlow Sampling Types</xref>
+               <xref href="sflow_sampling_types.dita" scope="local">194</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="information_included_in_sflow_datagrams.dita" scope="local">Information Included in sFlow Datagrams</xref>
+               <xref href="information_included_in_sflow_datagrams.dita" scope="local">196</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="sflow_configuration.dita" scope="local">sFlow Configuration</xref>
+               <xref href="sflow_configuration.dita" scope="local">196</xref>
+            </p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

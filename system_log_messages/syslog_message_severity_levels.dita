@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-syslog_message_severity_levels" xml:lang="en-us">
+   <title>Syslog Message Severity Levels</title>
+   <shortdesc>The standard Syslog message severity levels are supported:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Syslog</keyword>
+        <keyword>Message</keyword>
+        <keyword>Severity</keyword>
+        <keyword>Levels</keyword>
+        <keyword>standard</keyword>
+        <keyword>message</keyword>
+        <indexterm>Syslog</indexterm>
+        <indexterm>Message</indexterm>
+        <indexterm>Severity</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <ul>
+         <li>
+            <p>The standard Syslog message severity levels are supported:</p>
+         </li>
+         <li>
+            <p>l Emergency – 0</p>
+         </li>
+         <li>
+            <p>l Alert – 1</p>
+         </li>
+         <li>
+            <p>l Critical – 2</p>
+         </li>
+         <li>
+            <p>l Error – 3</p>
+         </li>
+         <li>
+            <p>l Warning – 4</p>
+         </li>
+         <li>
+            <p>l Notification – 5</p>
+         </li>
+         <li>
+            <p>l Information – 6</p>
+         </li>
+         <li>
+            <p>l Debugging – 7</p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

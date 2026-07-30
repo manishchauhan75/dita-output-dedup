@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-feature_impact_details" xml:lang="en-us">
+   <title>Feature Impact Details</title>
+   <shortdesc>The following is a list of important points regarding the impact of this feature:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>feature</keyword>
+        <keyword>regarding</keyword>
+        <keyword>impact</keyword>
+        <keyword>breakout</keyword>
+        <keyword>ports</keyword>
+        <keyword>Feature</keyword>
+        <indexterm>feature</indexterm>
+        <indexterm>regarding</indexterm>
+        <indexterm>impact</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <ul>
+         <li>
+            <p>The following is a list of important points regarding the impact of this feature:</p>
+         </li>
+         <li>
+            <p>l There must be no impact on fast path traffic after the breakout is enabled.</p>
+         </li>
+         <li>
+            <p>l The control CPUs may experience minor higher usage because of the augmented front ports.</p>
+            <p>l The details regarding the configuration to breakout ports cannot be preserved before or after the feature is enabled or disabled.</p>
+            <p>l The LED microprocessor does not need to be reprogrammed to reflect the link or activity status of the newly acquired breakout ports.</p>
+         </li>
+      </ul>
+      <note type="note">lFor more information on this feature, see <i>Dynamic Port Breakout </i>
+         <i>Support</i> or <i>Port Splitting Support</i> under the various guides from the <i>Hardware or Platform Documents </i>section.</note>
+      <p>lThe CLI/command details are also available in the <i>Command Line </i>
+         <i>Interface Reference</i> and <i>aXAPI Reference Guide</i> for this feature.</p>
+      <fig id="img-66c61941-012">
+         <title>Img P0021 001</title>
+         <image href="../assets/img_p0021_001.png" placement="break" width="2551" height="3301">
+            <alt>placeholder</alt>
+         </image>
+      </fig>
+   </conbody>
+</concept>

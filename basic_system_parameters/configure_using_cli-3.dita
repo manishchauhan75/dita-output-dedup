@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_using_cli-3" xml:lang="en-us">
+   <title>Configure Using CLI</title>
+   <shortdesc>To configure a preferred NTP server using the CLI, use the ntp server command from</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>server</keyword>
+        <keyword>command</keyword>
+        <keyword>preferred</keyword>
+        <keyword>prefer</keyword>
+        <keyword>config</keyword>
+        <keyword>ACOS</keyword>
+        <indexterm>server</indexterm>
+        <indexterm>command</indexterm>
+        <indexterm>preferred</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>To configure a preferred NTP server using the CLI, use the <b>ntp server</b> command from Global Configuration mode, then use the <b>prefer</b> command to make this the preferred server:</p>
+         <codeblock>ACOS(config)# ntp server 216.171.124.36
+ACOS(config-ntpsvr:216.171.124.36)# prefer</codeblock>
+         <p>Use the <b>show running-config</b> command to verify your configuration:</p>
+         <codeblock>ACOS(config-ipv4-serveraddr:216.171.124.36)# show run | begin ntp server
+ntp server 207.69.131.204
+!
+ntp server 207.69.131.205
+!
+ntp server 216.171.124.36
+  prefer
+!
+...</codeblock>
+      </context>
+   </taskbody>
+</task>

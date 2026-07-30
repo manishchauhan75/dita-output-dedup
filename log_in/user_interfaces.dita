@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-user_interfaces" xml:lang="en-us">
+   <title>User Interfaces</title>
+   <shortdesc>ACOS devices provide the following user interfaces:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>interfaces</keyword>
+        <keyword>access</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>following</keyword>
+        <keyword>interface</keyword>
+        <keyword>Secure</keyword>
+        <indexterm>interfaces</indexterm>
+        <indexterm>access</indexterm>
+        <indexterm>ACOS</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>ACOS devices provide the following user interfaces:</p><p>l Command-Line Interface (CLI) – Text-based interface in which you type commands on a command line. You can access the CLI directly through the serial console or over the network using either of the following protocols:</p><ul>
+         <li>Secure protocol – Secure Shell (SSH) (versions 1 and 2)</li>
+         <li>Unsecure protocol – Telnet (if enabled)</li>
+      </ul><p>l Graphical User Interface (GUI) – Web-based interface in which you click to access configuration or management pages and type or select values to configure or manage the device. You can access the GUI using either of the following protocols:</p><ul>
+         <li>Secure protocol – Hypertext Transfer Protocol over Secure Socket Layer (HTTPS)</li>
+         <li>Unsecure protocol – Hypertext Transfer Protocol (HTTP)</li>
+      </ul><p>l aXAPI – XML Application Programming Interface based on the Representational State Transfer (REST) architecture. The aXAPI enables you to use custom third- party applications to configure and monitor Application Delivery Controller (ADC) parameters on the ACOS device, and to monitor Ethernet interfaces. (For more information, see the aXAPI Reference.)</p><note type="note">By default, Telnet access is disabled on all interfaces, including the management interface. SSH, HTTP, HTTPS, and SNMP access are enabled by default on the management interface only, and disabled by default on all data interfaces. The maximum number of CLI, GUI, and aXAPI sessions that can be opened simultaneously on an ACOS device depends on the specific device.</note>
+  </context></taskbody>
+</task>

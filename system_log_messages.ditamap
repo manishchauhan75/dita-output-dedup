@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="system_log_messages">
+  <title>System Log Messages</title>
+  <topicref href="system_log_messages/system_log_messages.dita">
+    <topicref href="system_log_messages/destinations_for_syslog_messages.dita"/>
+    <topicref href="system_log_messages/syslog_message_severity_levels.dita"/>
+    <topicref href="system_log_messages/configurable_syslog_parameters.dita">
+      <topicref href="system_log_messages/system_log_settings.dita"/>
+      <topicref href="system_log_messages/operational_logging.dita"/>
+    </topicref>
+    <topicref href="system_log_messages/configure_singlepriority_logging.dita"/>
+    <topicref href="system_log_messages/configure_log_rate_limiting.dita">
+      <topicref href="system_log_messages/configure_using_gui-10.dita"/>
+      <topicref href="system_log_messages/configure_using_cli-10.dita">
+        <topicref href="system_log_messages/specify_multiple_syslog_servers.dita"/>
+        <topicref href="system_log_messages/specify_protocol_ports.dita"/>
+        <topicref href="system_log_messages/send_the_syslog_over_tlsssl.dita"/>
+        <topicref href="system_log_messages/deleting_the_configuration_and_template_using_sy.dita"/>
+        <topicref href="system_log_messages/send_log_messages_to_server_in_another_partition.dita"/>
+        <topicref href="system_log_messages/send_log_messages_by_email.dita"/>
+      </topicref>
+    </topicref>
+    <topicref href="system_log_messages/configure_alerts_for_modular_license.dita">
+      <topicref href="system_log_messages/configuration_overview.dita"/>
+      <topicref href="system_log_messages/configuration_example.dita"/>
+      <topicref href="system_log_messages/log_example.dita"/>
+    </topicref>
+  </topicref>
+</map>

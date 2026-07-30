@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-disable_deletion_using_cli" xml:lang="en-us">
+   <title>Disable Deletion Using CLI</title>
+   <shortdesc>To disable the deletion of referenced objects using CLI:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>referenced</keyword>
+        <keyword>objects</keyword>
+        <keyword>config</keyword>
+        <keyword>delete</keyword>
+        <keyword>server</keyword>
+        <keyword>disable</keyword>
+        <indexterm>referenced</indexterm>
+        <indexterm>objects</indexterm>
+        <indexterm>config</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>To disable the deletion of referenced objects using CLI:</p>
+         <codeblock>ACOS(config)# system config-mgmt delete-referenced-tagged-objects disable</codeblock>
+         <p>The <b>system config-mgmt</b> command provides <b>delete-referenced-tagged-objects</b>option for automatic and manual deletion. </p>
+         <p>l When this option is enabled and if an attempt is made to delete, the referenced objects are deleted directly without any prompt message, which is the legacy and default behaviour. This applies to SLB real server, service-group, virtual server, and</p>
+         <p>SLB template within Shared and L3V partition.</p>
+         <p>l When this option is disabled and if an attempt is made to delete, a message is displayed indicating that the object has tagged references that must be removed first. These references must be manually deleted before the object can be successfully removed. This applies to SLB real server, service-group, virtual server, and SLB template within Shared and L3V partition.</p>
+         <p>The following example shows an attempt to delete a referenced real server named 's1' in the Shared partition:</p>
+         <codeblock>ACOS(config)# system config-mgmt delete-referenced-tagged-objects disable
+ACOS(config)# no slb server s1
+This object has other objects referencing this. Please remove references 
+first.</codeblock>
+         <p>
+            <xref href="https://documentation.a10networks.com/ACOS/605x/ACOS_6.0.5/html/cli_master_Responsive_HTML5/Default.htm#cli-reference/system_config-mgmt.htm" scope="external" format="html">For more information about the configuration options and commands, see Command </xref>
+            <xref href="https://documentation.a10networks.com/ACOS/605x/ACOS_6.0.5/html/cli_master_Responsive_HTML5/Default.htm#cli-reference/system_config-mgmt.htm" scope="external" format="html">Line Interface Reference.</xref>
+         </p>
+      </context>
+   </taskbody>
+</task>

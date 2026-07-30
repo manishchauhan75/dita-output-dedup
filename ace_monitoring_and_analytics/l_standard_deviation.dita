@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-l_standard_deviation" xml:lang="en-us">
+   <title>l Standard deviation</title>
+   <shortdesc>l Threshold : The highest value that was observed for the given metric that was</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>anomaly</keyword>
+        <keyword>Standard</keyword>
+        <keyword>deviation</keyword>
+        <keyword>Threshold</keyword>
+        <keyword>highest</keyword>
+        <keyword>value</keyword>
+        <indexterm>anomaly</indexterm>
+        <indexterm>Standard</indexterm>
+        <indexterm>deviation</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>l<b>Threshold</b>: The highest value that was observed for the given metric that was not an anomaly.</p>
+      <p>l<b>Continuous learning</b>: Through continuous monitoring of data or x-flow traffic, A sample is considered if it is not anomalous. Also, when 3 consecutive spikes, are detected, it is considered an anomaly.</p>
+   </conbody>
+</concept>

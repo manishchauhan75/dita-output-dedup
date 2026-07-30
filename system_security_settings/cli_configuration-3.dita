@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-cli_configuration-3" xml:lang="en-us">
+   <title>CLI Configuration</title>
+   <shortdesc>To configure disk encryption, perform the following steps:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>encryption</keyword>
+        <keyword>passphrase</keyword>
+        <keyword>status</keyword>
+        <keyword>following</keyword>
+        <keyword>system</keyword>
+        <keyword>command</keyword>
+        <indexterm>encryption</indexterm>
+        <indexterm>passphrase</indexterm>
+        <indexterm>status</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>To configure disk encryption, perform the following steps:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Check the disk encryption status using the following command:</cmd>
+            <info>
+               <codeblock>ACOS(config)# show system disk-encryption status
+Disk encryption status:(Unsupported)
+Configured:No
+Encrypted:No</codeblock>
+               <p>An " Unsupported " status indicates that the disk encryption license is not applied.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Import the license provided for disk encryption using the following command:</cmd>
+            <info>
+               <codeblock>ACOS# import glm-license disk_encryption_lic use-mgmt-port &lt;license_
+filepath&gt;</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>Check the available ciphers for disk encryption using the following command:</cmd>
+            <info>
+               <codeblock>ACOS(config)# system enable-disk-encryption cipher ?
+aes      cipher aes
+serpent  cipher serpent
+twofish  cipher twofish</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>Encrypt the disk using the following command syntax:</cmd>
+            <info>
+               <codeblock>ACOS(config)# system enable-disk-encryption cipher {aes | serpent | 
+twofish} {passphrase &lt;passphrase_string&gt; | passphrase-base64 &lt;base64_
+format_passphrase&gt;}</codeblock>
+               <note type="note">Back up the passphrase securely as it cannot be recovered if lost.</note>
+            </info>
+         </step>
+         <step>
+            <cmd>Execute the following disk encryption command:</cmd>
+            <info>
+               <note type="note">The passphrase must be between 16 and 64 characters.</note>
+               <codeblock>ACOS(config)# system enable-disk-encryption cipher aes passphrase 
+&lt;plain_passphrase_string&gt;
+Creating backup.
+It will take some time...
+......................................................................
+.............................
+......................................................................
+.............................
+......................................................................
+...............
+Disk encryption is enabled
+Reboot the system to encrypt the disk</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>Check the disk encryption status using the following command:</cmd>
+            <info>
+               <codeblock>ACOS(config)# show system disk-encryption status
+Disk encryption status:
+Configured:Yes
+Encrypted:No</codeblock>
+               <p>" Configured:Yes " indicates that the system has applied disk encryption, and it will complete after a reboot.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>To complete the encryption process, reboot the device.</cmd>
+         </step>
+         <step>
+            <cmd>Check the disk encryption status after the reboot, using the following command:</cmd>
+            <info>
+               <codeblock>ACOS(config)# show system disk-encryption status
+Disk encryption status:
+Configured:Yes
+Encrypted:Yes</codeblock>
+               <p>To reconfigure the disk encryption (either to change the encryption cipher or passphrase), perform the following steps:</p>
+               <p>
+                  <b>Prerequisite:</b> Before changing the cipher or passphrase format, ensure that you have the original passphrase in either plain-text or base64 format.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Reconfigure the device with a new cipher or passphrase using the following command:</cmd>
+            <info>
+               <codeblock>ACOS(config)# system enable-disk-encryption cipher serpent passphrase-
+base64 &lt;new_base64-encoded_passphrase_string&gt;
+Disk encryption already configured. Do you want configure again? 
+[yes/no]:yes
+Enter the old passphrase:&lt;old_passphrase_used_for_encryption&gt;
+Creating backup.
+It will take some time...
+......................................................................
+.............................
+......................................................................
+.............................
+......................................................................
+..................
+Disk encryption is enabled
+Reboot the system to encrypt the disk</codeblock>
+               <note type="note">To reconfigure the device with a plain-text passphrase, replace <b>passphrase-base64</b> with <b>passphrase </b>in the above command.</note>
+            </info>
+         </step>
+         <step>
+            <cmd>Check the disk encryption status before reboot using the following command:</cmd>
+            <info>
+               <codeblock>ACOS(config)# show system disk-encryption status
+Disk encryption status:
+Configured:Yes
+Encrypted:Yes: Encrypted with old config</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>Check the disk encryption status after reboot.</cmd>
+            <info>
+               <codeblock>ACOS(config)# show system disk-encryption status
+Disk encryption status:
+Configured:Yes
+Encrypted:Yes</codeblock>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

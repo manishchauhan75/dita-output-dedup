@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-option_1_authenticate_using_duo_push_notificatio" xml:lang="en-us">
+   <title>Option 1: Authenticate Using Duo Push Notification</title>
+   <shortdesc>A push notification is sent to your configured Duo mobile app.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>notification</keyword>
+        <keyword>mobile</keyword>
+        <keyword>Option</keyword>
+        <keyword>Authenticate</keyword>
+        <keyword>Using</keyword>
+        <keyword>Push</keyword>
+        <indexterm>notification</indexterm>
+        <indexterm>mobile</indexterm>
+        <indexterm>Option</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>    <ol>
+    <li><p>Select option 1.</p>
+      <codeblock> Passcode or option (1-2): 1 </codeblock>
+               <p>A push notification is sent to your configured Duo mobile app.</p></li>
+    <li>Approve the notification on your mobile device.</li>
+    </ol></conbody>
+</concept>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="source_interface_for_management_traffic">
+  <title>Source Interface for Management Traffic</title>
+  <topicref href="source_interface_for_management_traffic/source_interface_for_management_traffic.dita">
+    <topicref href="source_interface_for_management_traffic/management_interface_as_source_for_management_tr.dita">
+      <topicref href="source_interface_for_management_traffic/understanding_route_tables.dita"/>
+      <topicref href="source_interface_for_management_traffic/separating_management_and_data_interfaces_across.dita"/>
+      <topicref href="source_interface_for_management_traffic/management_routing_options.dita"/>
+      <topicref href="source_interface_for_management_traffic/management_interface_as_source_for_automated_man.dita"/>
+      <topicref href="source_interface_for_management_traffic/traffic.dita"/>
+      <topicref href="source_interface_for_management_traffic/management_interface_as_source_for_manually_gene.dita"/>
+      <topicref href="source_interface_for_management_traffic/management_traffic.dita"/>
+    </topicref>
+    <topicref href="source_interface_for_management_traffic/loopback_or_virtual_ethernet_interface_as_source.dita">
+      <topicref href="source_interface_for_management_traffic/loopback_interface_management_traffic_types.dita"/>
+      <topicref href="source_interface_for_management_traffic/loopback_interface_implementation_notes.dita"/>
+      <topicref href="source_interface_for_management_traffic/limitations-3.dita"/>
+      <topicref href="source_interface_for_management_traffic/configure_loopback_interface_for_management_traf.dita"/>
+      <topicref href="source_interface_for_management_traffic/configure_virtual_ethernet_interface_for_managem.dita"/>
+    </topicref>
+  </topicref>
+</map>

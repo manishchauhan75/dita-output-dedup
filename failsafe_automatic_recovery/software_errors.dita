@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-software_errors" xml:lang="en-us">
+   <title>Software Errors</title>
+   <shortdesc>When fail-safe monitoring is enabled for software errors, the following types of errors are detected:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>errors</keyword>
+        <keyword>FPGA</keyword>
+        <keyword>device</keyword>
+        <keyword>buffers</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>standby</keyword>
+        <indexterm>errors</indexterm>
+        <indexterm>FPGA</indexterm>
+        <indexterm>device</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <ul>
+         <li>
+            <p>When fail-safe monitoring is enabled for software errors, the following types of errors are detected:</p>
+            <p>l FPGA I/O buffer shortage – The number of free (available) packet buffers is below the configured threshold. By default, at least 512 packet buffers must be free for new data. (Monitoring for this type of FPGA error is applicable to all ACOS device models.)</p>
+            <p>On ACOS device models that use FPGA hardware, the FPGA is logically divided into 2 domains, which each have their own buffers. If an FPGA buffer shortage triggers fail-safe, recovery occurs only after both domains have enough free buffers.</p>
+            <p>l Session memory shortage – The amount of system memory that must be free for new sessions is below the configured threshold. By default, at least 30 percent of the ACOS device’s session memory must be free for new sessions.</p>
+            <p>In VRRP-A deployments, fail-safe recovers from software errors by triggering failover to a standby device. To trigger the failover, fail-safe enables the force-self-standby option.</p>
+         </li>
+      </ul>
+      <note type="note">Fail-safe temporarily enables the force-self-standby option. The <b>vrrp-a </b>
+         <b>force-self-standby</b> command is not added to the running-config.</note>
+      <p>If VRRP-A is not enabled, fail-safe reloads the ACOS device.</p>
+   </conbody>
+</concept>

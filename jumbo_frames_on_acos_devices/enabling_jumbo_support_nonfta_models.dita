@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-enabling_jumbo_support_nonfta_models" xml:lang="en-us">
+   <title>Enabling Jumbo Support (Non-FTA Models)</title>
+   <shortdesc>To enable jumbo frame support on a non-FTA model, enter the following series of commands:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>jumbo</keyword>
+        <keyword>config</keyword>
+        <keyword>enable</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>Enabling</keyword>
+        <keyword>Jumbo</keyword>
+        <indexterm>jumbo</indexterm>
+        <indexterm>config</indexterm>
+        <indexterm>enable</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>To enable jumbo frame support on a non-FTA model, enter the following series of commands:</p><codeblock>ACOS(config)# system-jumbo-global enable-jumbo
+ACOS(config)# write memory
+Building configuration...
+Write configuration to primary default startup-config
+[OK]
+ACOS(config)# reboot</codeblock>
+  </context></taskbody>
+</task>

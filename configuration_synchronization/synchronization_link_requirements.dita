@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-synchronization_link_requirements" xml:lang="en-us">
+   <title>Synchronization Link Requirements</title>
+   <shortdesc>Following are the pre-requisites for configuration synchronization:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>synchronization</keyword>
+        <keyword>device</keyword>
+        <keyword>configuration</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>Active</keyword>
+        <keyword>Standby</keyword>
+        <indexterm>synchronization</indexterm>
+        <indexterm>device</indexterm>
+        <indexterm>configuration</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <ul>
+         <li>
+            <p>Following are the pre-requisites for configuration synchronization:</p>
+         </li>
+         <li>
+            <p>l SSH management access must be enabled on both ends of the link before performing a manual synchronization.</p>
+         </li>
+         <li>
+            <p>l The destination device must be reachable and route-able from the current partition.</p>
+            <p>l Before synchronizing the Active and Standby ACOS devices, verify that both are running the same software version. Configuration synchronization between two different software versions is not recommended, since some configuration commands in the newer version might not be supported in the older version.</p>
+         </li>
+         <li>
+            <p>l While performing synchronization, you must have write privileges on the destination node.</p>
+            <p>l The configuration synchronization process does not check user privileges on the Standby ACOS device and will synchronize to it using read-only privileges. However, you must be logged onto the Active ACOS device with configuration (read-write) access.</p>
+            <p>l If the configuration includes Policy-based SLB (black/white lists), the time it takes for synchronization depends on the size of the black/white-list file. This is because the synchronization process is blocked until the files are transferred from active to standby mode.</p>
+         </li>
+         <li>
+            <p>l Do not make other configuration changes to the Active or Standby ACOS device during synchronization.</p>
+            <p>l Data that is synchronized from a Standby ACOS device to an Active ACOS device is not available on the Active ACOS device until that device is rebooted or the software is reloaded.</p>
+         </li>
+         <li>
+            <p>lThe <b>configure sync</b> command will not function if <b>vcs enabled</b> is active.</p>
+         </li>
+      </ul>
+      <note type="note">In 4.x, the reload action is not allowed. </note>
+   </conbody>
+</concept>

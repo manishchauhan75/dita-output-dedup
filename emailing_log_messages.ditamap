@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="emailing_log_messages">
+  <title>Emailing Log Messages</title>
+  <topicref href="emailing_log_messages/emailing_log_messages.dita">
+    <topicref href="emailing_log_messages/boolean_operators.dita"/>
+    <topicref href="emailing_log_messages/configure_email_log_settings.dita">
+      <topicref href="emailing_log_messages/configure_email_log_settings_using_gui.dita">
+        <topicref href="emailing_log_messages/c_click_save_filter.dita"/>
+      </topicref>
+      <topicref href="emailing_log_messages/configure_email_log_settings_using_cli.dita"/>
+    </topicref>
+  </topicref>
+</map>

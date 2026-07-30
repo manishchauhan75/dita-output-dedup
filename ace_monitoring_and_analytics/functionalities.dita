@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-functionalities" xml:lang="en-us">
+   <title>Functionalities</title>
+   <shortdesc>Users and systems can use the following functionalities:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Functionalities</keyword>
+        <keyword>Users</keyword>
+        <keyword>systems</keyword>
+        <keyword>following</keyword>
+        <keyword>functionalities</keyword>
+        <keyword>Prometheus</keyword>
+        <indexterm>Functionalities</indexterm>
+        <indexterm>Users</indexterm>
+        <indexterm>systems</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>Users and systems can use the following functionalities:</p>
+      <p>l Create and view dashboards to communicate with the Prometheus server using a Visualization and Analytics tool, like Grafana.</p>
+      <p>l Query any API statistics configured in the Prometheus server's YAML file.</p>
+      <p>l View the default metrics logged, when no filters are specified:</p>
+      <ul>
+         <li>All Interface Metrics</li>
+         <li>CPU Usage</li>
+         <li>Memory Usage</li>
+      </ul>
+   </conbody>
+</concept>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-disk_encryption" xml:lang="en-us">
+   <title>Disk Encryption</title>
+   <shortdesc>is a security technique that is used to protect data stored on an ACOS device's</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>encryption</keyword>
+        <keyword>Disk</keyword>
+        <keyword>Encryption</keyword>
+        <keyword>device</keyword>
+        <keyword>devices</keyword>
+        <keyword>Thunder</keyword>
+        <indexterm>encryption</indexterm>
+        <indexterm>Disk</indexterm>
+        <indexterm>Encryption</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>Disk Encryption is a security technique that is used to protect data stored on an ACOS device's hard drive or other storage devices, referred to as data-at-rest. It uses encryption algorithms to convert readable data into an unreadable format known as <i>ciphertext</i>. This makes the data inaccessible to unauthorized users without a valid passphrase.</p>
+      <p>ACOS generates logs, core files, debug files, cache, and traces that may contain sensitive data. If the device that contains data is plugged in or mounted on another</p>
+      <p>system, it is possible to gain access to all sensitive data. To prevent this, the disk containing the data must be encrypted.</p>
+      <ul>
+         <li>
+            <p>The disk encryption feature is supported on the following devices:</p>
+         </li>
+         <li>
+            <p>l Thunder 3745</p>
+         </li>
+         <li>
+            <p>l Thunder 3350</p>
+         </li>
+         <li>
+            <p>l Thunder 5960</p>
+         </li>
+         <li>
+            <p>l Thunder 1060</p>
+            <p>To configure this feature on any of the above devices, you need to obtain the disk encryption license. For more information, reach out to the <i>A10 Sales team</i>.</p>
+         </li>
+      </ul>
+      <note type="note">Once disk encryption is enabled, it cannot be disabled or decrypted. To remove disk encryption, the device must be returned to an A10 Networks facility for a manufacturing reinstall.</note>
+   </conbody>
+</concept>

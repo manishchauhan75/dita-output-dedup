@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-system_security_settings" xml:lang="en-us">
+   <title>System Security Settings</title>
+   <shortdesc>This chapter describes the system security settings in the ACOS device device.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>device</keyword>
+        <keyword>Security</keyword>
+        <keyword>System</keyword>
+        <keyword>Settings</keyword>
+        <keyword>chapter</keyword>
+        <keyword>describes</keyword>
+        <indexterm>device</indexterm>
+        <indexterm>Security</indexterm>
+        <indexterm>System</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <ul>
+         <li>
+            <p>This chapter describes the system security settings in the ACOS device device.</p>
+         </li>
+         <li>
+            <p>The following topics are covered:</p>
+         </li>
+         <li>
+            <p>
+               <xref href="set_control_plane_security.dita" scope="local">Set Control Plane Security</xref>
+               <xref href="set_control_plane_security.dita" scope="local">55</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="set_sourcerouted_packet_drop.dita" scope="local">Set Source-Routed Packet Drop</xref>
+               <xref href="set_sourcerouted_packet_drop.dita" scope="local">56</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="set_up_ssh_access.dita" scope="local">Set Up SSH Access</xref>
+               <xref href="set_up_ssh_access.dita" scope="local">57</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="disk_encryption.dita" scope="local">Disk Encryption</xref>
+               <xref href="disk_encryption.dita" scope="local">58</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="encryption_keys.dita" scope="local">Encryption Keys</xref>
+               <xref href="encryption_keys.dita" scope="local">63</xref>
+            </p>
+         </li>
+      </ul>
+  </context></taskbody>
+</task>

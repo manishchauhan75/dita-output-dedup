@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-set_up_cli_banners" xml:lang="en-us">
+   <title>Set Up CLI Banners</title>
+   <shortdesc>The CLI displays banner messages when you log onto the CLI. By default, the messages</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>banner</keyword>
+        <keyword>marker</keyword>
+        <keyword>messages</keyword>
+        <keyword>following</keyword>
+        <keyword>Using</keyword>
+        <keyword>empty</keyword>
+        <indexterm>banner</indexterm>
+        <indexterm>marker</indexterm>
+        <indexterm>messages</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>The CLI displays banner messages when you log onto the CLI. By default, the messages shown in bold type in the following example are displayed:</p>
+         <codeblock>login as: admin
+Welcome to ACOS
+Using keyboard-interactive authentication.
+Password:
+Last login: Thu Feb  7 13:44:32 2008 from 192.168.1.144
+[type ? for help]</codeblock>
+         <p>You can format banner text as a single line or multiple lines.</p>
+         <p>If you configure a banner message that occupies multiple lines, you must specify the end marker that indicates the end of the last line. The end marker is a simple string</p>
+         <p>up to 2-characters long, each of the which must be an ASCII character from the following range: 0x21-0x7e.</p>
+         <p>The multi-line banner text starts from the first line and ends at the marker. If the end marker is on a new line by itself, the last line of the banner text will be empty. If you do not want the last line to be empty, put the end marker at the end of the last non- empty line.</p>
+         <p>The following topics are covered:</p>
+         <p>
+            <xref href="configure_using_gui-6.dita" scope="local">Configure Using GUI</xref>
+            <xref href="configure_using_gui-6.dita" scope="local">47</xref>
+         </p>
+         <p>
+            <xref href="configure_using_cli-6.dita" scope="local">Configure Using CLI</xref>
+            <xref href="configure_using_cli-6.dita" scope="local">47</xref>
+         </p>
+      </context>
+   </taskbody>
+</task>

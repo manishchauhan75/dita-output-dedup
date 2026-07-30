@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_mirror_ports" xml:lang="en-us">
+   <title>Configure Mirror Ports</title>
+   <shortdesc>To configure mirror ports, use the mirror-port command at the global configuration level:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>mirror</keyword>
+        <keyword>Ports</keyword>
+        <keyword>Mirror</keyword>
+        <keyword>Input</keyword>
+        <keyword>Output</keyword>
+        <keyword>ACOS</keyword>
+        <indexterm>mirror</indexterm>
+        <indexterm>Ports</indexterm>
+        <indexterm>Mirror</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>To configure mirror ports, use the <b>mirror-port</b> command at the global configuration level:</p>
+         <p>The following commands configure four mirror ports:</p>
+         <codeblock>ACOS(config)# mirror-port 1 ethernet 4
+ACOS(config)# mirror-port 2 ethernet 7 output
+ACOS(config)# mirror-port 3 ethernet 9
+ACOS(config)# mirror-port 4 ethernet 3 input</codeblock>
+         <p>The <b>output</b> and <b>input</b> parameters used in these commands must match the ones you use when configuring the monitor port. The <b>output</b> parameter enables outbound traffic on the monitored port to be copied and sent out on the mirror port. The <b>input</b>parameter enables inbound traffic on the monitored port to be copied and sent out on the mirror port. </p>
+         <p>The <b>show mirror</b> command verifies the mirror configuration: </p>
+         <codeblock>ACOS(config)# show mirror
+Mirror Ports 1:         Input = 4       Output = 4
+Mirror Ports 2:         Input = None    Output = 7
+Mirror Ports 3:         Input = 9       Output = 9
+Mirror Ports 4:         Input = 3       Output = None</codeblock>
+         <p>At this point, monitoring is not yet enabled on any ports. The next step is to access the configuration level for Ethernet interface 1 and enable monitoring of its traffic. For example:</p>
+         <codeblock>ACOS(config)# interface ethernet 1
+ACOS(config-if:ethernet:1)# monitor input 1</codeblock>
+         <p>The following command displays the mirror configuration:</p>
+         <codeblock>ACOS(config-if:ethernet:1)# show mirror
+Mirror Ports 1:         Input = 4       Output = 4
+ Ports monitored at ingress : 1
+Mirror Ports 2:         Input = None    Output = 7
+Mirror Ports 3:         Input = 9       Output = 9
+Mirror Ports 4:         Input = 3       Output = None</codeblock>
+         <p>The output now lists the monitoring configuration on port 1, which uses mirror 1.</p>
+         <p>The following commands attempt to enable monitoring of ingress traffic on port 2, using mirror 2. However, this configuration is not valid because mirror 2 can accept egress traffic only.</p>
+         <codeblock>ACOS(config)# interface ethernet 2
+ACOS(config-if:ethernet:2)# monitor input 2
+Please configure mirror port first.</codeblock>
+         <p>Likewise, the <b>both</b> option is not valid in this case:</p>
+         <codeblock>ACOS(config-if:ethernet:2)# monitor both 2
+Please configure mirror port first.</codeblock>
+         <p>The following configuration is valid, since mirror 2 is configured to accept only the egress traffic of monitored ports:</p>
+         <codeblock>ACOS(config-if:ethernet:2)# monitor output 2</codeblock>
+         <p>Here is the mirror configuration now:</p>
+         <codeblock>ACOS(config-if:ethernet:2)# show mirror
+Mirror Ports 1:         Input = 4       Output = 4
+ Ports monitored at ingress : 1
+Mirror Ports 2:         Input = None    Output = 7
+ Ports monitored at egress  : 2
+Mirror Ports 3:         Input = 9       Output = 9
+Mirror Ports 4:         Input = 3       Output = None</codeblock>
+         <p>The ingress traffic received on port 2 can be monitored, if a mirror that accepts ingress traffic is used. In this example, mirrors 1, 3, and 4 can accept ingress traffic. The following command configures use of mirror 4 for ingress traffic received on port 2:</p>
+         <codeblock>ACOS(config-if:ethernet:2)# monitor input 4</codeblock>
+         <p>The following is the mirror configuration after this change:</p>
+         <codeblock>ACOS(config-if:ethernet:2)# show mirror
+Mirror Ports 1:         Input = 4       Output = 4
+ Ports monitored at ingress : 1
+Mirror Ports 2:         Input = None    Output = 7
+ Ports monitored at egress  : 2
+Mirror Ports 3:         Input = 9       Output = 9
+Mirror Ports 4:         Input = 3       Output = None
+ Ports monitored at ingress : 2</codeblock>
+         <p>For brevity, this example does not show configuration of monitoring using mirror 3. Likewise, the example does not show that a mirror can accept monitored traffic from more than one interface, but this is supported.</p>
+      </context>
+   </taskbody>
+</task>

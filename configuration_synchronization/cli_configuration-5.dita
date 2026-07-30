@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-cli_configuration-5" xml:lang="en-us">
+   <title>CLI Configuration</title>
+   <shortdesc>l To enable or disable the detection of configuration synchronization between PU1 and PU2:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>detection</keyword>
+        <keyword>config</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>enable</keyword>
+        <keyword>disable</keyword>
+        <keyword>configuration</keyword>
+        <indexterm>detection</indexterm>
+        <indexterm>config</indexterm>
+        <indexterm>ACOS</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>l To enable or disable the detection of configuration synchronization between PU1 and PU2:</p><codeblock>ACOS(config)# system config-mgmt pu-sync-detection
+ACOS(config-pu-sync-detection)# enable | disable</codeblock><p>l To set an interval to detect configuration synchronization between PU1 and PU2:</p><codeblock>ACOS(config)# system config-mgmt pu-sync-detection
+ACOS(config-pu-sync-detection)# interval &lt;30-86400&gt;</codeblock>
+  </context></taskbody>
+</task>

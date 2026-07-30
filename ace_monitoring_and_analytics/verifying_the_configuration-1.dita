@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-verifying_the_configuration-1" xml:lang="en-us">
+   <title>Verifying the Configuration</title>
+   <shortdesc>ACOS(config-visibility-reporting)#show run visibility !Section configuration: 106 bytes !</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>visibility</keyword>
+        <keyword>Verifying</keyword>
+        <keyword>Configuration</keyword>
+        <keyword>reporting</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>config</keyword>
+        <indexterm>visibility</indexterm>
+        <indexterm>Verifying</indexterm>
+        <indexterm>Configuration</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <codeblock>ACOS(config-visibility-reporting)#show run visibility
+!Section configuration: 106 bytes
+!
+visibility
+  reporting
+    template notification user1
+      host ip 1.1.1.1
+      protocol http 80
+!</codeblock>
+  </context></taskbody>
+</task>

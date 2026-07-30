@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-overview_of_system_backup" xml:lang="en-us">
+   <title>Overview of System Backup</title>
+   <shortdesc>The ACOS device allows you to back up the system, individual configuration files, and log</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Protocol</keyword>
+        <keyword>Backup</keyword>
+        <keyword>system</keyword>
+        <keyword>following</keyword>
+        <keyword>File</keyword>
+        <keyword>Transfer</keyword>
+        <indexterm>Protocol</indexterm>
+        <indexterm>Backup</indexterm>
+        <indexterm>system</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>The ACOS device allows you to back up the system, individual configuration files, and log entries onto remote servers. You can use any of the following file transfer protocols:</p>
+      <ul>
+         <li>
+            <p>l Trivial File Transfer Protocol (TFTP)</p>
+         </li>
+         <li>
+            <p>l File Transfer Protocol (FTP)</p>
+         </li>
+         <li>
+            <p>l Secure Copy Protocol (SCP)</p>
+         </li>
+         <li>
+            <p>l SSH File Transfer Protocol (SFTP)</p>
+         </li>
+      </ul>
+      <note type="note">Backing up system from one hardware platform and restoring it to another hardware platform is not supported.</note>
+      <ul>
+         <li>
+            <p>The following topics are covered:</p>
+         </li>
+         <li>
+            <p>
+               <xref href="back_up_using_gui.dita" scope="local">Back Up Using GUI</xref>
+               <xref href="back_up_using_gui.dita" scope="local">91</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="back_up_using_cli.dita" scope="local">Back Up Using CLI</xref>
+               <xref href="back_up_using_cli.dita" scope="local">92</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="restore_from_backup.dita" scope="local">Restore from Backup</xref>
+               <xref href="restore_from_backup.dita" scope="local">92</xref>
+            </p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

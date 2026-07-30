@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-system_log_messages" xml:lang="en-us">
+   <title>System Log Messages</title>
+   <shortdesc>The ACOS device logs system events with system log (Syslog) messages.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Syslog</keyword>
+        <keyword>system</keyword>
+        <keyword>Messages</keyword>
+        <keyword>Configure</keyword>
+        <keyword>System</keyword>
+        <keyword>ACOS</keyword>
+        <indexterm>Syslog</indexterm>
+        <indexterm>system</indexterm>
+        <indexterm>Messages</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <ul>
+         <li>
+            <p>The ACOS device logs system events with system log (Syslog) messages.</p>
+         </li>
+         <li>
+            <p>The following topics are covered:</p>
+         </li>
+         <li>
+            <p>
+               <xref href="destinations_for_syslog_messages.dita" scope="local">Destinations for Syslog Messages</xref>
+               <xref href="destinations_for_syslog_messages.dita" scope="local">149</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="syslog_message_severity_levels.dita" scope="local">Syslog Message Severity Levels</xref>
+               <xref href="syslog_message_severity_levels.dita" scope="local">149</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="configurable_syslog_parameters.dita" scope="local">Configurable Syslog Parameters</xref>
+               <xref href="configurable_syslog_parameters.dita" scope="local">149</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="configure_singlepriority_logging.dita" scope="local">Configure Single-Priority Logging</xref>
+               <xref href="configure_singlepriority_logging.dita" scope="local">154</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="configure_log_rate_limiting.dita" scope="local">Configure Log Rate Limiting</xref>
+               <xref href="configure_log_rate_limiting.dita" scope="local">155</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="configure_alerts_for_modular_license.dita" scope="local">Configure Alerts for Modular License</xref>
+               <xref href="configure_alerts_for_modular_license.dita" scope="local">160</xref>
+            </p>
+         </li>
+      </ul>
+  </context></taskbody>
+</task>

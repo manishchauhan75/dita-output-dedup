@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="upgrade_acos_image">
+  <title>Upgrade ACOS Image</title>
+  <topicref href="upgrade_acos_image/upgrade_acos_image.dita">
+    <topicref href="upgrade_acos_image/multifactor_authentication.dita">
+      <topicref href="upgrade_acos_image/supported_mfa.dita"/>
+      <topicref href="upgrade_acos_image/supported_duo_mfa_authentication_methods.dita"/>
+      <topicref href="upgrade_acos_image/prerequisites.dita"/>
+      <topicref href="upgrade_acos_image/enabling_duo_mfa_for_scpbased_upgrades.dita"/>
+      <topicref href="upgrade_acos_image/authenticate_using_direct_passcode.dita"/>
+      <topicref href="upgrade_acos_image/option_1_authenticate_using_duo_push_notificatio.dita"/>
+      <topicref href="upgrade_acos_image/option_2_authenticate_using_sms_passcode.dita"/>
+    </topicref>
+  </topicref>
+</map>

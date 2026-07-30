@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-f_des" xml:lang="en-us">
+   <title>F DES</title>
+   <shortdesc>Data Encryption Stand- FPGA ard (DES), symmetric-key The Field-Programmable encryption algorithm sup-Gate Array (FPGA) is</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>FPGA</keyword>
+        <keyword>interface</keyword>
+        <keyword>network</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>security</keyword>
+        <keyword>device</keyword>
+        <indexterm>FPGA</indexterm>
+        <indexterm>interface</indexterm>
+        <indexterm>network</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>Data Encryption Stand-<b>FPGA</b>ard (DES), symmetric-key The Field-Programmable encryption algorithm sup-Gate Array (FPGA) is a ported for compatibility hardware used to accel-in ACOS features such as erate IPsec and firewall SSL/TLS, secure man-packet processing. agement, and cryp-tographic. functions<b>FTA</b>
+      </p>
+      <p>
+         <b>E</b>The Failed Authentic-ation Attempts (FTA) <b>Embedded Web Server</b>track unsuccessful login attempts to support lock-Embedded Web Server out enforcement and resides on the ACOS security monitoring.</p>
+      <p>
+         <b>G</b>management interface used for device com-<b>Graphical User Interface (GUI)</b>munication and authen-tication traffic.Web-based interface in which you click to access configuration or man-<b>LSN</b>agement pages and type Large Scale NAT (LSN) is or select values to con-the NAT44 component in figure or manage the CGN deployments. device. You can access through network using <b>M</b>Secure protocol or Unse-cure protocol.<b>Management interface</b>
+      </p>
+      <ul>
+         <li>
+            <p>
+               <b>L</b>The management inter-face is a physical Eth-ernet port.<b>L3V</b>
+            </p>
+            <p>Layer 3 Virtualization <b>MSL</b>(L3V) is a virtualization layer that allows organ-The Maximum Segment izations to utilize the Lifetime (MSL) is a same IP address ranges TCP-related timer that for ensuring that the represents the maximum multi-tenant data center amount of time a TCP seg-architecture gets the ﬂex-ment can remain valid in ibility similar to that of a the network. The MSL independently-deployed value is used to calculate device.the TIME-WAIT duration.</p>
+         </li>
+         <li>
+            <p>
+               <b>LIF</b>
+               <b>MTU</b>A Logical Interface (LIF) The Maximum Trans-represents a virtual mission Unit (MTU) is the maximum size of a </p>
+            <p>packet that can be trans-<b>NGWAF</b>mitted over a network interface.Next-Generation Web Application Firewall <b>N</b>(NGWAF) is an application-layer security <b>NAT44</b>engine integrated with ACOS designed to pro-The Network Address tect web applications Translation for IPv4-to-and APIs against modern IPv4 (NAT44). A trans-attacks by inspecting lation mechanism that Layer 7 traffic and enfor-translates private IPv4 cing security policies.addresses to public IPv4 addresses. It is used to <b>NTP</b>allow multiple devices within a private network Network Time Protocol to share a limited num-(NTP) synchronizes sys-ber of public IPv4 tem time to ensure accur-addresses.ate logging events and certificate validation.</p>
+            <p>
+               <b>NAT64</b>
+               <b>O</b>The Network Address Translation 64 (NAT64) is <b>OSPF</b>a mechanism enabling IPv6-only clients to reach The Open Shortest Path IPv4 servers through First (OSPF) is a routing translation. It provides protocol that run over stateful translation, IPsec tunnels. NAT64 prefixes, ALGs, fragmentation support, and DNS64 integration.</p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-ace_monitoring_and_show_command_options" xml:lang="en-us">
+   <title>ACE Monitoring and Show Command Options</title>
+   <shortdesc>ACE monitoring options can be configured in Visibility Configuration mode in CLI using the visibility</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Monitoring</keyword>
+        <keyword>Show</keyword>
+        <keyword>Command</keyword>
+        <keyword>Options</keyword>
+        <keyword>monitoring</keyword>
+        <keyword>options</keyword>
+        <indexterm>Monitoring</indexterm>
+        <indexterm>Show</indexterm>
+        <indexterm>Command</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <ul>
+         <li>
+            <p>ACE monitoring options can be configured in Visibility Configuration mode in CLI using the <b>visibility</b> command.</p>
+         </li>
+         <li>
+            <p>The following topics are covered:</p>
+         </li>
+         <li>
+            <p>
+               <xref href="discovery_monitoring.dita" scope="local">Discovery Monitoring</xref>
+               <xref href="discovery_monitoring.dita" scope="local">177</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="related_commands.dita" scope="local">Related Commands</xref>
+               <xref href="related_commands.dita" scope="local">177</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="granularity.dita" scope="local">Granularity</xref>
+               <xref href="granularity.dita" scope="local">177</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="cumulative_updates.dita" scope="local">Cumulative Updates</xref>
+               <xref href="cumulative_updates.dita" scope="local">178</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="collection_of_statistics.dita" scope="local">Collection of Statistics</xref>
+               <xref href="collection_of_statistics.dita" scope="local">178</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="anomaly_detection.dita" scope="local">Anomaly Detection</xref>
+               <xref href="anomaly_detection.dita" scope="local">178</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="related_cli_commands.dita" scope="local">Related CLI Commands</xref>
+               <xref href="related_cli_commands.dita" scope="local">178</xref>
+            </p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

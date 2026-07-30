@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="multiple_port-monitoring_mirror_ports">
+  <title>Multiple Port-Monitoring Mirror Ports</title>
+  <topicref href="multiple_portmonitoring_mirror_ports/multiple_portmonitoring_mirror_ports.dita">
+    <topicref href="multiple_portmonitoring_mirror_ports/overview_of_port_mirroring.dita"/>
+    <topicref href="multiple_portmonitoring_mirror_ports/configure_mirror_ports.dita"/>
+    <topicref href="multiple_portmonitoring_mirror_ports/port_monitoring_and_mirroring_for_avcs_devices.dita"/>
+    <topicref href="multiple_portmonitoring_mirror_ports/remove_mirror_port_configuration.dita"/>
+  </topicref>
+</map>

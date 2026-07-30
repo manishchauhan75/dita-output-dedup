@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-enabling_duo_mfa_for_scpbased_upgrades" xml:lang="en-us">
+   <title>Enabling Duo MFA for SCP-based Upgrades</title>
+   <shortdesc>To enable Duo MFA for SCP-based Upgrades, perform the following steps:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>upgrade</keyword>
+        <keyword>based</keyword>
+        <keyword>Upgrades</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>following</keyword>
+        <keyword>Enter</keyword>
+        <indexterm>upgrade</indexterm>
+        <indexterm>based</indexterm>
+        <indexterm>Upgrades</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>To enable Duo MFA for SCP-based Upgrades, perform the following steps:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Initiate the upgrade process, using the following command.</cmd>
+            <info>
+               <codeblock>ACOS(config)# upgrade hd pri use-mgmt-port scp://root@path_to_ACOS_
+image.upg 
+Password []? </codeblock>
+               <p>ACOS prompts you to enter a password.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Enter the password for SCP authentication.</cmd>
+         </step>
+         <step>
+            <cmd>3. Enter <b>yes </b>to reboot the system immediately after the upgrade.</cmd>
+            <info>
+               <codeblock>Do you want to reboot the system after the upgrade?[yes/no]: yes
+ Getting upgrade package ...</codeblock>
+               <p>The device attempts to download the upgrade package from the SCP server.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>If Duo Unix is enabled, ACOS detects the additional authentication requirement and displays the Duo MFA prompt:</cmd>
+            <info>
+               <codeblock> Duo two-factor login for root
+ Enter a passcode or select one of these options:
+ 1. Duo Push to iOS
+ 2. SMS passcodes to XXX-XXX-6097</codeblock>
+               <p>At this stage, proceed with Direct Passcode, Duo Push Notification, or SMS Passcode Authentication.</p>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

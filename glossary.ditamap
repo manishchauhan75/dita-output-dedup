@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="glossary">
+  <title>Glossary</title>
+  <topicref href="glossary/glossary.dita">
+    <topicref href="glossary/f_des.dita"/>
+    <topicref href="glossary/r_sip.dita"/>
+    <topicref href="glossary/tls_vrrp.dita"/>
+    <topicref href="glossary/vthunder_appliance.dita"/>
+  </topicref>
+</map>

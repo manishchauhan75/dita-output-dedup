@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-back_up_system_information" xml:lang="en-us">
+   <title>Back Up System Information</title>
+   <shortdesc>By default, when you click the Save button in the GUI or enter the write</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>configuration</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>device</keyword>
+        <keyword>System</keyword>
+        <keyword>Save</keyword>
+        <keyword>information</keyword>
+        <indexterm>configuration</indexterm>
+        <indexterm>ACOS</indexterm>
+        <indexterm>device</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>By default, when you click the <b>Save</b> button in the GUI or enter the <b>write memory</b>command in the CLI, all unsaved configuration changes are saved to the startup-config. The next time the ACOS device is rebooted, the configuration is reloaded from this file.</p>
+      <p>In addition to these simple configuration management options, the ACOS device has advanced configuration management options that allow you to save multiple configuration files. You can save configuration files remotely on a server and locally on the ACOS device itself.</p>
+      <note type="note">lFor information about managing configurations for separate partitions on an ACOS device, see the <i>Configuring Application </i>
+         <i>Delivery Partitions</i> guide.</note>
+      <p>lFor information about synchronizing configuration information between multiple ACOS devices configured for VRRP-A high availability, see the <i>Configuring VRRP-A High Availability</i> guide.</p>
+      <ul>
+         <li>
+            <p>lFor upgrade instructions, see the <i>Release Notes</i> for the ACOS release to which you plan to upgrade.</p>
+         </li>
+         <li>
+            <p>The following topics are covered:</p>
+         </li>
+         <li>
+            <p>
+               <xref href="overview_of_system_backup.dita" scope="local">Overview of System Backup</xref>
+               <xref href="overview_of_system_backup.dita" scope="local">90</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="save_multiple_configuration_files_locally.dita" scope="local">Save Multiple Configuration Files Locally</xref>
+               <xref href="save_multiple_configuration_files_locally.dita" scope="local">94</xref>
+            </p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

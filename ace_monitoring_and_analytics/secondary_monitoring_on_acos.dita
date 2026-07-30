@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-secondary_monitoring_on_acos" xml:lang="en-us">
+   <title>Secondary Monitoring on ACOS</title>
+   <shortdesc>Primary key type for ACE monitoring can be specified from ACOS CLI. A secondary level</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>secondary</keyword>
+        <keyword>entity</keyword>
+        <keyword>monitor</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>level</keyword>
+        <keyword>Secondary</keyword>
+        <indexterm>secondary</indexterm>
+        <indexterm>entity</indexterm>
+        <indexterm>monitor</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>Primary key type for ACE monitoring can be specified from ACOS CLI. A secondary level entity can be configured to monitor each entity. Traffic anomalies can be detected using these baseline values.</p>
+<p>User can specify the secondary level key type from CLI. Secondary level entities are created under the primary to help investigate further on primary entity. You can analyze which secondary entity is responsible for the anomaly. Configure using the <b>secondary-monitor</b> command. </p>
+<codeblock>vThunder(config-visibility)# monitor traffic dest 
+vThunder(config-visibility-monitor:traffic)# secondary-monitor service</codeblock>
+<p>The following topics are covered:</p>
+<p>
+            <xref href="anomaly_detection_example.dita" scope="local">Anomaly Detection Example</xref>
+            <xref href="anomaly_detection_example.dita" scope="local">186</xref>
+         </p></conbody>
+</concept>

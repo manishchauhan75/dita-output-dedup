@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA 2.x Topic//EN" "topic.dtd">
+<topic id="id-setting_the_ntp_interface" xml:lang="en-us">
+   <title>Setting the NTP Interface</title>
+   <shortdesc>NTP listens on the management port, data port, and virtual Ethernet (VE) interface by default.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Setting</keyword>
+        <keyword>Interface</keyword>
+        <keyword>listens</keyword>
+        <keyword>management</keyword>
+        <keyword>virtual</keyword>
+        <keyword>Ethernet</keyword>
+        <indexterm>Setting</indexterm>
+        <indexterm>Interface</indexterm>
+        <indexterm>listens</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <body>
+      <p>NTP listens on the management port, data port, and virtual Ethernet (VE) interface by default.</p>
+   </body>
+</topic>

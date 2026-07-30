@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-blockreplace_mode" xml:lang="en-us">
+   <title>Block-Replace Mode</title>
+   <shortdesc>In block-replace mode, instead of individual SLB configuration elements, the entire SLB configuration gets discarded</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>configuration</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>config</keyword>
+        <keyword>replace</keyword>
+        <keyword>server</keyword>
+        <keyword>block</keyword>
+        <indexterm>configuration</indexterm>
+        <indexterm>ACOS</indexterm>
+        <indexterm>config</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>In block-replace mode, instead of individual SLB configuration elements, the entire SLB configuration gets discarded and replaced when the new configuration is committed with <b>block-replace-end</b>. The rest of the configuration remains intact.</p>
+         <p>All configurations before entering “block-replace” mode, whether committed or not, are removed unless they also are configured in “block-replace” mode.</p>
+         <p>Below is an example showing how block-replace mode works. First, view the existing SLB configuration:</p>
+         <codeblock xml:space="preserve">ACOS(config)# show run | sec slb
+slb server s1 2.2.2.2
+  port 80 tcp
+    sampling-enable all
+slb virtual-server vip1 1.1.1.1
+  port 80 tcp
+    sampling-enable curr_conn
+    sampling-enable total_conn
+ACOS(config)#</codeblock>
+         <p>Next, edit the SLB server configuration to exclude the SLB virtual server:</p>
+         <codeblock xml:space="preserve">ACOS(config)# block-replace-start
+Beginning replace mode. Enter configuration followed by 'block-replace-
+end' to apply diff and replace configuration into running.
+ACOS(config)# slb server s1 2.2.2.2
+ACOS(config-real server)# port 80 tcp
+ACOS(config-real server-node port)# sampling-enable all
+ACOS(config-real server-node port)# exit
+ACOS(config-real server)# exit
+ACOS(config)# block-replace-end
+Configuration replaced into running.
+ACOS(config)#</codeblock>
+         <p>View the running configuration again:</p>
+         <codeblock xml:space="preserve">ACOS(config)# show run | sec slb
+slb server s1 2.2.2.2
+  port 80 tcp
+    sampling-enable all
+ACOS(config)#</codeblock>
+         <p>The changes have completely replaced the existing SLB configuration; there is no longer an SLB virtual server configured.</p></conbody>
+</concept>

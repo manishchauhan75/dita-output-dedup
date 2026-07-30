@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-storage_location_for_future_reboots" xml:lang="en-us">
+   <title>Storage Location for Future Reboots</title>
+   <shortdesc>To display the storage area that will be used for the future reboots, use either</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Storage</keyword>
+        <keyword>Location</keyword>
+        <keyword>Future</keyword>
+        <keyword>Reboots</keyword>
+        <keyword>following</keyword>
+        <keyword>display</keyword>
+        <indexterm>Storage</indexterm>
+        <indexterm>Location</indexterm>
+        <indexterm>Future</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>To display the storage area that will be used for the future reboots, use either of the following methods.</p>
+         <note type="note">The ACOS device always tries to boot using the SSD or disk first. The compact flash is used only if the SSD or hard disk is unavailable. If you need to boot from compact flash for system recovery, contact A10 Networks.</note>
+         <p>The following topics are covered:</p>
+         <p>
+            <xref href="view_storage_location_for_future_reboots_using_g.dita" scope="local">View Storage Location for Future Reboots Using GUI</xref>
+            <xref href="view_storage_location_for_future_reboots_using_g.dita" scope="local">121</xref>
+         </p>
+         <p>
+            <xref href="view_storage_location_for_future_reboots_using_c.dita" scope="local">View Storage Location for Future Reboots Using CLI</xref>
+            <xref href="view_storage_location_for_future_reboots_using_c.dita" scope="local">121</xref>
+         </p></conbody>
+</concept>

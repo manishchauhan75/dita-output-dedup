@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-port_mapping" xml:lang="en-us">
+   <title>Port Mapping</title>
+   <shortdesc>When restoring from a device that has a different number of ports, or even the</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>number</keyword>
+        <keyword>ports</keyword>
+        <keyword>device</keyword>
+        <keyword>configuration</keyword>
+        <keyword>original</keyword>
+        <keyword>mapping</keyword>
+        <indexterm>number</indexterm>
+        <indexterm>ports</indexterm>
+        <indexterm>device</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>When restoring from a device that has a different number of ports, or even the same number of ports, you can map the port number from the previous configuration to a new port number (or same port number) in the new configuration.</p>
+      <p>In cases where the original number of ports is greater than the number of ports on the new system, some configuration may be lost.</p>
+      <p>If you choose to skip port mapping (see the example below) then the original port numbers and configurations are preserved. If the original device had ports 1-10 configured, and the new device only has ports 1-8, and you skip port mapping, then ports 9 and 10 are lost. If you choose port mapping, you can decide which 8 out of the original 10 ports you want to preserve during the port mapping process.</p>
+   </conbody>
+</concept>

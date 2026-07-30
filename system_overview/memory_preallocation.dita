@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-memory_preallocation" xml:lang="en-us">
+   <title>Memory Pre-allocation</title>
+   <shortdesc>As part of normal operation, ACOS pre-allocates memory. For this reason, memory utilization can be</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>memory</keyword>
+        <keyword>allocates</keyword>
+        <keyword>Memory</keyword>
+        <keyword>allocation</keyword>
+        <keyword>normal</keyword>
+        <keyword>operation</keyword>
+        <indexterm>memory</indexterm>
+        <indexterm>allocates</indexterm>
+        <indexterm>Memory</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>As part of normal operation, ACOS pre-allocates memory. For this reason, memory utilization can be high even when the device first boots up. The system allocates more memory if needed for burst conditions. In this case, the additional memory is freed only slowly, in case further burst conditions occur.</p>
+   </conbody>
+</concept>

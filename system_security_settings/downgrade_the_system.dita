@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-downgrade_the_system" xml:lang="en-us">
+   <title>Downgrade the System</title>
+   <shortdesc>A system reset is required to downgrade the system after the passphrase is set and</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>system</keyword>
+        <keyword>passphrase</keyword>
+        <keyword>reset</keyword>
+        <keyword>Downgrade</keyword>
+        <keyword>System</keyword>
+        <keyword>required</keyword>
+        <indexterm>system</indexterm>
+        <indexterm>passphrase</indexterm>
+        <indexterm>reset</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>A system reset is required to downgrade the system after the passphrase is set and lost.</p>
+<codeblock>ACOS(config)#system-reset</codeblock>
+<note type="note">Once the passphrase is set, downgrading to software versions that do not have the passphrase feature is not allowed.</note></conbody>
+</concept>

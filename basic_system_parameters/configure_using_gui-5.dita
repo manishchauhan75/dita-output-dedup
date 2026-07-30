@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_using_gui-5" xml:lang="en-us">
+   <title>Configure Using GUI</title>
+   <shortdesc>To use the GUI to set the hostname and DNS parameters:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Configure</keyword>
+        <keyword>Using</keyword>
+        <keyword>hostname</keyword>
+        <keyword>parameters</keyword>
+        <indexterm>Configure</indexterm>
+        <indexterm>Using</indexterm>
+        <indexterm>hostname</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>To use the GUI to set the hostname and DNS parameters:</p>
+      </context>
+   </taskbody>
+</task>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-where_do_i_start" xml:lang="en-us">
+   <title>Where Do I Start?</title>
+   <shortdesc>Tasks Refer Configure basic system settings Common Setup Tasks Configure partition in ACOS Application Delivery</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Configure</keyword>
+        <keyword>settings</keyword>
+        <keyword>Where</keyword>
+        <keyword>Start</keyword>
+        <keyword>Tasks</keyword>
+        <keyword>ACOS</keyword>
+        <indexterm>Configure</indexterm>
+        <indexterm>settings</indexterm>
+        <indexterm>Where</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <table id="tbl-930d16b0-001">
+         <tgroup cols="2">
+            <colspec colname="c1"/>
+            <colspec colname="c2"/>
+            <thead>
+               <row>
+                  <entry>Tasks</entry>
+                  <entry>Refer</entry>
+               </row>
+            </thead>
+            <tbody>
+               <row>
+                  <entry>Configure basic system settings</entry>
+                  <entry>Common Setup Tasks</entry>
+               </row>
+               <row>
+                  <entry>Configure partition in ACOS</entry>
+                  <entry>Application Delivery Partition</entry>
+               </row>
+               <row>
+                  <entry>Configure network settings</entry>
+                  <entry>Network Configuration Guide</entry>
+               </row>
+               <row>
+                  <entry>Configure overlay network settings</entry>
+                  <entry>Overlay Networks</entry>
+               </row>
+               <row>
+                  <entry>Configure management access security fea- tures</entry>
+                  <entry>Management Access and Security Guide</entry>
+               </row>
+               <row>
+                  <entry>Configure external event logging for ACOS</entry>
+                  <entry>Event Logging</entry>
+               </row>
+            </tbody>
+         </tgroup>
+      </table><fig id="img-96501f68-006">
+            <title>Img P0021 001</title>
+            <image href="../assets/img_p0021_001.png" placement="break" width="2551" height="3301">
+               <alt>placeholder</alt>
+            </image>
+         </fig>
+  </context></taskbody>
+</task>

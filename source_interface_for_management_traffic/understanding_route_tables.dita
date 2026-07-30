@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-understanding_route_tables" xml:lang="en-us">
+   <title>Understanding Route Tables</title>
+   <shortdesc>By default, the ACOS device attempts to use a route from the main route table</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>management</keyword>
+        <keyword>device</keyword>
+        <keyword>route</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>table</keyword>
+        <keyword>connections</keyword>
+        <indexterm>management</indexterm>
+        <indexterm>device</indexterm>
+        <indexterm>route</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>By default, the ACOS device attempts to use a route from the main route table for management connections originated on the ACOS device. You can enable the ACOS device to use the management route table to initiate management connections instead.</p><p>This section describes the ACOS device’s two route tables, for data and management traffic, and how to configure the device to use the management route table.</p><ul>
+         <li>
+            <p>The ACOS device uses separate route tables for management traffic and data traffic.</p>
+            <p>l Management route table – Contains all static routes whose next hops are connected to the management interface. The management route table also contains the route to the device configured as the management default gateway.</p>
+            <p>l Main route table – Contains all routes whose next hop is connected to a data interface. These routes are sometimes referred to as data plane routes. Entries in this table are used for load balancing and Layer 3 forwarding on data ports.</p>
+            <p>You can configure the ACOS device to use the management interface as the source interface for automated management traffic. In addition, on a case-by-case basis, you can enable the use of the management interface and management route table for various types of management connections to remote devices.</p>
+            <p>The ACOS device automatically uses the management route table for reply traffic on connections initiated by a remote host that reaches the ACOS device on the management port. For example, this occurs for SSH or HTTP connections from remote hosts to the ACOS device.</p>
+         </li>
+      </ul>
+  </context></taskbody>
+</task>

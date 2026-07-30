@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-log_example" xml:lang="en-us">
+   <title>Log Example</title>
+   <shortdesc>The alert messages only display the time of the threshold being exceeded and the percentage</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>BANDWIDTH</keyword>
+        <keyword>Bandwidth</keyword>
+        <keyword>reached</keyword>
+        <keyword>percent</keyword>
+        <keyword>license</keyword>
+        <keyword>capacity</keyword>
+        <indexterm>BANDWIDTH</indexterm>
+        <indexterm>Bandwidth</indexterm>
+        <indexterm>reached</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>The alert messages only display the time of the threshold being exceeded and the percentage of bandwidth consumption.</p>
+<codeblock>ACOS#show varlog | inc BANDWIDTH
+ Jun  4 00:00:02 localhost a10lb[4832]: BANDWIDTH EMERGENCY - Bandwidth has 
+reached 100 percent of the license capacity (51200000000 bits). Current 
+usage is 100.
+ Jun  4 00:00:02 localhost a10lb[4832]: BANDWIDTH CRITICAL - Bandwidth has 
+reached 95 percent of the license capacity (51200000000 bits) or greater 
+for the past two days. Current usage is 100.
+ Jun  4 01:00:06 TH1-L3V a10lb[4832]: BANDWIDTH WARNING - Bandwidth has 
+reached 75 percent of the license capacity (51200000000 bits) or greater 
+for the past seven days. Current usage is 80.</codeblock></conbody>
+</concept>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_log_rate_limiting" xml:lang="en-us">
+   <title>Configure Log Rate Limiting</title>
+   <shortdesc>The ACOS device uses a log rate limiting mechanism to ensure against overflow of external</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>messages</keyword>
+        <keyword>second</keyword>
+        <keyword>device</keyword>
+        <keyword>external</keyword>
+        <keyword>logging</keyword>
+        <keyword>Configure</keyword>
+        <indexterm>messages</indexterm>
+        <indexterm>second</indexterm>
+        <indexterm>device</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>The ACOS device uses a log rate limiting mechanism to ensure against overflow of external log servers and the internal logging buffer.</p>
+         <p>The rate limit for external logging is 15,000 messages per second from the device.</p>
+         <p>The rate limit for internal logging is 32 messages per second from the device.</p>
+         <p>l If the number of new messages within a one-second interval exceeds 32, then during the next one-second interval, the ACOS device sends log messages only to the external log servers.</p>
+         <p>l If the number of new messages generated within the new one-second interval is 32 or less, then during the following one-second interval, the ACOS device will again send messages to the local logging buffer as well as the external log server. In any case, all messages (up to 15,000 per second) get sent to the external log servers.</p>
+         <p>The following topics are covered:</p>
+         <p>
+            <xref href="configure_using_gui-10.dita" scope="local">Configure Using GUI</xref>
+            <xref href="configure_using_gui-10.dita" scope="local">155</xref>
+         </p>
+         <p>
+            <xref href="configure_using_cli-10.dita" scope="local">Configure Using CLI</xref>
+            <xref href="configure_using_cli-10.dita" scope="local">156</xref>
+         </p>
+      </context>
+   </taskbody>
+</task>

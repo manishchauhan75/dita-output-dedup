@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-configuration_synchronization" xml:lang="en-us">
+   <title>Configuration Synchronization</title>
+   <shortdesc>The configure sync command is used to manually synchronize the configuration commands running-config and startup-config</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Configuration</keyword>
+        <keyword>Synchronization</keyword>
+        <keyword>partitions</keyword>
+        <keyword>partition</keyword>
+        <keyword>configuration</keyword>
+        <keyword>ACOS</keyword>
+        <indexterm>Configuration</indexterm>
+        <indexterm>Synchronization</indexterm>
+        <indexterm>partitions</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>The configure sync command is used to manually synchronize the configuration commands running-config and startup-config of all or specific partitions such as Shared Partition, L3V Partitions, and Service Partitions from one ACOS device to another ACOS device.</p>
+      <ul>
+         <li>
+            <p>This feature is supported for the ACOS devices that are deployed in VRRP-A or non- VRRP-A environments.</p>
+            <p>The synchronization is possible only between specific partitions. For example, consider a scenario with Thunder devices T1 and T2 in a VRRP-A environment.</p>
+         </li>
+         <li>
+            <p>Configuration synchronization is permitted in the following scenarios:</p>
+         </li>
+         <li>
+            <p>l From T1 Shared partition to T2 Shared/L3V/Service partition</p>
+         </li>
+         <li>
+            <p>l From T1 all partitions including shared to T2 all partitions including shared partitions</p>
+         </li>
+         <li>
+            <p>l From T1 L3V partition to and the same T2 L3V partition</p>
+         </li>
+         <li>
+            <p>l From T1 Service partition to the same T2 Service partition</p>
+         </li>
+      </ul>
+      <note type="note">Only running and startup configurations are synchronized; while the device-specific configurations, such as interface configurations, are not synchronized.</note>
+      <p>For more information about configuration options, see configure sync in the <i>Command Line Interface Reference.</i> For information on configuration objects that are included or not included in a manual synchronization, see the appropriate topic below.</p>
+      <note type="note">Manual configuration is not necessary for running ACOS Virtual Chassis System (aVCS). For more information, see the Configuration Synchronization without Reload section in the <i>Configuring ACOS </i>
+         <i>Virtual Chassis Systems</i> Guide.</note>
+      <ul>
+         <li>
+            <p>The following topics are covered:</p>
+         </li>
+         <li>
+            <p>
+               <xref href="synchronization_link_requirements.dita" scope="local">Synchronization Link Requirements</xref>
+               <xref href="synchronization_link_requirements.dita" scope="local">83</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="configuration_items_that_are_backed_up.dita" scope="local">Configuration Items that are Backed Up</xref>
+               <xref href="configuration_items_that_are_backed_up.dita" scope="local">84</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="configuration_items_that_are_not_backed_up.dita" scope="local">Configuration Items that are Not Backed Up</xref>
+               <xref href="configuration_items_that_are_not_backed_up.dita" scope="local">84</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="perform_configuration_synchronization.dita" scope="local">Perform Configuration Synchronization</xref>
+               <xref href="perform_configuration_synchronization.dita" scope="local">85</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="display_configure_sync_state.dita" scope="local">Display Configure Sync State</xref>
+               <xref href="display_configure_sync_state.dita" scope="local">86</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="monitor_multipu_synchronization.dita" scope="local">Monitor Multi-PU Synchronization</xref>
+               <xref href="monitor_multipu_synchronization.dita" scope="local">88</xref>
+            </p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

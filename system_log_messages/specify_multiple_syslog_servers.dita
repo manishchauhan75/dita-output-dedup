@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA 2.x Topic//EN" "topic.dtd">
+<topic id="id-specify_multiple_syslog_servers" xml:lang="en-us">
+   <title>Specify Multiple Syslog Servers</title>
+   <shortdesc>To specify multiple server names or IP addresses, use multiple commands. The following example configures</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>multiple</keyword>
+        <keyword>loghost</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>config</keyword>
+        <keyword>logging</keyword>
+        <keyword>Specify</keyword>
+        <indexterm>multiple</indexterm>
+        <indexterm>loghost</indexterm>
+        <indexterm>ACOS</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <body><p>To specify multiple server names or IP addresses, use multiple commands. The following example configures 20.20.10.8, 30.30.10.5, and “loghost1” as syslog servers:</p>
+<codeblock>ACOS(config)# logging host 20.20.10.8 
+ACOS(config)# logging host 30.30.10.5
+ACOS(config)# logging host loghost1</codeblock></body>
+</topic>

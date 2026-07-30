@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="acl_on_interface_monitoring">
+  <title>ACL on Interface Monitoring</title>
+  <topicref href="acl_on_interface_monitoring/acl_on_interface_monitoring.dita">
+    <topicref href="acl_on_interface_monitoring/handling_acls_on_data_and_management_interfaces.dita">
+      <topicref href="acl_on_interface_monitoring/example_of_show_log_for_data_interface.dita"/>
+      <topicref href="acl_on_interface_monitoring/example_of_show_accesslist_for_data_interface.dita"/>
+      <topicref href="acl_on_interface_monitoring/example_of_show_log_for_management_interface.dita"/>
+      <topicref href="acl_on_interface_monitoring/example_of_show_accesslist_for_management_interf.dita"/>
+    </topicref>
+  </topicref>
+</map>

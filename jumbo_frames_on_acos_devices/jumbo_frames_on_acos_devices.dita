@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-jumbo_frames_on_acos_devices" xml:lang="en-us">
+   <title>Jumbo Frames on ACOS Devices</title>
+   <shortdesc>A jumbo frame is an Ethernet frame that is more than 1522 bytes long. Support</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>bytes</keyword>
+        <keyword>frame</keyword>
+        <keyword>Ethernet</keyword>
+        <keyword>jumbo</keyword>
+        <keyword>Jumbo</keyword>
+        <keyword>default</keyword>
+        <indexterm>bytes</indexterm>
+        <indexterm>frame</indexterm>
+        <indexterm>Ethernet</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>A jumbo frame is an Ethernet frame that is more than 1522 bytes long. Support for jumbo frames is offered on Layer 4 VIPs.</p>
+      <p>By default, the maximum transmission unit (MTU) on all physical Ethernet interfaces is 1500 bytes. The default Ethernet frame size is 1522 bytes, which includes 1500 bytes for the payload, 14 bytes for the Ethernet header, 4 bytes for the CRC, and 4 bytes for a VLAN tag. Jumbo support is disabled by default.</p>
+   </conbody>
+</concept>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_using_cli-8" xml:lang="en-us">
+   <title>Configure Using CLI</title>
+   <shortdesc>The following commands configure access to the management interface:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>management</keyword>
+        <keyword>interface</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>config</keyword>
+        <keyword>commands</keyword>
+        <keyword>configure</keyword>
+        <indexterm>management</indexterm>
+        <indexterm>interface</indexterm>
+        <indexterm>ACOS</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>The following commands configure access to the management interface:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>1. Use the <b>interface management</b> command to enter the interface management mode and to continue the management interface configuration.</cmd>
+            <info>
+               <codeblock>ACOS(config)# interface management</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>2. Use the <b>ipv6</b> commands to configure IPv6 access.</cmd>
+            <info>
+               <codeblock>ACOS(config-if:management)# ipv6 address 2001:db9::1/30
+ACOS(config-if:management)# ipv6 default-gateway 2001:db9::1</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>3. Use the <b>ip</b> commands to configure IPv4 access. </cmd>
+            <info>
+               <codeblock>ACOS(config-if:management)# ip address 192.168.11.2 /21
+ACOS(config-if:management)# ip default-gateway 192.168.11.1</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>4. Use the <b>show interfaces management</b> command to verify the configuration.</cmd>
+            <info>
+               <codeblock>ACOS(config-if:management)# show interfaces management
+Management 0 is up, line protocol is up.
+ Hardware is 10Gig, Address is 001f.a044.7167
+ Internet address is 192.168.11.2, Subnet mask is 255.255.255.0
+ Internet V6 address is 2001:db9::1/30
+ Configured Speed auto, Actual 1000, Configured Duplex auto, Actual fdx
+ Flow Control is disabled, IP MTU is 1500 bytes
+ 781 packets input,  58808 bytes
+ Received 33 broadcasts,  Received 66 multicasts,  Received 662 
+unicasts
+ 0 input errors,  0 CRC  0 frame
+ 0 runts  0 giants
+ 924 packets output 3549 bytes
+ Transmitted 157 broadcasts  7 multicasts  770 unicasts
+ 0 output errors  0 collisions</codeblock>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

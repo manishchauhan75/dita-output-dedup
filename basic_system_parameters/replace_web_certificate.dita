@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-replace_web_certificate" xml:lang="en-us">
+   <title>Replace Web Certificate</title>
+   <shortdesc>You can replace the web certificate shipped with the ACOS device. Replacing the certificate with</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>certificate</keyword>
+        <keyword>Replace</keyword>
+        <keyword>Certificate</keyword>
+        <keyword>replace</keyword>
+        <keyword>shipped</keyword>
+        <keyword>ACOS</keyword>
+        <indexterm>certificate</indexterm>
+        <indexterm>Replace</indexterm>
+        <indexterm>Certificate</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>You can replace the web certificate shipped with the ACOS device. Replacing the certificate with a CA-signed certificate prevents the certificate warning from being displayed by your browser when you log in to the GUI.</p>
+         <p>The following topics are covered:</p>
+         <p>
+            <xref href="configure_using_gui-7.dita" scope="local">Configure Using GUI</xref>
+            <xref href="configure_using_gui-7.dita" scope="local">48</xref>
+         </p>
+         <p>
+            <xref href="configure_using_cli-7.dita" scope="local">Configure Using CLI</xref>
+            <xref href="configure_using_cli-7.dita" scope="local">49</xref>
+         </p>
+      </context>
+   </taskbody>
+</task>

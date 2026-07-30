@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-anomaly_detection_example" xml:lang="en-us">
+   <title>Anomaly Detection Example</title>
+   <shortdesc>When a visibility is enabled on a sample SLB SSL template:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>visibility</keyword>
+        <keyword>anomaly</keyword>
+        <keyword>secondary</keyword>
+        <keyword>entity</keyword>
+        <keyword>Anomaly</keyword>
+        <keyword>Detection</keyword>
+        <indexterm>visibility</indexterm>
+        <indexterm>anomaly</indexterm>
+        <indexterm>secondary</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>When a visibility is enabled on a sample SLB SSL template:</p>
+<codeblock>!
+visibility
+  monitor Service secondary-monitor source
+  granularity 1 !</codeblock>
+<p>If anomaly is caused at client side on the secondary entity, the following show output displays the secondary entity responsible for the anomaly.</p>
+<codeblock>ACOS# show visibility monitored-entity detail
+Entity: ip 12.12.12.203
+metric-name   min    max     mean   threshold   error      anomaly
+Fwd pkts      126    140     133    140  2.581687    No
+Rev pkts      125    140     133    140         2.637233    No
+Fwd Bytes     11264  12544   11987  12544  232.692383  No
+Rev bytes     14625  16380   15652  16380  308.556244  No
+64B_pkt       151    168     160    168  3.108687    No
+64-512B_pkt   100    112     107    112  2.109786    No
+connections   25     28      26     28          0.527446    No
+sec-entities
+Entity: ip 12.12.12.49
+metric-name  min   max     mean    threshold  error      anomaly
+Fwd pkts     126   140     133     140       2.581687      No
+Rev pkts     125   140     133     140        2.637233      No
+Fwd Bytes    11264 12544   11987   12544      232.692383    No
+Rev bytes    14625 16380   15652   16380      308.556244    No
+64B_pkt      151   168     160     168        3.108687      No
+64-512B_pkt  100   112     107     112        2.109786      No
+connections  25    28      26     28        0.527446      No</codeblock></conbody>
+</concept>

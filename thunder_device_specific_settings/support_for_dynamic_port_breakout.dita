@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-support_for_dynamic_port_breakout" xml:lang="en-us">
+   <title>Support for Dynamic Port Breakout</title>
+   <shortdesc>The following are the steps and representations to support the dynamic port breakout feature:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>breakout</keyword>
+        <keyword>configuration</keyword>
+        <keyword>Support</keyword>
+        <keyword>Dynamic</keyword>
+        <keyword>Port</keyword>
+        <keyword>Breakout</keyword>
+        <indexterm>breakout</indexterm>
+        <indexterm>configuration</indexterm>
+        <indexterm>Support</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>The following are the steps and representations to support the dynamic port breakout feature:</p>
+    <ol>
+    <li>The CLI validates the users entered port breakout command, corresponding messages are shown which could be rejected or a prompt for saving the configuration before it can be applied on the next reload or reboot.</li>
+    <li>2. At the system initialization phase, startup configuration is parsed for per-physical port breakout and per-platform <b>plat_if </b>table generation.</li>
+    <li>The configuration file is generated before the control is passed to Broadcom SDK, per-platform.</li>
+    </ol></conbody>
+</concept>

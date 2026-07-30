@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-limitations-1" xml:lang="en-us">
+   <title>Limitations</title>
+   <shortdesc>The following are the limitations:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>supported</keyword>
+        <keyword>Limitations</keyword>
+        <keyword>following</keyword>
+        <keyword>limitations</keyword>
+        <keyword>configuration</keyword>
+        <keyword>functionality</keyword>
+        <indexterm>supported</indexterm>
+        <indexterm>Limitations</indexterm>
+        <indexterm>following</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <ul>
+         <li>
+            <p>The following are the limitations:</p>
+         </li>
+         <li>
+            <p>l The 'no' functionality is not supported.</p>
+         </li>
+         <li>
+            <p>l The downgrading to software versions that do not have this feature is not supported after the password is set.</p>
+            <p>l The copying of external configuration to the running configuration is not supported because it is not in an interactive mode.</p>
+         </li>
+         <li>
+            <p>l aXAPI is not supported.</p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

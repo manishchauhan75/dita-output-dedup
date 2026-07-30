@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-a10_thunder_series_physical_appliance" xml:lang="en-us">
+   <title>A10 Thunder Series Physical Appliance</title>
+   <shortdesc>A10 Thunder Series is the high-performance hardware solutions for various A10 Networks services. Hardware specifications</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Thunder</keyword>
+        <keyword>Series</keyword>
+        <keyword>Physical</keyword>
+        <keyword>Appliance</keyword>
+        <keyword>performance</keyword>
+        <keyword>hardware</keyword>
+        <indexterm>Thunder</indexterm>
+        <indexterm>Series</indexterm>
+        <indexterm>Physical</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>A10 Thunder Series is the high-performance hardware solutions for various A10 Networks services. Hardware specifications vary by model, with options for different processors, memory, storage, network interfaces, and power supplies, all <xref href="https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/" scope="external" format="html">designed for high reliability and regulatory compliance. For more information, see Thunder Documentation and </xref>
+         <xref href="https://www.a10networks.com/resources/datasheets/" scope="external" format="html">Thunder Datasheet.</xref>
+      </p>
+   </conbody>
+</concept>

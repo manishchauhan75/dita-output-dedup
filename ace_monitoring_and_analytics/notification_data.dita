@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA 2.x Reference//EN" "reference.dtd">
+<reference id="id-notification_data" xml:lang="en-us">
+   <title>Notification Data</title>
+   <shortdesc>The notification data contains:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Notification</keyword>
+        <keyword>Data</keyword>
+        <keyword>notification</keyword>
+        <keyword>contains</keyword>
+        <keyword>entity</keyword>
+        <keyword>anomaly</keyword>
+        <indexterm>Notification</indexterm>
+        <indexterm>Data</indexterm>
+        <indexterm>notification</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <refbody>    <section>
+      <ul>
+         <li>
+            <p>The notification data contains:</p>
+         </li>
+         <li>
+            <p>l Parameter name.</p>
+         </li>
+         <li>
+            <p>l The type of information (source / destination/ service / Source NAT IP)</p>
+         </li>
+         <li>
+            <p>l Notification type (entity created / entity deleted /anomaly detected / anomaly cleared)</p>
+         </li>
+         <li>
+            <p>l Processed metric values (minimum, maximum, current, threshold, mean)</p>
+         </li>
+         <li>
+            <p>l Anomaly status for every metric.</p>
+         </li>
+         <li>
+            <p>l Entity type (primary / secondary)</p>
+         </li>
+      </ul>
+    </section></refbody>
+</reference>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-authenticate_using_direct_passcode" xml:lang="en-us">
+   <title>Authenticate Using Direct Passcode</title>
+   <shortdesc>Open the Duo mobile app.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Passcode</keyword>
+        <keyword>Authenticate</keyword>
+        <keyword>Using</keyword>
+        <keyword>Direct</keyword>
+        <keyword>Open</keyword>
+        <keyword>mobile</keyword>
+        <indexterm>Passcode</indexterm>
+        <indexterm>Authenticate</indexterm>
+        <indexterm>Using</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>Open the Duo mobile app.</cmd>
+         </step>
+         <step>
+            <cmd>Enter the 6-digit passcode generated in the app (this code refreshes periodically).</cmd>
+            <info>
+               <codeblock> Passcode or option (1-2): XXXXXX</codeblock>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

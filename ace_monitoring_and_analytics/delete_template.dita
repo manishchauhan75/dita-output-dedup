@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-delete_template" xml:lang="en-us">
+   <title>Delete Template</title>
+   <shortdesc>ACOS(config-visibility-reporting)#no template notification user1 ACOS(config-visibility-reporting)#sh run visibility !Section configuration: 0 bytes !</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>visibility</keyword>
+        <keyword>Delete</keyword>
+        <keyword>Template</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>config</keyword>
+        <keyword>reporting</keyword>
+        <indexterm>visibility</indexterm>
+        <indexterm>Delete</indexterm>
+        <indexterm>Template</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <codeblock>ACOS(config-visibility-reporting)#no template notification user1
+ACOS(config-visibility-reporting)#sh run visibility
+!Section configuration: 0 bytes
+!</codeblock>
+  </context></taskbody>
+</task>

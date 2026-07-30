@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-link_monitoring" xml:lang="en-us">
+   <title>Link Monitoring</title>
+   <shortdesc>The ACOS device supports link monitoring with automated link disable or session clear.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Link</keyword>
+        <keyword>interfaces</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>feature</keyword>
+        <keyword>Ethernet</keyword>
+        <keyword>device</keyword>
+        <indexterm>Link</indexterm>
+        <indexterm>interfaces</indexterm>
+        <indexterm>ACOS</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <ul>
+         <li>
+            <p>The ACOS device supports link monitoring with automated link disable or session clear.</p>
+            <p>This feature monitors the link state of Ethernet data interfaces. You can monitor Ethernet data interfaces for the following types of events:</p>
+         </li>
+         <li>
+            <p>l Link up</p>
+         </li>
+         <li>
+            <p>l Link down</p>
+            <p>The feature monitors the link state on a set of Ethernet data interfaces. If the monitored event is detected, the ACOS device evaluates current link status for all the bound monitors and applies the specified action to another set of interfaces.</p>
+            <p>This feature is especially useful in cases where you want to disable both ACOS interfaces used by traffic flows through the ACOS device, if the link on either interface goes down.</p>
+         </li>
+      </ul><note type="note">lFor an example, see “LACP Passthrough” in the <i>Network </i>
+         <i>Configuration Guide</i>.</note><p>l You can configure the feature for individual Ethernet data ports. Configuration of the feature for logical interfaces such as Virtual Ethernet (VE) interfaces is not supported.</p><ul>
+         <li>
+            <p>The following topics are covered:</p>
+         </li>
+         <li>
+            <p>
+               <xref href="link_monitoring_actions.dita" scope="local">Link Monitoring Actions</xref>
+               <xref href="link_monitoring_actions.dita" scope="local">172</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="link_monitor_template_sequence_numbers.dita" scope="local">Link Monitor Template Sequence Numbers</xref>
+               <xref href="link_monitor_template_sequence_numbers.dita" scope="local">172</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="link_monitor_template_logical_operators.dita" scope="local">Link Monitor Template Logical Operators</xref>
+               <xref href="link_monitor_template_logical_operators.dita" scope="local">173</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="configuring_link_monitor.dita" scope="local">Configuring Link Monitor</xref>
+               <xref href="configuring_link_monitor.dita" scope="local">173</xref>
+            </p>
+         </li>
+      </ul>
+  </context></taskbody>
+</task>

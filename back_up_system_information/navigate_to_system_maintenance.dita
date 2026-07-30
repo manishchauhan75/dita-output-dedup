@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-navigate_to_system_maintenance" xml:lang="en-us">
+   <title>Navigate to System &gt; Maintenance .</title>
+   <shortdesc>l System — This option performs an immediate backup of the configuration file (s), aFleX</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>backup</keyword>
+        <keyword>System</keyword>
+        <keyword>option</keyword>
+        <keyword>system</keyword>
+        <keyword>performs</keyword>
+        <keyword>immediate</keyword>
+        <indexterm>backup</indexterm>
+        <indexterm>System</indexterm>
+        <indexterm>option</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>2. In the menu bar, click <b>Backup</b>. From the drop-down menu that appears, select one of the following: </cmd>
+            <info>
+               <p>l System — This option performs an immediate backup of the configuration file (s), aFleX scripts, and SSL certificates and keys.</p>
+               <p>l Log — This option perform an immediate backup of the log entries in the ACOS device’s syslog buffer (along with any core files on the system).</p>
+               <p>l Periodic Backup — This option performs a scheduled backup of either the system or log files.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Complete your backup configuration by specifying any necessary information (for example, the remote host and port, file transfer protocol, location and name of the backup file, and remote system access information).</cmd>
+            <info>
+               <p>The following example shows an example of a system backup:</p>
+               <fig id="img-a6792bfa-013">
+                  <title>Img P0091 004</title>
+                  <image href="../assets/img_p0091_004.png" placement="break" width="988" height="383">
+                     <alt>placeholder</alt>
+                  </image>
+               </fig>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

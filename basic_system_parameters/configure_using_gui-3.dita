@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_using_gui-3" xml:lang="en-us">
+   <title>Configure Using GUI</title>
+   <shortdesc>To configure an NTP server using the GUI:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Configure</keyword>
+        <keyword>Using</keyword>
+        <keyword>configure</keyword>
+        <keyword>server</keyword>
+        <keyword>using</keyword>
+        <indexterm>Configure</indexterm>
+        <indexterm>Using</indexterm>
+        <indexterm>configure</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>To configure an NTP server using the GUI:</p>
+      </context>
+   </taskbody>
+</task>

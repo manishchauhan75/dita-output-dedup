@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-prerequisite" xml:lang="en-us">
+   <title>Prerequisite</title>
+   <shortdesc>Before using this guide, administrators should be comfortable with basic networking and system management concepts.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>networking</keyword>
+        <keyword>should</keyword>
+        <keyword>system</keyword>
+        <keyword>management</keyword>
+        <keyword>concepts</keyword>
+        <keyword>knowledge</keyword>
+        <indexterm>networking</indexterm>
+        <indexterm>should</indexterm>
+        <indexterm>system</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>Before using this guide, administrators should be comfortable with basic networking and system management concepts. Prior knowledge ensures smoother configuration and reduces the chance of deployment errors.</p>
+      <ul>
+         <li>
+            <p>You should have:</p>
+         </li>
+         <li>
+            <p>l Working knowledge of TCP/IP networking concepts (IP addressing, routing, and VLANs).</p>
+         </li>
+         <li>
+            <p>l Familiarity with Ethernet and Layer 2/3 networking.</p>
+         </li>
+         <li>
+            <p>l Experience with command-line interfaces (CLI) and/or web-based management interfaces.</p>
+         </li>
+         <li>
+            <p>l Understanding of system administration practices, such as backups, logging, and user access controls.</p>
+         </li>
+         <li>
+            <p>l (Optional but recommended) Familiarity of A10 Thunder-specific deployment models (hardware, vThunder, or cThunder).</p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

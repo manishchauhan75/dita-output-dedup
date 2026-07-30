@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-management_traffic" xml:lang="en-us">
+   <title>Management Traffic</title>
+   <shortdesc>To use the management interface as the source interface for manually generated management traffic, use</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>management</keyword>
+        <keyword>interface</keyword>
+        <keyword>option</keyword>
+        <keyword>Remote</keyword>
+        <keyword>system</keyword>
+        <keyword>Format</keyword>
+        <indexterm>management</indexterm>
+        <indexterm>interface</indexterm>
+        <indexterm>option</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>To use the management interface as the source interface for manually generated management traffic, use the <b>use-mgmt-port</b> option as part of the command string. This option is available with certain file management commands, including the <b>import</b> command:</p><codeblock>ACOS(config)# import ssl-cert-key bulk ?
+  use-mgmt-port      Use management port as source port
+  tftp:              Remote file path of tftp: file system(Format: 
+tftp://host/file)
+  ftp:               Remote file path of ftp: file system(Format:
+                     ftp://[user@]host[:port]/file)
+  scp:               Remote file path of scp: file system(Format:
+                     scp://[user@]host/file)
+  sftp:              Remote file path of sftp: file system(Format:
+                     sftp://[user@]host/file)
+  NAME&lt;length:1-31&gt;  profile name for remote url</codeblock>
+  </context></taskbody>
+</task>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-console_restart" xml:lang="en-us">
+   <title>Console Restart</title>
+   <shortdesc>Use the clear console command to terminate the current login process and start a new</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>console</keyword>
+        <keyword>process</keyword>
+        <keyword>clear</keyword>
+        <keyword>command</keyword>
+        <keyword>login</keyword>
+        <keyword>rimacli</keyword>
+        <indexterm>console</indexterm>
+        <indexterm>process</indexterm>
+        <indexterm>clear</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>Use the <b>clear console</b> command to terminate the current login process and start a new one:</p>
+         <codeblock>ACOS(config)# clear console</codeblock>
+         <p>Use this command if you notice that SSH and data traffic still appear to be operational, though the console session is hung. This may be caused if rimacli is in a hung state. rimacli is the process that is automatically invoked when an admin logs into the ACOS device through an interface address. This process provides admins access to the Command Line Interface (CLI) to be able to issue and save commands to configure the system.</p>
+         <p>To resolve the issue of the hung console due to an underlying hung rimacli process, use the <b>clear console</b> command. After the hung login process is terminated, the console will revert to the login prompt.</p>
+      </context>
+   </taskbody>
+</task>

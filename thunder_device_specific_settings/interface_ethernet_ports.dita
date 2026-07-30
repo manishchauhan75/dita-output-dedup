@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-interface_ethernet_ports" xml:lang="en-us">
+   <title>Interface Ethernet Ports</title>
+   <shortdesc>The TH7460S and TH7460S-MAX platforms have 32 interface ethernet ports that are divided based on</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>speed</keyword>
+        <keyword>ports</keyword>
+        <keyword>Ports</keyword>
+        <keyword>Interface</keyword>
+        <keyword>Ethernet</keyword>
+        <keyword>platforms</keyword>
+        <indexterm>speed</indexterm>
+        <indexterm>ports</indexterm>
+        <indexterm>Ports</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>The TH7460S and TH7460S-MAX platforms have 32 interface ethernet ports that are divided based on their speed handling capacity:</p>
+      <p>l Ports 1-24 do not support auto speed detection. These ports are grouped in sets of four port (quads) and must be manually configured to operate at 1G, 10G, or 25G. The default speed for these ports is 10G.</p>
+      <p>l Ports 25-32 support auto speed detection and can operate at 100G or 40G speeds. The default speed for these ports is 100G.</p>
+      <p>The following topics are covered:</p>
+   </conbody>
+</concept>

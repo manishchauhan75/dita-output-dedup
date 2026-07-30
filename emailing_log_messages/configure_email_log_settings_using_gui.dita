@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_email_log_settings_using_gui" xml:lang="en-us">
+   <title>Configure Email Log Settings Using GUI</title>
+   <shortdesc>To configure Email logging settings in the GUI:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>messages</keyword>
+        <keyword>Email</keyword>
+        <keyword>field</keyword>
+        <keyword>number</keyword>
+        <keyword>Settings</keyword>
+        <keyword>buffer</keyword>
+        <indexterm>messages</indexterm>
+        <indexterm>Email</indexterm>
+        <indexterm>field</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>To configure Email logging settings in the GUI:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>1. Hover over <b>System</b> in the navigation bar, and click <b>Settings</b>.</cmd>
+         </step>
+         <step>
+            <cmd>2. Click <b>Logging</b> in the menu bar.</cmd>
+         </step>
+         <step>
+            <cmd>In the Level field, select the log level you want to enable.</cmd>
+         </step>
+         <step>
+            <cmd>The Buffer field contains two optional configuration choices:</cmd>
+         </step>
+         <step>
+            <cmd>To change the maximum number of log messages to buffer before sending them in email, edit the number in the field on the left. You can specify 16-256 messages. The default is 50.</cmd>
+         </step>
+         <step>
+            <cmd>To change the number of minutes the ACOS device waits before sending all buffered messages, edit the number in the field on the right. This option takes effect if the buffer does not reach the maximum number of messages allowed. You can specify 10-1440 minutes. The default is 10.</cmd>
+         </step>
+         <step>
+            <cmd>In the Email Addresses field, specify the Email addresses to which the log files will be sent.</cmd>
+         </step>
+         <step>
+            <cmd>In the Filters section:</cmd>
+         </step>
+         <step>
+            <cmd>Specify a filter ID (1-8) and regular expression filter in the Filter section.</cmd>
+         </step>
+         <step>
+            <cmd>To immediately send matching messages in an email instead of buffering them, select Trigger. Otherwise, matching messages are buffered until the message buffer becomes full or the send timer for emailed log messages expires.</cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

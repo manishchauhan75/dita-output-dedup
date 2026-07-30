@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-save_configurations_using_cli" xml:lang="en-us">
+   <title>Save Configurations Using CLI</title>
+   <shortdesc>To manage multiple locally stored configurations, use the write memory or write force commands (available</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>write</keyword>
+        <keyword>configuration</keyword>
+        <keyword>memory</keyword>
+        <keyword>profile</keyword>
+        <keyword>config</keyword>
+        <keyword>force</keyword>
+        <indexterm>write</indexterm>
+        <indexterm>configuration</indexterm>
+        <indexterm>memory</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>To manage multiple locally stored configurations, use the <b>write memory</b> or <b>write </b>
+            <b>force</b> commands (available at the global configuration level of the CLI).</p>
+         <p>lIf you enter <b>write memory</b> without additional options, the command replaces the configuration profile that is currently linked to by startup-config with the commands in the running-config. If startup-config is set to its default (linked to the configuration profile stored in the image area that was used for the last reboot), then <b>write memory</b>replaces the configuration profile in the image area with the running-config.</p>
+         <p>lIf you enter <b>write force</b>, the command forces the ACOS device to save the configuration regardless of whether the system is ready.</p>
+         <p>lIf you enter <b>write memory primary</b>, the command replaces the default configuration profile of the primary image area with the running-config. Likewise, if you enter <b>write memory secondary</b>, the command replaces the default configuration profile of the secondary image area with the running-config. </p>
+         <p>lIf you enter <b>write memory </b>
+            <i>profile-name</i>, the ACOS device replaces the commands in the specified <i>profile-name</i>with the running-config.</p>
+         <p>lYou can also specify a specific L3V partition or <b>all-partitions</b> with the <b>write </b>
+            <b>memory</b> and <b>write force</b> commands; these options save the configuration changes in your L3V partitions. Without either option, only the configuration in the shared partition is saved.</p>
+         <note type="note">For CLI syntax information about write memory and write force, see the <i>Command Line Interface Reference</i> Guide.</note>
+      </context>
+   </taskbody>
+</task>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_using_cli-11" xml:lang="en-us">
+   <title>Configure Using CLI</title>
+   <shortdesc>This section contains CLI sFlow configuration examples.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>sflow</keyword>
+        <keyword>Flow</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>config</keyword>
+        <keyword>following</keyword>
+        <keyword>collector</keyword>
+        <indexterm>sflow</indexterm>
+        <indexterm>Flow</indexterm>
+        <indexterm>ACOS</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <ul>
+            <li>
+               <p>This section contains CLI sFlow configuration examples.</p>
+               <p>The following commands specify the sFlow collector through port 5, and enable use of the management interface’s IP as the source IP for the data samples sent to the sFlow collector:</p>
+            </li>
+         </ul><codeblock>ACOS(config)# sflow collector ip 192.168.100.3 5
+ACOS(config)# sflow setting source-ip-use-mgmt</codeblock><p>The following command enables counter polling for several Ethernet data interfaces, and uses the globally configured sampling rate by default:</p><codeblock>ACOS(config)# sflow polling ethernet 1 to 8</codeblock><p>The following command enables packet sampling for a range of Ethernet interfaces:</p><codeblock>ACOS(config)# sflow sampling ethernet 3 to 5</codeblock><p>The following command displays sFlow data collection statistics:</p><codeblock>ACOS(config)# show sflow statistics 
+Interface      Packet Sample Records      Counter Sample Records     
+-------------------------------------------------------------------
+1              3461                       81                         
+2              20801                      81                         
+3              0                          81                         
+4              0                          81                         
+5              0                          81                         
+6              0                          81                         
+7              0                          81                         
+8              0                          81                         
+9              0                          81                         
+10             0                          81                         
+11             0                          81                         
+12             0                          81                         
+-------------------------------------------------------------------
+sflow total statistics
+   Packet sample records:         24262
+   Counter sample records:        972
+   Sflow packets sent:            16257</codeblock>
+  </context></taskbody>
+</task>

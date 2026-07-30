@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-current_storage_information" xml:lang="en-us">
+   <title>Current Storage Information</title>
+   <shortdesc>To display the software images installed in the ACOS storage areas, and the currently running</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Storage</keyword>
+        <keyword>Information</keyword>
+        <keyword>software</keyword>
+        <keyword>following</keyword>
+        <keyword>Current</keyword>
+        <keyword>display</keyword>
+        <indexterm>Storage</indexterm>
+        <indexterm>Information</indexterm>
+        <indexterm>software</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>To display the software images installed in the ACOS storage areas, and the currently running software version, use either of the following methods:</p>
+      <p>The following topics are covered:</p>
+      <p>
+         <xref href="view_storage_information_using_gui.dita" scope="local">View Storage Information Using GUI</xref>
+         <xref href="view_storage_information_using_gui.dita" scope="local">119</xref>
+      </p>
+      <p>
+         <xref href="view_storage_information_using_cli.dita" scope="local">View Storage Information Using CLI</xref>
+         <xref href="view_storage_information_using_cli.dita" scope="local">119</xref>
+      </p>
+   </conbody>
+</concept>

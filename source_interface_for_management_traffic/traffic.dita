@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-traffic" xml:lang="en-us">
+   <title>Traffic</title>
+   <shortdesc>By default, use of the management interface as the source interface for automated management traffic</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>management</keyword>
+        <keyword>interface</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>config</keyword>
+        <keyword>address</keyword>
+        <keyword>source</keyword>
+        <indexterm>management</indexterm>
+        <indexterm>interface</indexterm>
+        <indexterm>ACOS</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <ul>
+            <li>
+               <p>By default, use of the management interface as the source interface for automated management traffic is disabled.</p>
+            </li>
+            <li>
+               <p>To enable it, use the <b>ip control-apps-use-mgmt-port</b> command at the configuration level for the management interface:</p>
+            </li>
+         </ul><codeblock>ACOS(config)# interface management
+ACOS(config-if:management)# ip control-apps-use-mgmt-port</codeblock><ul>
+            <li>
+               <p>To ensure the TACACS authorization traffic follows the intended management plane route, configure either of the following option:</p>
+            </li>
+            <li>
+               <p>l Set the management interface as the source IPv6 address in the TACACS server configuration:</p>
+            </li>
+         </ul><codeblock>ACOS(config)# tacacs-server host &lt;tacacs-server_host_name&gt; secret 
+encrypted  &lt;encrypted-secret-string&gt; source ipv6 &lt;ipv6_address&gt;</codeblock><p>l Add a static route through the management interface:</p><codeblock>ACOS(config)# interface management
+ACOS(config-if:management)# ipv6 address &lt;ipv6_address&gt;
+ACOS(config-if:management)# exit
+.
+.
+.
+ACOS(config)# ipv6 route &lt;tacacs-server_host_name&gt; &lt;ipv6_address&gt;</codeblock>
+  </context></taskbody>
+</task>

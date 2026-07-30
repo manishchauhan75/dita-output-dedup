@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-verify_call_home_registration" xml:lang="en-us">
+   <title>Verify Call Home Registration</title>
+   <shortdesc>To verify if Call Home is enabled successfully, run the following command:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Call</keyword>
+        <keyword>Home</keyword>
+        <keyword>Verify</keyword>
+        <keyword>Registration</keyword>
+        <keyword>verify</keyword>
+        <keyword>enabled</keyword>
+        <indexterm>Call</indexterm>
+        <indexterm>Home</indexterm>
+        <indexterm>Verify</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>To verify if Call Home is enabled successfully, run the following command:</p><codeblock>ACOS(config)# show run call-home
+!Section configuration: 33 bytes
+!
+call-home profile
+register
+!</codeblock>
+  </context></taskbody>
+</task>

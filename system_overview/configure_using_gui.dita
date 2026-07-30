@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_using_gui" xml:lang="en-us">
+   <title>Configure Using GUI</title>
+   <shortdesc>Hover over Network in the navigation bar, and select Interfaces .</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Configure</keyword>
+        <keyword>Using</keyword>
+        <keyword>Click</keyword>
+        <keyword>interface</keyword>
+        <keyword>click</keyword>
+        <keyword>Hover</keyword>
+        <indexterm>Configure</indexterm>
+        <indexterm>Using</indexterm>
+        <indexterm>Click</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>1. Hover over <b>Network</b> in the navigation bar, and select <b>Interfaces</b>.</cmd>
+         </step>
+         <step>
+            <cmd>2. Click on <b>Transparent</b> on the menu bar.</cmd>
+         </step>
+         <step>
+            <cmd>Enter the IP Address, IP Mask, and Default Gateway, or alternatively, the IPv6 address and gateway.</cmd>
+         </step>
+         <step>
+            <cmd>4. Click <b>Configure</b>.</cmd>
+         </step>
+         <step>
+            <cmd>The data interface is added to the table, which can be seen if you click LAN in the menu bar.</cmd>
+         </step>
+         <step>
+            <cmd>6. Select the checkbox next to each Ethernet data interface you wish to enable, and click <b>Enable</b>.</cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

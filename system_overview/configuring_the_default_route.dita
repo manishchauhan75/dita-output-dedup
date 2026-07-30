@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configuring_the_default_route" xml:lang="en-us">
+   <title>Configuring the Default Route</title>
+   <shortdesc>Hover over Network in the navigation bar and select Routes .</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Routes</keyword>
+        <keyword>Configuring</keyword>
+        <keyword>Default</keyword>
+        <keyword>Route</keyword>
+        <keyword>Static</keyword>
+        <keyword>fields</keyword>
+        <indexterm>Routes</indexterm>
+        <indexterm>Configuring</indexterm>
+        <indexterm>Default</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>1. Hover over <b>Network</b> in the navigation bar and select <b>Routes</b>.</cmd>
+         </step>
+         <step>
+            <cmd>2. Select either the IPv4 Static Routes or IPv6 Static Routes tab, then click <b>Create</b>.</cmd>
+         </step>
+         <step>
+            <cmd>Complete the IP Dest Address and IP Mask fields.</cmd>
+            <info>
+               <note type="note">For detailed information about these configurations and other fields on this page, see the latest version of the <b>Online Help</b>.</note>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

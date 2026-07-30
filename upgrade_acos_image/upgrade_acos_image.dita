@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-upgrade_acos_image" xml:lang="en-us">
+   <title>Upgrade ACOS Image</title>
+   <shortdesc>The Thunder device is provided with pre-installed ACOS software along with the purchased license. When</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>upgrade</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>software</keyword>
+        <keyword>device</keyword>
+        <keyword>installed</keyword>
+        <keyword>partition</keyword>
+        <indexterm>upgrade</indexterm>
+        <indexterm>ACOS</indexterm>
+        <indexterm>software</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>The Thunder device is provided with pre-installed ACOS software along with the purchased license. When you power ON the device, it boots up with the pre-installed software. To access the new features, security patches, and software fixes as they become available, you must upgrade the ACOS software.</p>
+         <p>The upgrade process involves selecting the upgrade method, defining the target partition, and specifying additional options based on your environment:</p>
+    <ol>
+    <li><p>Select the upgrade method:</p>
+      <p>lGraphical User Interface (<b>gui</b>)</p>
+               <p>lHard Disk (<b>hd</b>)</p></li>
+    <li><p>Define the target partition:</p>
+      <p>lPrimary partition (<b>pri</b>)</p>
+               <p>lSecondary partition (<b>sec</b>)</p></li>
+    <li><p>Specify additional options:</p>
+      <p>lInstall an image from a local directory (<b>local</b>
+                  <i>image-name</i>)</p>
+               <p>lDisplay upgrade progress (<b>show-percentage</b>)</p>
+               <p>lSpecify the source IP (<b>source-ip-address</b>
+                  <i>&lt;ip-address&gt;</i>)</p>
+               <p>lUse the management port for the upgrade (<b>use-mgmt-port</b>)</p>
+               <p>lRetrieve the upgrade image from a remote source (<b>url</b>) </p>
+               <p>The supported protocols for remote upgrades are:</p>
+               <ul>
+                  <li>Trivial File Transfer Protocol (tftp://)</li>
+                  <li>File Transfer Protocol (ftp://)</li>
+                  <li>Secure Copy Protocol (scp://)</li>
+                  <li>Hypertext Transfer Protocol (http://)</li>
+                  <li>Secure HTTP (https://)</li>
+                  <li>Secure FTP (sftp://)</li>
+               </ul>
+               <p>
+                  <xref href="multifactor_authentication.dita" scope="local">After upgrading the ACOS software, enable the Multi-Factor Authentication in your </xref>ACOS device. </p>
+               <p>For release-specific upgrade instructions, see the <i>Release Notes</i>.</p></li>
+    </ol></conbody>
+</concept>

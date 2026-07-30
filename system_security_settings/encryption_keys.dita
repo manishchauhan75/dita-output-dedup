@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-encryption_keys" xml:lang="en-us">
+   <title>Encryption Keys</title>
+   <shortdesc>ACOS supports configuration encryption to protect information stored in configuration files (passwords, API keys, and</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>encryption</keyword>
+        <keyword>passphrase</keyword>
+        <keyword>configuration</keyword>
+        <keyword>information</keyword>
+        <keyword>passwords</keyword>
+        <keyword>ACOS</keyword>
+        <indexterm>encryption</indexterm>
+        <indexterm>passphrase</indexterm>
+        <indexterm>configuration</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>ACOS supports configuration encryption to protect information stored in configuration files (passwords, API keys, and so on). The encryption keys are used to secure information and prevent unauthorized access to it.</p>
+      <p>Each device’s configuration is encrypted using symmetric encryption and a dynamic hash-key mechanism based on its unique properties. For encrypting the password, you can create a unique passphrase. The passphrase keeps changing periodically to maintain security.</p>
+      <p>Once the passphrase is set, the running profile cannot be switched. Additionally, upgrades or downgrades can only be performed between the versions that support the passphrase feature. For VCS and VRRP, the passphrase must be the same on all devices in a cluster to maintain synchronization. Furthermore, the image in both the primary and secondary partitions must be compatible with the encryption update.</p>
+      <p>The passphrase encrypts the passwords or secret keys used by the authentication servers, such as TACACS, RADIUS, and LDAP. It is also used to secure passwords related to upgrading or downgrading ACOS versions, ensuring the protection of sensitive credentials.</p>
+      <ul>
+         <li>
+            <p>The following topics are covered:</p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

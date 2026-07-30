@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-loopback_or_virtual_ethernet_interface_as_source" xml:lang="en-us">
+   <title>Loopback or Virtual Ethernet Interface as Source for Management Traffic</title>
+   <shortdesc>You can configure the ACOS device to use a loopback or virtual Ethernet interface IP</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Interface</keyword>
+        <keyword>Loopback</keyword>
+        <keyword>Ethernet</keyword>
+        <keyword>Management</keyword>
+        <keyword>Traffic</keyword>
+        <keyword>device</keyword>
+        <indexterm>Interface</indexterm>
+        <indexterm>Loopback</indexterm>
+        <indexterm>Ethernet</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>You can configure the ACOS device to use a loopback or virtual Ethernet interface IP address to be used as the source interface for management traffic originated by the device.</p><ul>
+         <li>
+            <p>The following topics are covered:</p>
+         </li>
+         <li>
+            <p>
+               <xref href="loopback_interface_management_traffic_types.dita" scope="local">Loopback Interface Management Traffic Types</xref>
+               <xref href="loopback_interface_management_traffic_types.dita" scope="local">107</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="loopback_interface_implementation_notes.dita" scope="local">Loopback Interface Implementation Notes</xref>
+               <xref href="loopback_interface_implementation_notes.dita" scope="local">107</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="limitations-3.dita" scope="local">Limitations</xref>
+               <xref href="limitations-3.dita" scope="local">108</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="configure_loopback_interface_for_management_traf.dita" scope="local">Configure Loopback Interface for Management Traffic</xref>
+               <xref href="configure_loopback_interface_for_management_traf.dita" scope="local">108</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="configure_virtual_ethernet_interface_for_managem.dita" scope="local">Configure Virtual Ethernet Interface for Management Traffic</xref>
+               <xref href="configure_virtual_ethernet_interface_for_managem.dita" scope="local">109</xref>
+            </p>
+         </li>
+      </ul>
+  </context></taskbody>
+</task>

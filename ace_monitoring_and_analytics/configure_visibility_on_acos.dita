@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_visibility_on_acos" xml:lang="en-us">
+   <title>Configure Visibility on ACOS</title>
+   <shortdesc>To configure a new notification template for visibility on vThunder, configure IPv6 AAAA using and</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>visibility</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>reporting</keyword>
+        <keyword>config</keyword>
+        <keyword>template</keyword>
+        <keyword>Configure</keyword>
+        <indexterm>visibility</indexterm>
+        <indexterm>ACOS</indexterm>
+        <indexterm>reporting</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>To configure a new notification template for visibility on vThunder, configure IPv6 AAAA using and then the visibility reporting notifications using the following commands:</p>
+         <codeblock>ACOS(config)# visibility
+ACOS(config-visibility)# reporting
+ACOS(config-visibility-reporting)# notification-template user1
+!</codeblock>
+      </context>
+      <steps>
+         <step>
+            <cmd>Template host configuration for IPV6 AAAA.</cmd>
+         </step>
+         <step>
+            <cmd>Configure the host IPv6 address.</cmd>
+            <info>
+               <codeblock>ACOS(config-visibility-reporting-notifica...)# host ip 6.6.6.6 use-
+mgmt-port</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>Protocol to use. Configure the http port to use &lt;1-65535&gt;:</cmd>
+            <info>
+               <codeblock>ACOS(config-visibility-reporting-notifica...)# protocol http 8080</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>Relative URI.</cmd>
+            <info>
+               <codeblock>ACOS(config-visibility-reporting-notifica...)# relative-uri companyuri/</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>Enable / disable a template.</cmd>
+         </step>
+         <step>
+            <cmd>The show command for operation support.</cmd>
+            <info>
+               <codeblock>ACOS# show run visibility
+!Section configuration: 167 bytes
+!
+visibility
+  monitor dest
+  reporting
+    notification-template test
+      host ip 6.6.6.6 use-mgmt-port
+      protocol http 8080
+      relative-uri testuri/</codeblock>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

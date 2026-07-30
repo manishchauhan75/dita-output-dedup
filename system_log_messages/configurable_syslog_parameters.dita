@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-configurable_syslog_parameters" xml:lang="en-us">
+   <title>Configurable Syslog Parameters</title>
+   <shortdesc>The following topics are covered:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Configurable</keyword>
+        <keyword>Syslog</keyword>
+        <keyword>Parameters</keyword>
+        <keyword>following</keyword>
+        <keyword>topics</keyword>
+        <keyword>covered</keyword>
+        <indexterm>Configurable</indexterm>
+        <indexterm>Syslog</indexterm>
+        <indexterm>Parameters</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>The following topics are covered:</p>
+      <p>
+         <xref href="system_log_settings.dita" scope="local">System Log Settings</xref>
+         <xref href="system_log_settings.dita" scope="local">150</xref>
+      </p>
+      <p>
+         <xref href="operational_logging.dita" scope="local">Operational Logging</xref>
+         <xref href="operational_logging.dita" scope="local">153</xref>
+      </p>
+   </conbody>
+</concept>

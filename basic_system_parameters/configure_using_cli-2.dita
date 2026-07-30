@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_using_cli-2" xml:lang="en-us">
+   <title>Configure Using CLI</title>
+   <shortdesc>To set the clock using the CLI:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>clock</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>command</keyword>
+        <keyword>configuration</keyword>
+        <keyword>example</keyword>
+        <keyword>following</keyword>
+        <indexterm>clock</indexterm>
+        <indexterm>ACOS</indexterm>
+        <indexterm>command</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>To set the clock using the CLI:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>1. From Privileged EXEC mode, use the <b>clock set</b> command to set the time. This command must be run in Privileged EXEC mode.</cmd>
+            <info>
+               <p>The following example sets the time to 10:31 AM on February 13, 2015:</p>
+               <codeblock>ACOS# clock set 10:31:00 February 13 2015</codeblock>
+               <p>The following example sets the time to 7:15 PM and 33 seconds on December 17, 2015 (for times beyond 12:00 PM, use the 24-hour notation):</p>
+               <codeblock>ACOS# clock set 19:15:33 December 17 2015</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>2. Enter Global configuration mode to use the <b>timezone</b> command to set the time zone.</cmd>
+            <info>
+               <p>The following example sets the timezone to America/Los_Angeles:</p>
+               <codeblock>ACOS# configure
+ACOS(config)# timezone America/Los_Angeles</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>3. To verify your settings, use the <b>show clock</b> command:</cmd>
+            <info>
+               <codeblock>ACOS# show clock
+.08:43:07 PDT Thu Oct 2 2015
+ACOS#</codeblock>
+               <p>If you manually set the time or the time comes from the NTP configuration on the server, there will not be an extra dot (.) in the display when you use the show clock</p>
+               <p>command. If, however, the NTP configuration does not work properly, the time displays an extra dot as shown in the example above. An extra dot also displays if there is neither an NTP configuration nor a manual configuration.</p>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

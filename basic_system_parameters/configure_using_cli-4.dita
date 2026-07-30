@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_using_cli-4" xml:lang="en-us">
+   <title>Configure Using CLI</title>
+   <shortdesc>The example in this section shows how to configure NTP server authentication.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>config</keyword>
+        <keyword>server</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>trusted</keyword>
+        <keyword>authentication</keyword>
+        <keyword>ascii</keyword>
+        <indexterm>config</indexterm>
+        <indexterm>server</indexterm>
+        <indexterm>ACOS</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>The example in this section shows how to configure NTP server authentication.</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Create two authentication keys (13579 and 24680). Both keys use MD5 encryption and ASCII key strings:</cmd>
+            <info>
+               <codeblock>ACOS(config)# ntp auth-key 13579 M ascii XxEnc192
+ACOS(config)# ntp auth-key 24680 M ascii Vke1324as</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>Add keys 13579 and 24680 to the list of trusted keys.</cmd>
+            <info>
+               <codeblock>ACOS(config)# ntp trusted-key 13579
+ACOS(config)# ntp trusted-key 24680</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>Configure the NTP server at 207.69.131.204 to use trusted key 13579.</cmd>
+            <info>
+               <codeblock>ACOS(config)# ntp server 207.69.131.204
+AOCS(config-ipv4-serveraddr:207.69.131.204)# key 13579</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>4. You can verify the NTP server and authentication key configuration with the <b>show </b>
+               <b>running-config</b> command. The following example includes an output modifier to display only NTP-related configuration:</cmd>
+            <info>
+               <codeblock>ACOS(config)# show running-config | include ntp
+ntp auth-key 13579 M ascii encrypted 
+zIJptJHuaQaw/5o10esBTDwQjLjV2wDnPBCMuNXbAOc8EIy41dsA5zwQjLjV2wDn
+ntp auth-key 24680 M ascii encrypted 
+FSNiuf10Dtzc4aY0tk2J4DwQjLjV2wDnPBCMuNXbAOc8EIy41dsA5zwQjLjV2wDn
+ntp trusted-key 13579
+ntp trusted-key 24680
+ntp server 207.69.131.204
+ntp server 207.69.131.205
+ntp server 216.171.124.36
+ACOS(config)#</codeblock>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

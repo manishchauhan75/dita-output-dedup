@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-restore_from_backup" xml:lang="en-us">
+   <title>Restore from Backup</title>
+   <shortdesc>You can use a saved backup to restore your current system; for example, if you</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>devices</keyword>
+        <keyword>restore</keyword>
+        <keyword>Restore</keyword>
+        <keyword>Backup</keyword>
+        <keyword>saved</keyword>
+        <keyword>backup</keyword>
+        <indexterm>devices</indexterm>
+        <indexterm>restore</indexterm>
+        <indexterm>Restore</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>You can use a saved backup to restore your current system; for example, if you are upgrading the devices in your network to the newer A10 Thunder Series devices.</p>
+      <ul>
+         <li>
+            <p>This section contains some important things to consider before performing a restore operation:</p>
+         </li>
+         <li>
+            <p> l<xref href="system_memory.dita" scope="local"> System Memory</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="fta_versus_nonfta.dita" scope="local"> FTA versus Non-FTA</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="l3v_partitions.dita" scope="local"> L3V Partitions</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="port_splitting.dita" scope="local"> Port Splitting</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="port_mapping.dita" scope="local"> Port Mapping</xref>
+            </p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_using_cli-9" xml:lang="en-us">
+   <title>Configure Using CLI</title>
+   <shortdesc>The configure sync commands are available at the global configuration level of the CLI.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>running</keyword>
+        <keyword>device</keyword>
+        <keyword>configure</keyword>
+        <keyword>configuration</keyword>
+        <keyword>config</keyword>
+        <keyword>partition</keyword>
+        <indexterm>running</indexterm>
+        <indexterm>device</indexterm>
+        <indexterm>configure</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <ul>
+            <li>
+               <p>The <b>configure sync</b> commands are available at the global configuration level of the CLI. </p>
+               <p>lTo synchronize the running-config and startup-config, use the <b>configure sync all</b>command. This will also sync data files in addition to the local running configuration and startup configuration to the peer device.</p>
+               <p>l The following example of a command synchronizes both the running configuration and startup configuration from the shared partition of the local device to the shared partition on the peer device with IP address 192.168.105.127.</p>
+            </li>
+         </ul><codeblock>ACOS(config)# configure sync all auto-authentication 192.168.105.127</codeblock><p>l To synchronize the running-config of the Active ACOS device to the running-config of the Standby ACOS device, use the configure sync running command. This syncs the data files, in addition to the running configuration to the peer device.</p><p>l The following example of a command synchronizes only the running configuration from the shared partition of the local device to the shared partition on the peer device with IP address 192.168.105.127.</p><codeblock>ACOS(config)# configure sync running auto-authentication 192.168.105.127</codeblock><ul>
+            <li>
+               <p>l To synchronize the running-config from a specific L3V partition of one device to</p>
+            </li>
+            <li>
+               <p>the L3V partition on the peer ACOS device, use the <b>configure sync running</b>command.</p>
+               <p>The following example of a command synchronizes the running configuration from the p1 partition of the local device to the p1 partition on the peer device with IP address 192.168.105.127.</p>
+            </li>
+         </ul><codeblock>ACOS(config)# configure sync running auto-authentication 192.168.105.127</codeblock><p>For more detailed information, see configure sync in the <i>Command Line Interface </i>
+            <i>Reference</i>.</p><note type="note">Synchronization of just the data files is not available in 4.x.</note>
+  </context></taskbody>
+</task>

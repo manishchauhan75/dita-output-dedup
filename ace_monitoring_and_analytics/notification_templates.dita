@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-notification_templates" xml:lang="en-us">
+   <title>Notification Templates</title>
+   <shortdesc>ACE supports for primary and secondary level monitoring. Primary and Secondary key types can be</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Notification</keyword>
+        <keyword>these</keyword>
+        <keyword>monitoring</keyword>
+        <keyword>values</keyword>
+        <keyword>Templates</keyword>
+        <keyword>supports</keyword>
+        <indexterm>Notification</indexterm>
+        <indexterm>these</indexterm>
+        <indexterm>monitoring</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>ACE supports for primary and secondary level monitoring. Primary and Secondary key types can be specified from CLI. The module creates monitoring entities based on these keys. ACOS evaluates these baseline metric values. The base line values calculated are <b>minimum</b>, <b>maximum</b>, <b>mean</b> and <b>standard deviation</b>. Using these baseline values, 'anomalies are detected or cleared. </p>
+      <p>This feature adds support to send notifications on different events. The host that should receive these notifications can be configured from the CLI.</p>
+      <ul>
+         <li>
+            <p>The following topics are covered:</p>
+         </li>
+         <li>
+            <p>
+               <xref href="notification_events.dita" scope="local">Notification Events</xref>
+               <xref href="notification_events.dita" scope="local">179</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="notification_data.dita" scope="local">Notification Data</xref>
+               <xref href="notification_data.dita" scope="local">180</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="notification_template_properties.dita" scope="local">Notification Template Properties</xref>
+               <xref href="notification_template_properties.dita" scope="local">180</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="notification_template_examples.dita" scope="local">Notification Template Examples</xref>
+               <xref href="notification_template_examples.dita" scope="local">180</xref>
+            </p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

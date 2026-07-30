@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-copy_configurations_using_cli" xml:lang="en-us">
+   <title>Copy Configurations Using CLI</title>
+   <shortdesc>To copy configurations, use the copy command.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>config</keyword>
+        <keyword>profile</keyword>
+        <keyword>command</keyword>
+        <keyword>startup</keyword>
+        <keyword>configuration</keyword>
+        <keyword>running</keyword>
+        <indexterm>config</indexterm>
+        <indexterm>profile</indexterm>
+        <indexterm>command</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <ul>
+         <li>
+            <p>To copy configurations, use the <b>copy</b> command.</p>
+            <p>lThe <b>copy startup-config </b>
+               <i>profile-name</i>command copies the configuration profile that is currently linked to “startup-config” and saves the copy under the specified profile name.</p>
+         </li>
+         <li>
+            <p>lThe <b>copy startup-config running-config</b> command copies the configuration profile that is currently linked to “startup-config” and replaces the current running-config. </p>
+         </li>
+         <li>
+            <p>lThe <b>copy running-config startup-config</b>command copies the running-config and saves it to the configuration profile currently linked to the startup-config. </p>
+         </li>
+      </ul>
+      <note type="note">You cannot use the profile name “default”. This name is reserved and always refers to the configuration profile that is stored in the image area from which the ACOS device most recently rebooted. </note>
+      <p> l <xref href="back_up_system_information.dita" scope="local">For all commands, specify the </xref>
+         <xref href="back_up_system_information.dita" scope="local">url</xref>
+         <xref href="back_up_system_information.dita" scope="local"> to the remote device where you want to back up the configuration. See Back Up System Information.)</xref>
+      </p>
+      <note type="note">For CLI syntax information about the copy command, see the <i>Command </i>
+         <i>Line Interface Reference </i>Guide.</note>
+   </conbody>
+</concept>

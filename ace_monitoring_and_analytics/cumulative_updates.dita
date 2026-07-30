@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-cumulative_updates" xml:lang="en-us">
+   <title>Cumulative Updates</title>
+   <shortdesc>This is a feature that can be enabled when creating the ACE monitor. the statistics</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Cumulative</keyword>
+        <keyword>Updates</keyword>
+        <keyword>feature</keyword>
+        <keyword>enabled</keyword>
+        <keyword>creating</keyword>
+        <keyword>monitor</keyword>
+        <indexterm>Cumulative</indexterm>
+        <indexterm>Updates</indexterm>
+        <indexterm>feature</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>This is a feature that can be enabled when creating the ACE monitor. the statistics counter library on if sends cumulative updates from ACOS .</p>
+   </conbody>
+</concept>

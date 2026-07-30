@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-collection_of_statistics" xml:lang="en-us">
+   <title>Collection of Statistics</title>
+   <shortdesc>The following values are calculated and the data is further used for analysis:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Collection</keyword>
+        <keyword>Statistics</keyword>
+        <keyword>following</keyword>
+        <keyword>values</keyword>
+        <keyword>calculated</keyword>
+        <keyword>further</keyword>
+        <indexterm>Collection</indexterm>
+        <indexterm>Statistics</indexterm>
+        <indexterm>following</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>The following values are calculated and the data is further used for analysis:</p>
+   </conbody>
+</concept>

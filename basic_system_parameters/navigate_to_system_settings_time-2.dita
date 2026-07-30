@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-navigate_to_system_settings_time-2" xml:lang="en-us">
+   <title>Navigate to System &gt; Settings &gt; Time .</title>
+   <shortdesc>l Enter a Key ID.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Navigate</keyword>
+        <keyword>System</keyword>
+        <keyword>Settings</keyword>
+        <keyword>Time</keyword>
+        <keyword>Enter</keyword>
+        <keyword>Keys</keyword>
+        <indexterm>Navigate</indexterm>
+        <indexterm>System</indexterm>
+        <indexterm>Settings</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>In the NTP Keys section:</cmd>
+            <info>
+               <p>l Enter a Key ID.</p>
+               <p>l Configure the encryption type and ASCII or Hex key parameters.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>3. Click <b>OK</b> to save your configuration.</cmd>
+            <info>
+               <p>
+                  <xref href="setting_the_ntp_server.dita" scope="local">You can add multiple trusted keys using this screen. After you create the keys, you can then configure an NTP server in the NTP section (see Setting the NTP Server), </xref>then select one of the trusted authentication keys from the drop-down menu to assign to the NTP server. Keys created here can be used while creating NTP servers.</p>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

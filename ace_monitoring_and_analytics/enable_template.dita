@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-enable_template" xml:lang="en-us">
+   <title>Enable Template</title>
+   <shortdesc>Enable or bind a complete template</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>visibility</keyword>
+        <keyword>Enable</keyword>
+        <keyword>template</keyword>
+        <keyword>reporting</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>config</keyword>
+        <indexterm>visibility</indexterm>
+        <indexterm>Enable</indexterm>
+        <indexterm>template</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>Enable or bind a complete template</p><codeblock>ACOS(config-visibility-reporting-notifica...)#host ip 1.1.1.1
+ACOS(config-visibility-reporting-notifica...)#enable
+ACOS(config-visibility-reporting-notifica...)#show run visibility
+!Section configuration: 82 bytes
+!
+visibility
+  reporting
+    template notification test
+      host ip 1.1.1.1</codeblock><note type="note">Host details are must to enable any template. Incomplete templates cannot be enabled. </note>
+  </context></taskbody>
+</task>

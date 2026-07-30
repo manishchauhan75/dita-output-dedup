@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-disable_template" xml:lang="en-us">
+   <title>Disable Template</title>
+   <shortdesc>using:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Disable</keyword>
+        <keyword>visibility</keyword>
+        <keyword>template</keyword>
+        <keyword>reporting</keyword>
+        <keyword>Template</keyword>
+        <keyword>using</keyword>
+        <indexterm>Disable</indexterm>
+        <indexterm>visibility</indexterm>
+        <indexterm>template</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>Disable template using:</p><codeblock>ACOS(config-visibility-reporting-notifica...)#disable
+ACOS(config-visibility-reporting-notifica...)#show run visibility
+!Section configuration: 97 bytes
+!
+visibility
+  reporting
+    template notification user1
+      host ip 1.1.1.1
+      disable
+!</codeblock>
+  </context></taskbody>
+</task>

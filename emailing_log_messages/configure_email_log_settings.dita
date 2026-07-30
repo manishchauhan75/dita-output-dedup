@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_email_log_settings" xml:lang="en-us">
+   <title>Configure Email Log Settings</title>
+   <shortdesc>The following topics are covered:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Configure</keyword>
+        <keyword>Email</keyword>
+        <keyword>Settings</keyword>
+        <keyword>following</keyword>
+        <keyword>topics</keyword>
+        <keyword>covered</keyword>
+        <indexterm>Configure</indexterm>
+        <indexterm>Email</indexterm>
+        <indexterm>Settings</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>The following topics are covered:</p>
+         <p>
+            <xref href="configure_email_log_settings_using_gui.dita" scope="local">Configure Email Log Settings Using GUI</xref>
+            <xref href="configure_email_log_settings_using_gui.dita" scope="local">168</xref>
+         </p>
+         <p>
+            <xref href="configure_email_log_settings_using_cli.dita" scope="local">Configure Email Log Settings Using CLI</xref>
+            <xref href="configure_email_log_settings_using_cli.dita" scope="local">169</xref>
+         </p>
+      </context>
+   </taskbody>
+</task>

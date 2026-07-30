@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_singlepriority_logging" xml:lang="en-us">
+   <title>Configure Single-Priority Logging</title>
+   <shortdesc>Single-priority logging allows you to identify one specific severity level to be logged from among</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>level</keyword>
+        <keyword>severity</keyword>
+        <keyword>messages</keyword>
+        <keyword>priority</keyword>
+        <keyword>logging</keyword>
+        <keyword>Single</keyword>
+        <indexterm>level</indexterm>
+        <indexterm>severity</indexterm>
+        <indexterm>messages</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>
+         <xref href="syslog_message_severity_levels.dita" scope="local">Single-priority logging allows you to identify one specific severity level to be logged from among the standard syslog message severity levels (See Syslog Message </xref>
+         <xref href="syslog_message_severity_levels.dita" scope="local">Severity Levels).</xref>
+      </p><p>This allows you to remove excess data so that you can see a desired subset of log messages at your target severity level.</p><p>In prior releases, when you specify a severity level to be logged, the selected level becomes the “basement level”, or the most trivial level that will appear along with the more important messages. For example, if you specify level 3 (error), you would also get severities 2, 1, and 0, but 3 would be the most trivial severity level to be included in the log messages.</p><p>Prior releases did not offer a way for you to single out a particular subset of log messages at a singular severity level; for example, there was no way to display severity level 5 log messages without also seeing messages from severity levels 4–0.</p><ul>
+         <li>
+            <p>Single-priority logging offers more granular control of syslog messages.</p>
+         </li>
+         <li>
+            <p>To configure single-priority logging, use the logging single-priority command.</p>
+         </li>
+         <li>
+            <p>The following example logs only error (level 3) messages:</p>
+         </li>
+      </ul><codeblock>ACOS(config)# logging single-priority error</codeblock>
+  </context></taskbody>
+</task>

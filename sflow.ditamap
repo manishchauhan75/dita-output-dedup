@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="sflow">
+  <title>sFlow</title>
+  <topicref href="sflow/sflow.dita">
+    <topicref href="sflow/sflow_sampling_types.dita">
+      <topicref href="sflow/counter_polling_interval.dita"/>
+      <topicref href="sflow/packet_sampling_rate.dita"/>
+    </topicref>
+    <topicref href="sflow/information_included_in_sflow_datagrams.dita"/>
+    <topicref href="sflow/sflow_configuration.dita">
+      <topicref href="sflow/configure_sflow_data_collection.dita"/>
+      <topicref href="sflow/configure_using_gui-11.dita"/>
+      <topicref href="sflow/configure_using_cli-11.dita"/>
+      <topicref href="sflow/sflow_config_snippets_for_gui_support.dita"/>
+      <topicref href="sflow/other_details.dita"/>
+    </topicref>
+  </topicref>
+</map>

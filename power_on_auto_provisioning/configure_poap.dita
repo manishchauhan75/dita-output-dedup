@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_poap" xml:lang="en-us">
+   <title>Configure POAP</title>
+   <shortdesc>The following are the prerequisites before using POAP:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>POAP</keyword>
+        <keyword>startup</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>device</keyword>
+        <keyword>config</keyword>
+        <keyword>package</keyword>
+        <indexterm>POAP</indexterm>
+        <indexterm>startup</indexterm>
+        <indexterm>ACOS</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <ul>
+         <li>
+            <p>The following are the prerequisites before using POAP:</p>
+         </li>
+         <li>
+            <p>lCreate an upgrade package named “<b>ACOS_upg.tgz</b>”.</p>
+         </li>
+         <li>
+            <p>The package may contain one or both of the following optional files:</p>
+         </li>
+      </ul><ul>
+         <li>oImage file: “<b>sto.tar.gz</b>”</li>
+         <li>oConfig file: “<b>poap_startup</b>”</li>
+      </ul><p>lSave this upgrade package on a TFTP server that can be accessed by the ACOS device. This package should be stored in the working directory of the TFTP server, (for example, “<b>tftpboot</b>”).</p><p>l To enter POAP mode, the current startup-config file on the ACOS device must be empty; if the startup-config file is not completely empty then the POAP install will fail.</p><ul>
+         <li>oAt the end of the installation process, POAP links to the new startup-config file, which is a text file named “<b>poap_startup</b>”. </li>
+      </ul><note type="note">lThe POAP installation process does not erase an existing startup-config file, but as a precaution, you can save an existing startup-config file by creating a backup prior to enabling POAP.</note><p>lIf the ACOS device encounters an existing file named “<b>poap_startup</b>” on the ACOS device (perhaps a remnant left over from a prior attempt to enable the feature), the POAP installation process will rename this existing file “<b>poap_startup.original</b>”.</p><ul>
+         <li>
+            <p>By default, POAP mode is enabled on all Thunder devices.</p>
+         </li>
+      </ul><note type="note">POAP Mode is not available on the virtual platform.</note><p>To enable POAP mode on a physical device, use the <b>poap enable</b> command at the Global configuration level of the CLI.</p><ul>
+         <li>
+            <p>Use the <b>poap disable</b> command to disable the feature. </p>
+         </li>
+         <li>
+            <p>You can use the <b>show poap</b> command to show the status (enabled or disabled) of POAP mode: </p>
+         </li>
+      </ul><codeblock>ACOS# show poap
+POAP Mode Enabled
+ACOS#</codeblock>
+  </context></taskbody>
+</task>

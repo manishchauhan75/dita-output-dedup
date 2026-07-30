@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-failsafe_automatic_recovery" xml:lang="en-us">
+   <title>Fail-Safe Automatic Recovery</title>
+   <shortdesc>detects critical hardware and software error conditions. The feature also automatically takes action to recover</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Fail</keyword>
+        <keyword>errors</keyword>
+        <keyword>Automatic</keyword>
+        <keyword>Recovery</keyword>
+        <keyword>hardware</keyword>
+        <keyword>software</keyword>
+        <indexterm>Fail</indexterm>
+        <indexterm>errors</indexterm>
+        <indexterm>Automatic</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>Fail-safe automatic recovery detects critical hardware and software error conditions. The feature also automatically takes action to recover the system if any of these errors occurs, so that the ACOS device can resume service to clients.</p><p>Fail-safe automatic recovery is disabled by default, for both hardware and software errors. You can enable the feature for hardware errors, software errors, or both.</p><ul>
+         <li>
+            <p>The following topics are covered:</p>
+         </li>
+         <li>
+            <p>
+               <xref href="error_types_monitored_by_automatic_recovery.dita" scope="local">Error Types Monitored by Automatic Recovery</xref>
+               <xref href="error_types_monitored_by_automatic_recovery.dita" scope="local">132</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="configure_failsafe_automatic_recovery.dita" scope="local">Configure Fail-Safe Automatic Recovery</xref>
+               <xref href="configure_failsafe_automatic_recovery.dita" scope="local">134</xref>
+            </p>
+         </li>
+      </ul>
+  </context></taskbody>
+</task>

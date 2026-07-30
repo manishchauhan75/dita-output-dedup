@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-permanently_change_storage_area_for_future_reboo" xml:lang="en-us">
+   <title>Permanently Change Storage Area for Future Reboots</title>
+   <shortdesc>This section describes how to change the storage area that will be used for future</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>storage</keyword>
+        <keyword>Change</keyword>
+        <keyword>Storage</keyword>
+        <keyword>Area</keyword>
+        <keyword>Reboots</keyword>
+        <keyword>section</keyword>
+        <indexterm>storage</indexterm>
+        <indexterm>Change</indexterm>
+        <indexterm>Storage</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>This section describes how to change the storage area that will be used for future reboots:</p>
+      <note type="note">The procedures in this section change the storage area selection for all future reboots (unless you later change the selection again). If you only <xref href="temporarily_boot_from_secondary_image_on_acos_de.dita" scope="local">need to temporarily override the storage area selection for a single reboot, see Temporarily Boot from Secondary Image on ACOS Device.</xref>
+      </note>
+      <note type="caution">Each storage area has its own version of the startup-config. When you save configuration changes, they are saved only to the startup-config in the storage area from which the ACOS device was booted. </note>
+      <note type="caution">If you plan to reboot from a different storage area, but you want to use the same configuration, first save the configuration to the other storage area. The procedures in this section include a step for this.</note>
+      <p>The following topics are covered:</p>
+      <p>
+         <xref href="change_storage_area_for_reboots_using_gui.dita" scope="local">Change Storage Area for Reboots Using GUI</xref>
+         <xref href="change_storage_area_for_reboots_using_gui.dita" scope="local">125</xref>
+      </p>
+      <p>
+         <xref href="change_storage_area_for_reboots_using_cli.dita" scope="local">Change Storage Area for Reboots Using CLI</xref>
+         <xref href="change_storage_area_for_reboots_using_cli.dita" scope="local">125</xref>
+      </p>
+   </conbody>
+</concept>

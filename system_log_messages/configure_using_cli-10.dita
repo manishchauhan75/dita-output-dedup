@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configure_using_cli-10" xml:lang="en-us">
+   <title>Configure Using CLI</title>
+   <shortdesc>Use the logging command to configure log rate limiting using the CLI.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>logging</keyword>
+        <keyword>Syslog</keyword>
+        <keyword>Messages</keyword>
+        <keyword>command</keyword>
+        <keyword>configure</keyword>
+        <keyword>using</keyword>
+        <indexterm>logging</indexterm>
+        <indexterm>Syslog</indexterm>
+        <indexterm>Messages</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>Use the logging command to configure log rate limiting using the CLI.</p>
+         <p>For example, to change the severity level of messages logged in the local buffer to “warning” (level 4):</p>
+         <codeblock>ACOS(config)# logging buffered warning</codeblock>
+         <p>
+            <xref href="destinations_for_syslog_messages.dita" scope="local">Replace buffered with a different destination, as desired (see Destinations for Syslog </xref>
+            <xref href="destinations_for_syslog_messages.dita" scope="local">Messages).</xref>
+         </p>
+         <note type="note">Only severity levels <b>emergency</b>, <b>alert</b>, <b>critical</b>, and <b>notification</b> can <xref href="../emailing_log_messages/emailing_log_messages.dita" scope="local">be sent by email. Sending log messages by email requires additional configuration. See Emailing Log Messages.</xref>
+         </note>
+         <p>To configure the ACOS device to send log messages to an external Syslog server, use the <b>logging host</b> command to specify the server:</p>
+         <codeblock>ACOS(config)# logging host 20.20.10.8</codeblock>
+         <p>The following topics are covered:</p>
+         <p>
+            <xref href="specify_multiple_syslog_servers.dita" scope="local">Specify Multiple Syslog Servers</xref>
+            <xref href="specify_multiple_syslog_servers.dita" scope="local">157</xref>
+         </p>
+         <p>
+            <xref href="specify_protocol_ports.dita" scope="local">Specify Protocol Ports</xref>
+            <xref href="specify_protocol_ports.dita" scope="local">157</xref>
+         </p>
+         <p>
+            <xref href="send_the_syslog_over_tlsssl.dita" scope="local">Send the Syslog Over TLS/SSL</xref>
+            <xref href="send_the_syslog_over_tlsssl.dita" scope="local">157</xref>
+         </p>
+         <p>
+            <xref href="deleting_the_configuration_and_template_using_sy.dita" scope="local">Deleting the Configuration and Template using Syslog Over TLS</xref>
+            <xref href="deleting_the_configuration_and_template_using_sy.dita" scope="local">159</xref>
+         </p>
+         <p>
+            <xref href="send_log_messages_to_server_in_another_partition.dita" scope="local">Send Log Messages to Server in Another Partition</xref>
+            <xref href="send_log_messages_to_server_in_another_partition.dita" scope="local">159</xref>
+         </p>
+         <p>
+            <xref href="send_log_messages_by_email.dita" scope="local">Send Log Messages by Email</xref>
+            <xref href="send_log_messages_by_email.dita" scope="local">159</xref>
+         </p>
+      </context>
+   </taskbody>
+</task>

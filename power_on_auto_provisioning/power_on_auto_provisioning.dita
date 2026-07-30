@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-power_on_auto_provisioning" xml:lang="en-us">
+   <title>Power On Auto Provisioning</title>
+   <shortdesc>The ACOS Power On Auto Provisioning (POAP) feature offers an efficient way to automate the</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>ACOS</keyword>
+        <keyword>Power</keyword>
+        <keyword>Auto</keyword>
+        <keyword>Provisioning</keyword>
+        <keyword>server</keyword>
+        <keyword>feature</keyword>
+        <indexterm>ACOS</indexterm>
+        <indexterm>Power</indexterm>
+        <indexterm>Auto</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>The ACOS Power On Auto Provisioning (POAP) feature offers an efficient way to automate the process of upgrading software images or config file across many ACOS devices on the network.</p>
+      <p>Use of this feature requires a DHCP server and a TFTP server that has been pre- configured with the proper ACOS software image and config file. The ACOS device must have access to the management port on a DHCP server and access to the TFTP server.</p>
+   </conbody>
+</concept>

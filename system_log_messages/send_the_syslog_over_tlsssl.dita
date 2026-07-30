@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-send_the_syslog_over_tlsssl" xml:lang="en-us">
+   <title>Send the Syslog Over TLS/SSL</title>
+   <shortdesc>To send the syslog over TLS/SSL to the remote server, perform the following steps:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>certificate</keyword>
+        <keyword>syslog</keyword>
+        <keyword>server</keyword>
+        <keyword>logging</keyword>
+        <keyword>openssl</keyword>
+        <keyword>ACOS</keyword>
+        <indexterm>certificate</indexterm>
+        <indexterm>syslog</indexterm>
+        <indexterm>server</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>To send the syslog over TLS/SSL to the remote server, perform the following steps:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Create the CA root self-signed certificate in the Linux server:</cmd>
+         </step>
+         <step>
+            <cmd>Generate the RSA private key for the CA root:</cmd>
+            <info>
+               <codeblock>$ openssl genrsa -des3 -out &lt;key-name.key&gt; 2048</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>Create the self-signed CA root certificate:</cmd>
+            <info>
+               <codeblock>$ openssl req -x509 -new -nodes -key &lt;key-name.key&gt; -sha256 -days 
+1825 -out &lt;CAroot-name.pem&gt;</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>Generate a certificate signing request (CSR):</cmd>
+            <info>
+               <codeblock>$ openssl req -out &lt;csr-name.csr&gt; -new -newkey rsa:2048 -nodes -
+keyout &lt;server-keyname.key&gt;</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>Sign the CSR with the CA root certificate to create the server certificate using</cmd>
+            <info>
+               <p>‘.csr’:</p>
+               <codeblock>$ openssl x509 -req -days 360 -in &lt;csr-name.csr&gt; -CA &lt;CAroot-
+name.pem&gt; -CAkey &lt;CAkey key&gt; -CAcreateserial -out &lt;cert-name.crt&gt;</codeblock>
+               <note type="note">Use different common names for the CA root and the certificate signing request.</note>
+            </info>
+         </step>
+         <step>
+            <cmd>To receive messages over TLS/SSL socket, OpenSSL provides the socket listening API:</cmd>
+            <info>
+               <codeblock>$ openssl s_server -accept &lt;port&gt; -cert &lt;server-certificate&gt; -key 
+&lt;server-key&gt;</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>Import the CA root certificate into the ACOS device.</cmd>
+         </step>
+         <step>
+            <cmd>In the ACOS device, create the template for logging using syslog over TLS:</cmd>
+            <info>
+               <p>The syslog-over-tls template command is used to configure the self-signed CA root certificate for TLS handshake. This template is shared across all the configured syslog servers. Following are the example CLI commands.</p>
+               <codeblock>ACOS(config)# template syslog-over-tls
+ACOS(config)# ca-cert &lt;CAcert-name&gt;</codeblock>
+            </info>
+         </step>
+         <step>
+            <cmd>Configure the logging using syslog over TLS:</cmd>
+            <info>
+               <p>To configure remote logging over TLS, use the over-tls parameter in logging host command. Following is the example CLI command.</p>
+               <codeblock>ACOS(config)# logging host &lt;host-ip&gt; use-mgmt-port port &lt;port-no&gt; tcp 
+over-tls</codeblock>
+               <p>l The over-tls parameter is available only when the tcp parameter is included in the logging host command.</p>
+               <p>l When the port number is not configured, by default port 514 is used, similar to syslog over TLS.</p>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-show_command" xml:lang="en-us">
+   <title>Show Command</title>
+   <shortdesc>To view the warning message on configurations that are not synchronized between PU1 and PU2,</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>CFGMGR</keyword>
+        <keyword>Partition</keyword>
+        <keyword>shared</keyword>
+        <keyword>Show</keyword>
+        <keyword>Command</keyword>
+        <keyword>warning</keyword>
+        <indexterm>CFGMGR</indexterm>
+        <indexterm>Partition</indexterm>
+        <indexterm>shared</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>To view the warning message on configurations that are not synchronized between PU1 and PU2, use the show log command.</p>
+<codeblock>Nov 27 2024 12:18:04 Info        [CFGMGR]: - PU1 - Partition 'shared' is in 
+sync now in PU2.
+Nov 27 2024 12:17:04 Warning      [CFGMGR]: - PU1 - Partition 'shared' has 
+2 objects out of sync in PU2, including slb.server(s4,s5).
+Nov 27 2024 12:11:45 Warning      [CFGMGR]: - PU1 - Partition 'shared' has 
+2 objects out of sync in PU2, including slb.server(s4,s5).</codeblock></conbody>
+</concept>

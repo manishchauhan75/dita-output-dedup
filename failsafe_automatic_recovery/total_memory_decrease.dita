@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-total_memory_decrease" xml:lang="en-us">
+   <title>Total Memory Decrease</title>
+   <shortdesc>At device reload or reboot, the fail-safe feature provides a mechanism to check the total</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>device</keyword>
+        <keyword>memory</keyword>
+        <keyword>configured</keyword>
+        <keyword>reboot</keyword>
+        <keyword>total</keyword>
+        <keyword>ACOS</keyword>
+        <indexterm>device</indexterm>
+        <indexterm>memory</indexterm>
+        <indexterm>configured</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>At device reload or reboot, the fail-safe feature provides a mechanism to check the total memory decrease when the ACOS device boots up and loads the startup configuration. If the total memory size has decreased, and if the size is less than the configured memory size, a message will be logged (if you have configured the <b>log </b>option) or the ACOS device will shut down after logging a message (if you have configured the <b>kill</b> option).</p>
+      <p>When the configured expected physical memory size is larger than the current memory size, a reboot or log message recording the discrepancy will be triggered. The device will remain always in a “loading” state after it reboots or reloads.</p>
+   </conbody>
+</concept>

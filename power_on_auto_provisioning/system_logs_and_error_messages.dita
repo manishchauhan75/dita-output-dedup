@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-system_logs_and_error_messages" xml:lang="en-us">
+   <title>System Logs and Error Messages</title>
+   <shortdesc>appear in the following scenarios:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>System</keyword>
+        <keyword>startup</keyword>
+        <keyword>Logs</keyword>
+        <keyword>Error</keyword>
+        <keyword>Messages</keyword>
+        <keyword>error</keyword>
+        <indexterm>System</indexterm>
+        <indexterm>startup</indexterm>
+        <indexterm>Logs</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>System logs and error messages appear in the following scenarios:</p>
+      <p>lThe startup-config profile “<b>poap_startup</b>” exists and new “<b>poap_startup</b>” gets installed with the POAP package.</p>
+      <p>l The link fails or the link is successful.</p>
+      <p>l The upgrade fails or the upgrade is successful.</p>
+   </conbody>
+</concept>

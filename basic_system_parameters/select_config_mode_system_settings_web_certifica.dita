@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-select_config_mode_system_settings_web_certifica" xml:lang="en-us">
+   <title>Select Config Mode &gt; System &gt; Settings &gt; Web Certificate .</title>
+   <shortdesc>l Local – The file is on the PC you are using to run the</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>server</keyword>
+        <keyword>Select</keyword>
+        <keyword>remote</keyword>
+        <keyword>location</keyword>
+        <keyword>Click</keyword>
+        <keyword>field</keyword>
+        <indexterm>server</indexterm>
+        <indexterm>Select</indexterm>
+        <indexterm>remote</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>Select the location(s) of the certificate and key files to be imported:</cmd>
+            <info>
+               <p>l Local – The file is on the PC you are using to run the GUI, or is on another PC or server in the local network. Go to step 3.</p>
+               <p>l Remote – The file is on a remote server. Go to step 5.</p>
+               <p>l Likewise, to import certificate chains, select the location.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Click Browse and navigate to the location of the class list.</cmd>
+         </step>
+         <step>
+            <cmd>Click Open. The path and file name appear in the Source field. Go to step 11.</cmd>
+         </step>
+         <step>
+            <cmd>To use the management interface as the source interface for the connection to the remote device, select Use Management Port. Otherwise, the ACOS device will attempt to reach the remote server through a data interface.</cmd>
+         </step>
+         <step>
+            <cmd>Select the file transfer protocol: FTP, TFTP, RCP, SCP, or SFTP.</cmd>
+         </step>
+         <step>
+            <cmd>In the Host field, enter the directory path and file name.</cmd>
+         </step>
+         <step>
+            <cmd>Specify the Key Source.</cmd>
+         </step>
+         <step>
+            <cmd>If needed, change the protocol port number n the port field. By default, the default port number for the selected file transfer protocol is used.</cmd>
+         </step>
+         <step>
+            <cmd>In the User and Password fields, enter the username and password required for access to the remote server.</cmd>
+         </step>
+         <step>
+            <cmd>Click OK.</cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-disable_call_home" xml:lang="en-us">
+   <title>Disable Call Home</title>
+   <shortdesc>To disable Call Home, enter the following commands and save your configurations:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Call</keyword>
+        <keyword>Home</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>Disable</keyword>
+        <keyword>disable</keyword>
+        <keyword>enter</keyword>
+        <indexterm>Call</indexterm>
+        <indexterm>Home</indexterm>
+        <indexterm>ACOS</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>To disable Call Home, enter the following commands and save your configurations:</p><codeblock>ACOS(config)# call-home profile
+ACOS(config-profile)# deregister</codeblock><p>The deregister command disables the Call Home service and stops the ACOS device from sending data to A10.</p>
+  </context></taskbody>
+</task>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="ace_monitoring_and_analytics">
+  <title>ACE Monitoring and Analytics</title>
+  <topicref href="ace_monitoring_and_analytics/ace_monitoring_and_analytics.dita">
+    <topicref href="ace_monitoring_and_analytics/ace_monitoring_and_show_command_options.dita">
+      <topicref href="ace_monitoring_and_analytics/discovery_monitoring.dita"/>
+      <topicref href="ace_monitoring_and_analytics/related_commands.dita"/>
+      <topicref href="ace_monitoring_and_analytics/granularity.dita"/>
+      <topicref href="ace_monitoring_and_analytics/cumulative_updates.dita"/>
+      <topicref href="ace_monitoring_and_analytics/collection_of_statistics.dita">
+        <topicref href="ace_monitoring_and_analytics/l_minimum.dita"/>
+        <topicref href="ace_monitoring_and_analytics/l_maximum.dita"/>
+        <topicref href="ace_monitoring_and_analytics/l_mean.dita"/>
+        <topicref href="ace_monitoring_and_analytics/l_standard_deviation.dita"/>
+      </topicref>
+      <topicref href="ace_monitoring_and_analytics/anomaly_detection.dita"/>
+      <topicref href="ace_monitoring_and_analytics/related_cli_commands.dita"/>
+    </topicref>
+    <topicref href="ace_monitoring_and_analytics/notification_templates.dita">
+      <topicref href="ace_monitoring_and_analytics/notification_events.dita"/>
+      <topicref href="ace_monitoring_and_analytics/notification_data.dita"/>
+      <topicref href="ace_monitoring_and_analytics/notification_template_properties.dita"/>
+      <topicref href="ace_monitoring_and_analytics/notification_template_examples.dita">
+        <topicref href="ace_monitoring_and_analytics/create_notification_template.dita"/>
+        <topicref href="ace_monitoring_and_analytics/verifying_the_configuration.dita"/>
+        <topicref href="ace_monitoring_and_analytics/verifying_the_configuration-1.dita"/>
+        <topicref href="ace_monitoring_and_analytics/delete_template.dita"/>
+        <topicref href="ace_monitoring_and_analytics/enable_template.dita"/>
+        <topicref href="ace_monitoring_and_analytics/disable_template.dita"/>
+        <topicref href="ace_monitoring_and_analytics/bind_template.dita"/>
+      </topicref>
+    </topicref>
+    <topicref href="ace_monitoring_and_analytics/configure_visibility_on_acos.dita"/>
+    <topicref href="ace_monitoring_and_analytics/visibility_and_analytics_monitoring.dita">
+      <topicref href="ace_monitoring_and_analytics/functionalities.dita"/>
+      <topicref href="ace_monitoring_and_analytics/configuration_example-1.dita"/>
+    </topicref>
+    <topicref href="ace_monitoring_and_analytics/secondary_monitoring_on_acos.dita">
+      <topicref href="ace_monitoring_and_analytics/anomaly_detection_example.dita"/>
+    </topicref>
+    <topicref href="ace_monitoring_and_analytics/session_indexing.dita">
+      <topicref href="ace_monitoring_and_analytics/session_indexing_using_cli.dita"/>
+    </topicref>
+  </topicref>
+</map>

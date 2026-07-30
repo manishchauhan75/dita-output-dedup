@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configuring_link_monitor" xml:lang="en-us">
+   <title>Configuring Link Monitor</title>
+   <shortdesc>To configure link monitoring with automated link disable or session clear:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>monitor</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>config</keyword>
+        <keyword>template</keyword>
+        <keyword>sequence</keyword>
+        <keyword>monitoring</keyword>
+        <indexterm>monitor</indexterm>
+        <indexterm>ACOS</indexterm>
+        <indexterm>config</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <context>
+         <p>To configure link monitoring with automated link disable or session clear:</p>
+      </context>
+      <steps>
+         <step>
+            <cmd>Configure a monitoring template. Within the template, specify the following parameters:</cmd>
+            <info>
+               <p>l Links (Ethernet data ports) to monitor</p>
+               <p>l Actions to perform on other links, if the monitored event is detected:</p>
+               <ul>
+                  <li>Clear sessions</li>
+                  <li>Disable links</li>
+                  <li>Enable links</li>
+               </ul>
+               <p>l (Optional) Set the comparison operator for the monitoring entries:</p>
+               <ul>
+                  <li>AND – The actions are performed only if all the monitored events are detected.</li>
+                  <li>OR – The actions are performed if any of the monitored events is detected.</li>
+               </ul>
+               <p>Link monitoring template commands are available through global configuration mode (See the <i>Command Line Interface Reference</i> guide). A similar set of commands are available through slb template monitor mode (See the <i>Command </i>
+                  <i>Line Interface Reference</i> guide).</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Active the monitoring template.</cmd>
+            <info>
+               <p>You can configure and activate up to 16 monitor templates. A monitor template does not take effect until you activate it.</p>
+               <p>The following commands configure monitor template 1 and the physical data interfaces and events to monitor:</p>
+               <codeblock>ACOS(config)# system mon-template monitor 1
+ACOS(config-monitor)# monitor link-down eth 5 sequence 1
+ACOS(config-monitor)# monitor link-down eth 6 sequence 2
+ACOS(config-monitor)# monitor link-down eth 9 sequence 3
+ACOS(config-monitor)# monitor link-down eth 10 sequence 4</codeblock>
+               <p>The following commands configure the actions to take when a monitored event is detected.</p>
+               <codeblock>ACOS(config-monitor)# action clear sessions sequence 1
+ACOS(config-monitor)# action link-disable eth 5 sequence 2
+ACOS(config-monitor)# action link-disable eth 6 sequence 3
+ACOS(config-monitor)# action link-disable eth 9 sequence 4
+ACOS(config-monitor)# action link-disable eth 10 sequence 5
+ACOS(config-monitor)# exit</codeblock>
+               <p>The following command activates the template, to place it into effect:</p>
+               <codeblock>ACOS(config)# system template-bind monitor 1</codeblock>
+               <p>Based on this configuration, when a link-down event is detected for Ethernet port 5 OR 6 OR 9 OR 10, sessions are cleared first. Then the remaining links are disabled, in the following sequence: 5 AND 6 AND 9 AND 10.</p>
+               <note type="note">The <b>clear session</b> command clears only data sessions. To clear all sessions, use <b>clear sessions all</b>.</note>
+            </info>
+         </step>
+      </steps>
+   </taskbody>
+</task>

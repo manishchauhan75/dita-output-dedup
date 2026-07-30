@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-operational_logging" xml:lang="en-us">
+   <title>Operational Logging</title>
+   <shortdesc>The following Table 8 lists the types of operational events that are logged.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>quota</keyword>
+        <keyword>exceeded</keyword>
+        <keyword>creation</keyword>
+        <keyword>User</keyword>
+        <keyword>Operational</keyword>
+        <keyword>Logging</keyword>
+        <indexterm>quota</indexterm>
+        <indexterm>exceeded</indexterm>
+        <indexterm>creation</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>
+            <xref href="configure_singlepriority_logging.dita" scope="local">The following Table 8 lists the types of operational events that are logged. </xref>
+         </p>
+<table id="tbl-6d5f582b-024">
+         <tgroup cols="3">
+            <colspec colname="c1"/>
+            <colspec colname="c2"/>
+            <colspec colname="c3"/>
+            <thead>
+               <row>
+                  <entry>Severity Level</entry>
+                  <entry>Event</entry>
+                  <entry>Message String</entry>
+               </row>
+            </thead>
+            <tbody>
+               <row>
+                  <entry>Critical</entry>
+                  <entry>User-quota creation failure</entry>
+                  <entry>LSN: User-quota creation failed (out of memory) for pool...</entry>
+               </row>
+               <row>
+                  <entry/>
+                  <entry>Full-cone session creation failure</entry>
+                  <entry>LSN: Full-cone session creation failed (out- of-memory) for pool...</entry>
+               </row>
+               <row>
+                  <entry>Warning</entry>
+                  <entry>New inside user unable to get NAT IP</entry>
+                  <entry>LSN: New user could not get a NAT IP on pool..</entry>
+               </row>
+               <row>
+                  <entry/>
+                  <entry>Current inside user on NAT IP can not get new NAT port</entry>
+                  <entry>LSN: NAT port usage exceeded on pool...</entry>
+               </row>
+               <row>
+                  <entry>Notice</entry>
+                  <entry>User quota exceeded</entry>
+                  <entry>LSN: ICMP user-quota exceeded on pool... LSN: UDP user-quota exceeded on pool... LSN: TCP user-quota exceeded on pool...</entry>
+               </row>
+               <row>
+                  <entry/>
+                  <entry>Extended user quota exceeded</entry>
+                  <entry>LSN: UDP extended user-quota exceeded on pool... LSN: TCP extended user-quota exceeded on pool...</entry>
+               </row>
+            </tbody>
+         </tgroup>
+      </table></conbody>
+</concept>

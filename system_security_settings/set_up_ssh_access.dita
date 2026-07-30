@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-set_up_ssh_access" xml:lang="en-us">
+   <title>Set Up SSH Access</title>
+   <shortdesc>ACOS devices use Secure Shell (SSH) to securely access and manage over an unprotected network.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>ACOS</keyword>
+        <keyword>network</keyword>
+        <keyword>security</keyword>
+        <keyword>Forwarding</keyword>
+        <keyword>remote</keyword>
+        <keyword>forwarding</keyword>
+        <indexterm>ACOS</indexterm>
+        <indexterm>network</indexterm>
+        <indexterm>security</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <ul>
+         <li>
+            <p>ACOS devices use Secure Shell (SSH) to securely access and manage over an unprotected network.</p>
+            <p>To improve ACOS security and lower the attack surface, you can modify the default SSH port and disable the following SSH functionalities:</p>
+            <p>l<b>SSH Agent Forwarding</b> - This enables an SSH client to use credentials saved in a local SSH agent to authenticate a remote SSH server when connecting from a different system. This causes security risks such as credential theft and lateral movement.</p>
+            <p>l<b>SSH TCP Port Forwarding</b> - This can be exploited by attackers to hide unauthorized communications or exfiltrate stolen data from the target network.</p>
+            <p>l<b>SSH X11 Forwarding</b> - This allows displaying local and running graphical applications on a remote server. Enabling it increases the attack surface and security vulnerabilities.</p>
+         </li>
+      </ul><note type="note">You can use the no command to enable agent forwarding, TCP port forwarding, X11 forwarding, and restore the SSH port number to 22.</note><p>l<b>Modify Default SSH Port</b> - This helps to prevent brute-force attempts and reduce automated attacks. The available port numbers are 22 and the range of 1025-64999.</p><note type="note">After changing the SSH port, you must use the new port to connect to the remote host.</note>
+  </context></taskbody>
+</task>

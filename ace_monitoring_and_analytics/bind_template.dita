@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-bind_template" xml:lang="en-us">
+   <title>Bind Template</title>
+   <shortdesc>To bind a template, enable monitoring and notifications for the template.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>template</keyword>
+        <keyword>visibility</keyword>
+        <keyword>monitor</keyword>
+        <keyword>traffic</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>config</keyword>
+        <indexterm>template</indexterm>
+        <indexterm>visibility</indexterm>
+        <indexterm>monitor</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>To bind a template, enable monitoring and notifications for the template.</p><codeblock>ACOS(config-visibility)# monitor traffic dest
+ACOS(config-visibility-monitor:traffic)# template notification user1
+ACOS(config-visibility-monitor:traffic)# show run visibility
+!Section configuration: 138 bytes
+!
+visibility
+  reporting
+    template notification test
+      host ip 1.1.1.1
+  monitor traffic dest
+    template notification test
+!</codeblock>
+  </context></taskbody>
+</task>

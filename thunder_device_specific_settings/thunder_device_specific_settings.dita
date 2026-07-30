@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-thunder_device_specific_settings" xml:lang="en-us">
+   <title>Thunder Device Specific Settings</title>
+   <shortdesc>This section describes settings or configurations specific to certain Thunder devices.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Thunder</keyword>
+        <keyword>Device</keyword>
+        <keyword>Specific</keyword>
+        <keyword>Settings</keyword>
+        <keyword>section</keyword>
+        <keyword>describes</keyword>
+        <indexterm>Thunder</indexterm>
+        <indexterm>Device</indexterm>
+        <indexterm>Specific</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>This section describes settings or configurations specific to certain Thunder devices.</p>
+      <p>The following topics are covered:</p>
+      <p>
+         <xref href="interface_ethernet_port_group_speed_on_th7460.dita" scope="local">Interface Ethernet Port Group Speed on TH7460</xref>
+         <xref href="interface_ethernet_port_group_speed_on_th7460.dita" scope="local">67</xref>
+      </p>
+      <p>
+         <xref href="dynamic_port_breakout_for_thunder_7x50_series.dita" scope="local">Dynamic Port Breakout for Thunder 7x50 Series</xref>
+         <xref href="dynamic_port_breakout_for_thunder_7x50_series.dita" scope="local">70</xref>
+      </p>
+   </conbody>
+</concept>

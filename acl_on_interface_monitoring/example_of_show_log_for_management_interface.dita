@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-example_of_show_log_for_management_interface" xml:lang="en-us">
+   <title>Example of show log for management interface :</title>
+   <shortdesc>ACOS(config)#show log Sep 24 2024 11:27:53 Notice [ACOS]: TCP 192.30.8.183:54420 &gt; 10.64.19.96:22 ACL rule permitted</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>ACOS</keyword>
+        <keyword>Notice</keyword>
+        <keyword>permitted</keyword>
+        <keyword>packet</keyword>
+        <keyword>Example</keyword>
+        <keyword>management</keyword>
+        <indexterm>ACOS</indexterm>
+        <indexterm>Notice</indexterm>
+        <indexterm>permitted</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><codeblock>ACOS(config)#show log
+Sep 24 2024 11:27:53 Notice      [ACOS]: TCP 192.30.8.183:54420 &gt; 
+10.64.19.96:22  ACL rule permitted this packet (ACL team_1)
+Sep 24 2024 11:27:52 Notice      [ACOS]: TCP 192.30.8.183:54420 &gt; 
+10.64.19.96:22  ACL rule permitted this packet (ACL team_1)
+Sep 24 2024 11:27:52 Notice      [ACOS]: TCP 192.30.8.183:54420 &gt; 
+10.64.19.96:22  ACL rule permitted this packet (ACL team_1)
+Sep 24 2024 11:27:51 Notice      [ACOS]: TCP 192.30.8.183:54420 &gt; 
+10.64.19.96:22  ACL rule permitted this packet (ACL team_1)</codeblock></conbody>
+</concept>

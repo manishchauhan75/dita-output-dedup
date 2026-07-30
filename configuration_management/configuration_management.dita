@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-configuration_management" xml:lang="en-us">
+   <title>Configuration Management</title>
+   <shortdesc>This part of the document describes how to configure the following management features for ACOS</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Configuration</keyword>
+        <keyword>Management</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>document</keyword>
+        <keyword>describes</keyword>
+        <keyword>configure</keyword>
+        <indexterm>Configuration</indexterm>
+        <indexterm>Management</indexterm>
+        <indexterm>ACOS</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <ul>
+         <li>
+            <p>This part of the document describes how to configure the following management features for ACOS devices:</p>
+         </li>
+         <li>
+            <p> l<xref href="../configuration_synchronization/configuration_synchronization.dita" scope="local"> Configuration Synchronization</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="../back_up_system_information/back_up_system_information.dita" scope="local"> Back Up System Information</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="../source_interface_for_management_traffic/source_interface_for_management_traffic.dita" scope="local"> Source Interface for Management Traffic</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="../dynamic_and_block_configuration/dynamic_and_block_configuration.dita" scope="local"> Dynamic and Block Configuration</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="../boot_options/boot_options.dita" scope="local"> Boot Options</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="../power_on_auto_provisioning/power_on_auto_provisioning.dita" scope="local"> Power On Auto Provisioning</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="../failsafe_automatic_recovery/failsafe_automatic_recovery.dita" scope="local"> Fail-Safe Automatic Recovery</xref>
+            </p>
+         </li>
+         <li>
+            <p> l<xref href="../jumbo_frames_on_acos_devices/jumbo_frames_on_acos_devices.dita" scope="local"> Jumbo Frames on ACOS Devices</xref>
+            </p>
+         </li>
+      </ul>
+  </context></taskbody>
+</task>

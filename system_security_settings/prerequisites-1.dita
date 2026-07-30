@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-prerequisites-1" xml:lang="en-us">
+   <title>Prerequisites</title>
+   <shortdesc>Before enabling disk encryption, ensure the device is in maintenance window and not:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Prerequisites</keyword>
+        <keyword>Before</keyword>
+        <keyword>enabling</keyword>
+        <keyword>encryption</keyword>
+        <keyword>ensure</keyword>
+        <keyword>device</keyword>
+        <indexterm>Prerequisites</indexterm>
+        <indexterm>Before</indexterm>
+        <indexterm>enabling</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <ul>
+         <li>
+            <p>Before enabling disk encryption, ensure the device is in maintenance window and not:</p>
+         </li>
+         <li>
+            <p>l Engaged in processing traffic</p>
+         </li>
+         <li>
+            <p>l Undergoing a reboot, upgrade, or backup process.</p>
+         </li>
+         <li>
+            <p>The following topics are covered:</p>
+         </li>
+         <li>
+            <p>
+               <xref href="cli_configuration-3.dita" scope="local">CLI Configuration</xref>
+               <xref href="cli_configuration-3.dita" scope="local">59</xref>
+            </p>
+         </li>
+         <li>
+            <p>
+               <xref href="additional_notes.dita" scope="local">Additional Notes</xref>
+               <xref href="additional_notes.dita" scope="local">62</xref>
+            </p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

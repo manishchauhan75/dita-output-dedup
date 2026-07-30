@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA 2.x Topic//EN" "topic.dtd">
+<topic id="id-supported_mfa" xml:lang="en-us">
+   <title>Supported MFA</title>
+   <shortdesc>ACOS currently supports only Cisco Duo MFA for SCP-based upgrades.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Supported</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>currently</keyword>
+        <keyword>supports</keyword>
+        <keyword>Cisco</keyword>
+        <keyword>based</keyword>
+        <indexterm>Supported</indexterm>
+        <indexterm>ACOS</indexterm>
+        <indexterm>currently</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <body>
+      <p>ACOS currently supports only Cisco Duo MFA for SCP-based upgrades.</p>
+   </body>
+</topic>

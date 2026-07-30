@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-send_log_messages_to_server_in_another_partition" xml:lang="en-us">
+   <title>Send Log Messages to Server in Another Partition</title>
+   <shortdesc>The following example configures a a log server in the shared partition:</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>partition</keyword>
+        <keyword>logging</keyword>
+        <keyword>server</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>config</keyword>
+        <keyword>shared</keyword>
+        <indexterm>partition</indexterm>
+        <indexterm>logging</indexterm>
+        <indexterm>server</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody><p>The following example configures a a log server in the shared partition:</p>
+         <codeblock>ACOS(config)# logging host 44.3.2.1</codeblock>
+         <p>The following commands configured a logging server 45.3.2.1 in partition LOG1, and also sends logging information to the shared partition:</p>
+         <codeblock>ACOS[LOG1](config)# logging host 45.3.2.1
+ACOS[LOG1](config)# logging host partition shared</codeblock>
+         <p>In partition LOG2, a third syslog server 46.3.2.1 is configured, and log messages are sent to the syslog server configured in partition LOG1:</p>
+         <codeblock>ACOS[LOG2](config)# logging host 46.3.2.1
+ACOS[LOG2](config)# logging host partition LOG1</codeblock></conbody>
+</concept>

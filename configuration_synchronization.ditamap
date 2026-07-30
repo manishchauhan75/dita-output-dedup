@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="configuration_synchronization">
+  <title>Configuration Synchronization</title>
+  <topicref href="configuration_synchronization/configuration_synchronization.dita">
+    <topicref href="configuration_synchronization/synchronization_link_requirements.dita"/>
+    <topicref href="configuration_synchronization/configuration_items_that_are_backed_up.dita"/>
+    <topicref href="configuration_synchronization/configuration_items_that_are_not_backed_up.dita"/>
+    <topicref href="configuration_synchronization/perform_configuration_synchronization.dita">
+      <topicref href="configuration_synchronization/configure_using_cli-9.dita"/>
+      <topicref href="configuration_synchronization/configure_using_gui-9.dita">
+        <topicref href="configuration_synchronization/select_system_settings_sync_settings.dita"/>
+      </topicref>
+    </topicref>
+    <topicref href="configuration_synchronization/display_configure_sync_state.dita"/>
+    <topicref href="configuration_synchronization/monitor_multipu_synchronization.dita">
+      <topicref href="configuration_synchronization/cli_configuration-5.dita"/>
+      <topicref href="configuration_synchronization/show_command.dita"/>
+    </topicref>
+  </topicref>
+</map>

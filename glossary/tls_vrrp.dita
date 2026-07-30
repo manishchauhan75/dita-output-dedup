@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id-tls_vrrp" xml:lang="en-us">
+   <title>TLS VRRP</title>
+   <shortdesc>The Transport Layer The Virtual Router Security (TLS) provides Redundancy Protocol secure and encrypted (VRRP)</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Virtual</keyword>
+        <keyword>VRRP</keyword>
+        <keyword>provides</keyword>
+        <keyword>traffic</keyword>
+        <keyword>ACOS</keyword>
+        <keyword>VXLAN</keyword>
+        <indexterm>Virtual</indexterm>
+        <indexterm>VRRP</indexterm>
+        <indexterm>provides</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>The Transport Layer The Virtual Router Security (TLS) provides Redundancy Protocol secure and encrypted (VRRP) provides gateway communication for both high availability by allow-application traffic and ing multiple ACOS management traffic.devices to share a virtual IP so that traffic con-<b>V</b>tinues even the primary router fails.</p>
+      <p>
+         <b>VIP</b>
+         <b>VTEP</b>The Virtual IP (VIP) address used by ACOS to The VXLAN Tunnel End-provide a single entry point (VTEP) is the end-point for load-balancing.point that performs VXLAN encapsulation or <b>Virtual Chassis System</b>decapsulation, enabling ACOS devices to operate The Virtual Chassis Sys-within VXLAN-based over-tem (VCS) allows multiple lay networks.</p>
+   </conbody>
+</concept>

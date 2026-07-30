@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id-c_click_save_filter" xml:lang="en-us">
+   <title>c. Click Save Filter .</title>
+   <shortdesc>Repeat the process if you want to create multiple filters.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Click</keyword>
+        <keyword>Save</keyword>
+        <keyword>Filter</keyword>
+        <keyword>Repeat</keyword>
+        <keyword>process</keyword>
+        <keyword>create</keyword>
+        <indexterm>Click</indexterm>
+        <indexterm>Save</indexterm>
+        <indexterm>Filter</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>Repeat the process if you want to create multiple filters.</cmd>
+         </step>
+         <step>
+            <cmd>7. When finished configuring log settings, click the <b>OK </b>button at the bottom of the page.</cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

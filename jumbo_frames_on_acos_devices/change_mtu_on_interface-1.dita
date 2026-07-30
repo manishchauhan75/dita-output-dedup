@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA 2.x Topic//EN" "topic.dtd">
+<topic id="id-change_mtu_on_interface-1" xml:lang="en-us">
+   <title>Change MTU on Interface</title>
+   <shortdesc>To change the MTU on an interface, use the mtu command at the configuration level</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>interface</keyword>
+        <keyword>Change</keyword>
+        <keyword>Interface</keyword>
+        <keyword>change</keyword>
+        <keyword>command</keyword>
+        <keyword>configuration</keyword>
+        <indexterm>interface</indexterm>
+        <indexterm>Change</indexterm>
+        <indexterm>Interface</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname/>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <body><p>To change the MTU on an interface, use the <b>mtu</b> command at the configuration level for the interface. For example:</p>
+<codeblock>ACOS(config)# interface ethernet 1
+ACOS(config-if:ethernet:1)# mtu 1500</codeblock></body>
+</topic>
